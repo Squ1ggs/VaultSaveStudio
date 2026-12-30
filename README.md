@@ -1,13 +1,14 @@
 <div align="center">
-<img src="screenshots/icon.png" width="88" alt="">
-<h1>Vault Save Studio</h1>
+<img src="screenshots/vault-save-studio.png" width="268" alt="Vault Save Studio · Open, Edit, Review, Install">
 <p>One Windows editor for seven Borderlands games</p>
 <p><strong>1.30.0</strong> · Windows x64 · Portable · Free for personal use</p>
 
 [Download for Windows](https://github.com/Squ1ggs/VaultSaveStudio/releases/latest) · [Getting started](#getting-started) · [Game and platform guide](FEATURE_MATRIX.md) · [Editing guide](GUIDE.md) · [Release notes](CHANGELOG.md)
 </div>
 
-Edit your Vault Hunter, tune account-wide bonuses and build gear in a working copy. Compare changes before installing them or export a separate save to try a new build.
+**Edit your Xbox Cloud saves and upload changes straight from Studio.** In Borderlands 2 and The Pre-Sequel, you can open your Xbox profile to change **Badass Rank, unspent tokens and individual bonuses**. Open a character instead to change your level, loadout or progress.
+
+Xbox Cloud downloads and uploads are available for **Borderlands, Borderlands 2, The Pre-Sequel, Assault on Dragon Keep, Borderlands 3 and Tiny Tina’s Wonderlands**. Borderlands 4 supports local files only for now.
 
 **Always keep a separate backup of your saves and profiles.** Before editing, copy the whole save folder somewhere outside the game’s save folder and any cloud sync folders. Keep the originals until you’ve loaded the edited save in game and checked your progress.
 
@@ -62,7 +63,13 @@ In **Borderlands 4**, try a part to preview its effect before committing. **Manu
 
 PlayStation support has had some testing, but it could use a little more. As always, if you run into any bugs or issues on any platform, [let me know](CONTRIBUTING.md) so I can look into them.
 
-Xbox Cloud Saves covers the first six titles above. BL2 and The Pre-Sequel also support adding a local character to a free slot in an existing matching download. Console package support varies by format. Check the [platform limits](FEATURE_MATRIX.md#console-files) before editing. Keep an independent backup until you have loaded the result in game.
+### Upload an edited Xbox save
+
+1. Pick the game, open **Xbox Cloud Saves**, connect your account and download your save.
+2. Edit the character or profile in your working copy. **Install locally** updates the downloaded files on your PC.
+3. Choose **Prepare upload**, check the account and changed files, then **Review upload** and confirm.
+
+**Adding another character?** In BL2 and The Pre-Sequel you can also add a matching local character to a free slot in an existing Xbox download. See the [platform guide](FEATURE_MATRIX.md#console-files) for console file requirements.
 
 ## Support and credits
 
