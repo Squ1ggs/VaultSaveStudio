@@ -1,0 +1,482 @@
+{
+"1": {
+"category": "Weapon",
+"item_type": "Weapon",
+"manufacturer": "Maliwan",
+"name": "Maliwan Weapon"
+},
+"10": {
+"category": "Weapon",
+"item_type": "Shotgun",
+"manufacturer": "Maliwan",
+"name": "Maliwan Shotgun"
+},
+"11": {
+"category": "Weapon",
+"item_type": "Shotgun",
+"manufacturer": "Tediore",
+"name": "Tediore Shotgun"
+},
+"12": {
+"category": "Weapon",
+"item_type": "Shotgun",
+"manufacturer": "Torgue",
+"name": "Torgue Shotgun"
+},
+"13": {
+"category": "Weapon",
+"item_type": "Assault Rifle",
+"manufacturer": "Daedalus",
+"name": "Daedalus Assault Rifle"
+},
+"14": {
+"category": "Weapon",
+"item_type": "Assault Rifle",
+"manufacturer": "Tediore",
+"name": "Tediore Assault Rifle"
+},
+"15": {
+"category": "Weapon",
+"item_type": "Assault Rifle",
+"manufacturer": "Order",
+"name": "Order Assault Rifle"
+},
+"16": {
+"category": "Weapon",
+"item_type": "Sniper Rifle",
+"manufacturer": "Vladof",
+"name": "Vladof Sniper Rifle"
+},
+"17": {
+"category": "Weapon",
+"item_type": "Assault Rifle",
+"manufacturer": "Torgue",
+"name": "Torgue Assault Rifle"
+},
+"18": {
+"category": "Weapon",
+"item_type": "Assault Rifle",
+"manufacturer": "Vladof",
+"name": "Vladof Assault Rifle"
+},
+"19": {
+"category": "Weapon",
+"item_type": "SMG",
+"manufacturer": "Ripper",
+"name": "Ripper SMG"
+},
+"2": {
+"category": "Weapon",
+"item_type": "Pistol",
+"manufacturer": "Daedalus",
+"name": "Daedalus Pistol"
+},
+"20": {
+"category": "Weapon",
+"item_type": "SMG",
+"manufacturer": "Daedalus",
+"name": "Daedalus SMG"
+},
+"21": {
+"category": "Weapon",
+"item_type": "SMG",
+"manufacturer": "Maliwan",
+"name": "Maliwan SMG"
+},
+"22": {
+"category": "Weapon",
+"item_type": "SMG",
+"manufacturer": "Vladof",
+"name": "Vladof SMG"
+},
+"23": {
+"category": "Weapon",
+"item_type": "Sniper Rifle",
+"manufacturer": "Ripper",
+"name": "Ripper Sniper Rifle"
+},
+"234": {
+"category": "Character",
+"item_type": "Character",
+"manufacturer": "characters",
+"name": "characters"
+},
+"237": {
+"category": "Shield",
+"item_type": "Shield",
+"manufacturer": "gadgets",
+"name": "gadgets"
+},
+"24": {
+"category": "Weapon",
+"item_type": "Sniper Rifle",
+"manufacturer": "Jakobs",
+"name": "Jakobs Sniper Rifle"
+},
+"243": {
+"category": "Other",
+"item_type": "Other",
+"manufacturer": "Perk",
+"name": "Perk Other"
+},
+"244": {
+"category": "Gadget",
+"item_type": "Gadget",
+"manufacturer": "gadgets",
+"name": "gadgets"
+},
+"245": {
+"category": "Grenade",
+"item_type": "Grenade",
+"manufacturer": "Augment",
+"name": "Augment Grenade"
+},
+"246": {
+"category": "Shield",
+"item_type": "Shield",
+"manufacturer": "gadgets",
+"name": "gadgets"
+},
+"247": {
+"category": "Enhancement",
+"item_type": "Enhancement",
+"manufacturer": "Stats",
+"name": "Stats Enhancement"
+},
+"248": {
+"category": "Shield",
+"item_type": "Shield",
+"manufacturer": "gadgets",
+"name": "gadgets"
+},
+"25": {
+"category": "Weapon",
+"item_type": "Sniper Rifle",
+"manufacturer": "Maliwan",
+"name": "Maliwan Sniper Rifle"
+},
+"254": {
+"category": "Classmod",
+"item_type": "Classmod",
+"manufacturer": "Siren",
+"name": "Siren Classmod"
+},
+"255": {
+"category": "Classmod",
+"item_type": "Classmod",
+"manufacturer": "Paladin",
+"name": "Paladin Classmod"
+},
+"256": {
+"category": "Classmod",
+"item_type": "Classmod",
+"manufacturer": "Exo Soldier",
+"name": "Exo Soldier Classmod"
+},
+"259": {
+"category": "Classmod",
+"item_type": "Classmod",
+"manufacturer": "Gravitar",
+"name": "Gravitar Classmod"
+},
+"26": {
+"category": "Weapon",
+"item_type": "Sniper Rifle",
+"manufacturer": "Order",
+"name": "Order Sniper Rifle"
+},
+"261": {
+"category": "Repkit",
+"item_type": "Repkit",
+"manufacturer": "gadgets",
+"name": "gadgets Repkit"
+},
+"263": {
+"category": "Grenade",
+"item_type": "Grenade",
+"manufacturer": "Maliwan",
+"name": "Maliwan Grenade"
+},
+"264": {
+"category": "Enhancement",
+"item_type": "Enhancement",
+"manufacturer": "Hyperion",
+"name": "Hyperion Enhancement"
+},
+"265": {
+"category": "Repkit",
+"item_type": "Repkit",
+"manufacturer": "gadgets",
+"name": "gadgets Repkit"
+},
+"266": {
+"category": "Repkit",
+"item_type": "Repkit",
+"manufacturer": "gadgets",
+"name": "gadgets Repkit"
+},
+"267": {
+"category": "Grenade",
+"item_type": "Grenade",
+"manufacturer": "Jakobs",
+"name": "Jakobs Grenade"
+},
+"268": {
+"category": "Enhancement",
+"item_type": "Enhancement",
+"manufacturer": "Jakobs",
+"name": "Jakobs Enhancement"
+},
+"269": {
+"category": "Repkit",
+"item_type": "Repkit",
+"manufacturer": "gadgets",
+"name": "gadgets Repkit"
+},
+"27": {
+"category": "Weapon",
+"item_type": "Assault Rifle",
+"manufacturer": "Jakobs",
+"name": "Jakobs Assault Rifle"
+},
+"270": {
+"category": "Grenade",
+"item_type": "Grenade",
+"manufacturer": "Daedalus",
+"name": "Daedalus Grenade"
+},
+"271": {
+"category": "Enhancement",
+"item_type": "Enhancement",
+"manufacturer": "Maliwan",
+"name": "Maliwan Enhancement"
+},
+"272": {
+"category": "Grenade",
+"item_type": "Grenade",
+"manufacturer": "Order",
+"name": "Order Grenade"
+},
+"273": {
+"category": "Gadget",
+"item_type": "Heavy Weapon",
+"manufacturer": "Torgue",
+"name": "Torgue Heavy Weapon"
+},
+"274": {
+"category": "Repkit",
+"item_type": "Repkit",
+"manufacturer": "Ripper",
+"name": "Ripper Repkit"
+},
+"275": {
+"category": "Gadget",
+"item_type": "Heavy Weapon",
+"manufacturer": "Ripper",
+"name": "Ripper Heavy Weapon"
+},
+"277": {
+"category": "Repkit",
+"item_type": "Repkit",
+"manufacturer": "gadgets",
+"name": "gadgets Repkit"
+},
+"278": {
+"category": "Grenade",
+"item_type": "Grenade",
+"manufacturer": "Ripper",
+"name": "Ripper Grenade"
+},
+"279": {
+"category": "Shield",
+"item_type": "Shield",
+"manufacturer": "gadgets",
+"name": "gadgets Shield"
+},
+"281": {
+"category": "Enhancement",
+"item_type": "Enhancement",
+"manufacturer": "Order",
+"name": "Order Enhancement"
+},
+"282": {
+"category": "Gadget",
+"item_type": "Heavy Weapon",
+"manufacturer": "Vladof",
+"name": "Vladof Heavy Weapon"
+},
+"283": {
+"category": "Shield",
+"item_type": "Shield",
+"manufacturer": "gadgets",
+"name": "gadgets Shield"
+},
+"284": {
+"category": "Enhancement",
+"item_type": "Enhancement",
+"manufacturer": "Atlas",
+"name": "Atlas Enhancement"
+},
+"285": {
+"category": "Repkit",
+"item_type": "Repkit",
+"manufacturer": "gadgets",
+"name": "gadgets Repkit"
+},
+"286": {
+"category": "Enhancement",
+"item_type": "Enhancement",
+"manufacturer": "COV",
+"name": "COV Enhancement"
+},
+"287": {
+"category": "Shield",
+"item_type": "Shield",
+"manufacturer": "gadgets",
+"name": "gadgets Shield"
+},
+"289": {
+"category": "Gadget",
+"item_type": "Heavy Weapon",
+"manufacturer": "Maliwan",
+"name": "Maliwan Heavy Weapon"
+},
+"290": {
+"category": "Repkit",
+"item_type": "Repkit",
+"manufacturer": "gadgets",
+"name": "gadgets Repkit"
+},
+"291": {
+"category": "Grenade",
+"item_type": "Grenade",
+"manufacturer": "Vladof",
+"name": "Vladof Grenade"
+},
+"292": {
+"category": "Enhancement",
+"item_type": "Enhancement",
+"manufacturer": "Tediore",
+"name": "Tediore Enhancement"
+},
+"293": {
+"category": "Shield",
+"item_type": "Shield",
+"manufacturer": "gadgets",
+"name": "gadgets Shield"
+},
+"296": {
+"category": "Enhancement",
+"item_type": "Enhancement",
+"manufacturer": "Ripper",
+"name": "Ripper Enhancement"
+},
+"298": {
+"category": "Grenade",
+"item_type": "Grenade",
+"manufacturer": "Torgue",
+"name": "Torgue Grenade"
+},
+"299": {
+"category": "Enhancement",
+"item_type": "Enhancement",
+"manufacturer": "Daedalus",
+"name": "Daedalus Enhancement"
+},
+"3": {
+"category": "Weapon",
+"item_type": "Pistol",
+"manufacturer": "Jakobs",
+"name": "Jakobs Pistol"
+},
+"300": {
+"category": "Shield",
+"item_type": "Shield",
+"manufacturer": "gadgets",
+"name": "gadgets Shield"
+},
+"303": {
+"category": "Enhancement",
+"item_type": "Enhancement",
+"manufacturer": "Torgue",
+"name": "Torgue Enhancement"
+},
+"306": {
+"category": "Shield",
+"item_type": "Shield",
+"manufacturer": "gadgets",
+"name": "gadgets Shield"
+},
+"310": {
+"category": "Enhancement",
+"item_type": "Enhancement",
+"manufacturer": "Vladof",
+"name": "Vladof Enhancement"
+},
+"311": {
+"category": "Grenade",
+"item_type": "Grenade",
+"manufacturer": "Tediore",
+"name": "Tediore Grenade"
+},
+"312": {
+"category": "Shield",
+"item_type": "Shield",
+"manufacturer": "gadgets",
+"name": "gadgets Shield"
+},
+"321": {
+"category": "Shield",
+"item_type": "Shield",
+"manufacturer": "gadgets",
+"name": "gadgets Shield"
+},
+"35": {
+"category": "Grenade",
+"item_type": "Grenade",
+"manufacturer": "Order",
+"name": "Order Grenade"
+},
+"4": {
+"category": "Weapon",
+"item_type": "Pistol",
+"manufacturer": "Order",
+"name": "Order Pistol"
+},
+"404": {
+"category": "Classmod",
+"item_type": "Classmod",
+"manufacturer": "Robodealer",
+"name": "Robodealer Classmod"
+},
+"5": {
+"category": "Weapon",
+"item_type": "Pistol",
+"manufacturer": "Tediore",
+"name": "Tediore Pistol"
+},
+"6": {
+"category": "Weapon",
+"item_type": "Pistol",
+"manufacturer": "Torgue",
+"name": "Torgue Pistol"
+},
+"7": {
+"category": "Weapon",
+"item_type": "Shotgun",
+"manufacturer": "Ripper",
+"name": "Ripper Shotgun"
+},
+"8": {
+"category": "Weapon",
+"item_type": "Shotgun",
+"manufacturer": "Daedalus",
+"name": "Daedalus Shotgun"
+},
+"9": {
+"category": "Weapon",
+"item_type": "Shotgun",
+"manufacturer": "Jakobs",
+"name": "Jakobs Shotgun"
+}
+}

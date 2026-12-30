@@ -1,0 +1,16 @@
+[package]
+name = "vss-core"
+version = "1.0.0"
+edition = "2021"
+license = "LicenseRef-Proprietary"
+description = "Vault Save Studio native core (BL4 crypto helpers)"
+
+[[bin]]
+name = "vss-core"
+path = "src/main.rs"
+
+[dependencies]
+aes = "0.8"
+flate2 = "1"
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"

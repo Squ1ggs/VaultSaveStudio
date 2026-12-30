@@ -1,0 +1,7086 @@
+{
+  "game": "tps",
+  "source": "Installed CustomizationDefinition objects and INT localization",
+  "packages": 7,
+  "count": 905,
+  "unlockable": 741,
+  "max_index": 848,
+  "entries": [
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_PurpleDk",
+      "display_name": "Amaranthine",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 635
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_M_Purple",
+      "display_name": "Amethyst Twist",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 657
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_Green",
+      "display_name": "Aquabug",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 677
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_F_Propan",
+      "display_name": "Azure Flame",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 667
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_TerqDark",
+      "display_name": "Azure Sands",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 680
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_Graffiti",
+      "display_name": "Bad Neighborhood",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 726
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_CamoDef",
+      "display_name": "Battle Camo",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 638
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_YellowScp",
+      "display_name": "Beachcomber",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 684
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_Blood",
+      "display_name": "Berserker",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 721
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_Terq",
+      "display_name": "Beryl Berry",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_GreenScrp",
+      "display_name": "Bingles",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 679
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_RingPrpl",
+      "display_name": "Blacklight",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 649
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_F_Infern",
+      "display_name": "Blaze",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 666
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_Blood",
+      "display_name": "Blood Moon",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 663
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_BlueDk",
+      "display_name": "Blue Haze",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 675
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_GreyWht",
+      "display_name": "Blue Steele",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 673
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_Rust",
+      "display_name": "Bogan's Run",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 728
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_Blue",
+      "display_name": "Breathe Easy",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 674
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_F_Char",
+      "display_name": "Burned Out",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 665
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_GreyBlk",
+      "display_name": "Carbon Fiber",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 671
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_WoodOak",
+      "display_name": "Carpentry",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 719
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_S_BluBlk",
+      "display_name": "Cerulean Stripe",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 651
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_HexBlue",
+      "display_name": "Cobalt Colt",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 643
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_OrangeDk",
+      "display_name": "Complementary Clash",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 627
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_Red",
+      "display_name": "Crimson Redder",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_RingRed",
+      "display_name": "Cyberneon",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 650
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_BlueScrp",
+      "display_name": "Delapidated",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 676
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_TerqDark",
+      "display_name": "Depth Charge",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 621
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_CamoTan",
+      "display_name": "Desert Blend",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 640
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_OrangeLt",
+      "display_name": "Desert Sunset",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 687
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_GreyBlk",
+      "display_name": "Desiato",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 612
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_YellowDk",
+      "display_name": "Desolate",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 683
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_DirtSpl",
+      "display_name": "Dodgy Curry",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 701
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_WoodBrl",
+      "display_name": "Driftwood",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 659
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_CamoTan",
+      "display_name": "Dune Buggy",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 699
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_GreyDark",
+      "display_name": "Dusk",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_HexBlue",
+      "display_name": "Electron",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 703
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_RingOrng",
+      "display_name": "Ember",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 648
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_HexPrpl",
+      "display_name": "Eridescent",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 646
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_PinkDark",
+      "display_name": "Evening Shade",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 691
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_GreenScrp",
+      "display_name": "Favorite Toy",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 620
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_F_Infern",
+      "display_name": "Firedrive",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 724
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_YellowDk",
+      "display_name": "Fool's Gold",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 624
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_CamoGrn",
+      "display_name": "Forest Moon",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_RingOrng",
+      "display_name": "Geared Up",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 708
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_GreenLt",
+      "display_name": "Ghost Green",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_WoodBrl",
+      "display_name": "Go-Kart",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 717
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_S_GrnBlk",
+      "display_name": "Goblin",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 652
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_CamoGrn",
+      "display_name": "Going Commando",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_Graffiti",
+      "display_name": "Graffiti",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 668
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_GreyDark",
+      "display_name": "Graphite",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_GreyLt",
+      "display_name": "Gunmetal",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 613
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_WoodOak",
+      "display_name": "Heirloom",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 661
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_HexGrn",
+      "display_name": "Holorider",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 644
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_WoodOld",
+      "display_name": "Home Handyman",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 720
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_S_YelBlk",
+      "display_name": "Hot Honey",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 654
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_S_YelBlk",
+      "display_name": "Humbee",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 714
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_F_Burst",
+      "display_name": "Hyper Color",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 664
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_PurpleDk",
+      "display_name": "Hyper Twilight",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 694
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_BlueDk",
+      "display_name": "Imperial Blue",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 616
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_PurpleLt",
+      "display_name": "Intoxicate",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 695
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_Rust",
+      "display_name": "Junkyard Dog",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 670
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_GreenLt",
+      "display_name": "Khaki",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_PinkDark",
+      "display_name": "LavenDIE",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 632
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_PurpleLt",
+      "display_name": "Lil' Lilac",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 636
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_Green",
+      "display_name": "Lost Guerilla",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 618
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.StingRay.Skin_Default",
+      "display_name": "Lunar Explorer",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.MoonBuggy.Skin_Default",
+      "display_name": "Lunar Rover",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_BlueLt",
+      "display_name": "Lunar Sea",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_S_GrnBlk",
+      "display_name": "Malachite",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 712
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_BlueScrp",
+      "display_name": "Mazarine Blue",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 617
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_YellowLt",
+      "display_name": "Military Chic",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_Paint",
+      "display_name": "Modern Art",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 669
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_CamoGrey",
+      "display_name": "Monocamo",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 639
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_TerqLt",
+      "display_name": "Moon Mirage",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 681
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_HexGrn",
+      "display_name": "Neon Venom",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 704
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_Grey",
+      "display_name": "Obsidian",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 715
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_DirtGrng",
+      "display_name": "Offroader",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_DirtSpl",
+      "display_name": "Ominous Stain",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 642
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_Orange",
+      "display_name": "Orange",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 626
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_OrangeLt",
+      "display_name": "Orange Sherbet",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 628
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_YellowScrp",
+      "display_name": "Orchestra Hit",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 625
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_HexOrng",
+      "display_name": "Outback Hacker",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 705
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_Char",
+      "display_name": "Oxidized",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 723
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_GreyWht",
+      "display_name": "Pale Moon",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 614
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_Yellow",
+      "display_name": "Pale Rider",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 682
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_WoodEpic",
+      "display_name": "Pandoran Poison Maple",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 660
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_Pink",
+      "display_name": "Pastel Pain",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_PinkLt",
+      "display_name": "Penetrating Pink",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 692
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_GreyLt",
+      "display_name": "Periwinkle",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 672
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_RedScrp",
+      "display_name": "Perse-pective",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 690
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_PinkLt",
+      "display_name": "Pink Cloud",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 633
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_Paint",
+      "display_name": "Post Party",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 727
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_TerqLt",
+      "display_name": "Powder Blue",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 622
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_CamoDef",
+      "display_name": "Predator",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 697
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_RedLt",
+      "display_name": "Puce",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 630
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_RedDark",
+      "display_name": "Purple Blood",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 688
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_HexPrpl",
+      "display_name": "Purple Stain",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 706
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_RedLt",
+      "display_name": "Red Dust",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 689
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_Red",
+      "display_name": "Reliable Rust",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_RingBlue",
+      "display_name": "Ripple Effect",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 647
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_M_Blue",
+      "display_name": "Rocket Science",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 655
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_RedDark",
+      "display_name": "Russet Rebel",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 629
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_YellowLt",
+      "display_name": "Safari",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_Burst",
+      "display_name": "Salmon Splash",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 722
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_M_Grey",
+      "display_name": "Salvage",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 656
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_White",
+      "display_name": "Scavalanche",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 716
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_CamoBlue",
+      "display_name": "Shadow Camo",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 696
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_Terq",
+      "display_name": "Sigh-an",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_WoodOld",
+      "display_name": "Silverpine",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 662
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_GreenDk",
+      "display_name": "Skyler  Blue",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 678
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_Blue",
+      "display_name": "Skyrider",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 615
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_Purple",
+      "display_name": "Snuggle Buggy",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 693
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_GreenDk",
+      "display_name": "Songbird's End",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 619
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_RingBlue",
+      "display_name": "Soundwave",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 707
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_BlueLt",
+      "display_name": "Space Program",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_Pink",
+      "display_name": "Star Coral",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_Propan",
+      "display_name": "Starfire",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 725
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_CamoGrey",
+      "display_name": "Stealth",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 698
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_Orange",
+      "display_name": "Sunburnt Country",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 685
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_OrangeDk",
+      "display_name": "Surf 'n Turf",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 686
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_DirtGrng",
+      "display_name": "Swamp Runner",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_HexOrng",
+      "display_name": "Techflame",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 645
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_S_BluBlk",
+      "display_name": "Tranquil Hazard",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 711
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_DirtGrey",
+      "display_name": "True Grit",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 700
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_RedScrp",
+      "display_name": "Ultraviolent",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 631
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_CamoBlue",
+      "display_name": "Urban Stalker",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 637
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_RingPrpl",
+      "display_name": "UV Matrix",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 709
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_S_RedBlk",
+      "display_name": "Vengeance",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 713
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_WoodEpic",
+      "display_name": "Venomseed",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 718
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_S_RedBlk",
+      "display_name": "Vermillion",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 653
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_Purple",
+      "display_name": "Violaceous",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 634
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_RingRed",
+      "display_name": "Virus",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 710
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_DirtGrey",
+      "display_name": "Wash Me",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 641
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.MoonBuggy.Skin_DirtSt",
+      "display_name": "Weathered Look",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 702
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_M_White",
+      "display_name": "Worn Chrome",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 658
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.StingRay.Skin_Yellow",
+      "display_name": "Xanthous",
+      "category": "Skin",
+      "character": "All",
+      "default": false,
+      "index": 623
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.Gladiator.Head_Default",
+      "display_name": "Athena",
+      "category": "Head",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Head_Ma_Glad01",
+      "display_name": "Born to Kill",
+      "category": "Head",
+      "character": "Athena",
+      "default": false,
+      "index": 735
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Head_Glad003",
+      "display_name": "Bounty Hunter",
+      "category": "Head",
+      "character": "Athena",
+      "default": false,
+      "index": 310
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Head_Glad005",
+      "display_name": "Bubblegunner",
+      "category": "Head",
+      "character": "Athena",
+      "default": false,
+      "index": 312
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Head_Glad011",
+      "display_name": "Champion of Eleseer",
+      "category": "Head",
+      "character": "Athena",
+      "default": false,
+      "index": 316
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Head_Glad004",
+      "display_name": "Eagle's Shroud",
+      "category": "Head",
+      "character": "Athena",
+      "default": false,
+      "index": 311
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Head_Glad007",
+      "display_name": "Fortified",
+      "category": "Head",
+      "character": "Athena",
+      "default": false,
+      "index": 314
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Head_Ma_Glad07",
+      "display_name": "Fowl Mood",
+      "category": "Head",
+      "character": "Athena",
+      "default": false,
+      "index": 739
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Head_Ma_Glad03",
+      "display_name": "Guard of the Trickster",
+      "category": "Head",
+      "character": "Athena",
+      "default": false,
+      "index": 737
+    },
+    {
+      "id": "GD_AllCustoms_petunia.Gladiator.Head_GladPet",
+      "display_name": "Guardian Teeth",
+      "category": "Head",
+      "character": "Athena",
+      "default": false,
+      "index": 508
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Head_Glad001",
+      "display_name": "Gynoid Agent",
+      "category": "Head",
+      "character": "Athena",
+      "default": false,
+      "index": 309
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Head_Glad012",
+      "display_name": "Herald of the Eridian Night",
+      "category": "Head",
+      "character": "Athena",
+      "default": false,
+      "index": 317
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Head_Ma_Glad02",
+      "display_name": "Level Cap",
+      "category": "Head",
+      "character": "Athena",
+      "default": false,
+      "index": 736
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Head_Glad006",
+      "display_name": "Life Support",
+      "category": "Head",
+      "character": "Athena",
+      "default": false,
+      "index": 313
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Head_Glad010",
+      "display_name": "Omega Rogue",
+      "category": "Head",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Head_Glad008",
+      "display_name": "Shadow Peeps",
+      "category": "Head",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Head_Ma_Glad08",
+      "display_name": "Stay Frosty",
+      "category": "Head",
+      "character": "Athena",
+      "default": false,
+      "index": 740
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Head_Glad009",
+      "display_name": "Tech Ninja",
+      "category": "Head",
+      "character": "Athena",
+      "default": false,
+      "index": 315
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Head_Ma_Glad04",
+      "display_name": "Vallory's Violence",
+      "category": "Head",
+      "character": "Athena",
+      "default": false,
+      "index": 738
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_BlueH",
+      "display_name": "Air Support",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_OrangeC",
+      "display_name": "Amber Ninja",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 371
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_PurpleA",
+      "display_name": "Amethyst",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 378
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_CyanA",
+      "display_name": "Aqua Marine",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 345
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.Gladiator.Skin_Default",
+      "display_name": "Athena's Swiftsuit",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Skin_Ma_Glad15",
+      "display_name": "Be Someone Else's",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 787
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_BlueA",
+      "display_name": "Beachhead",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 340
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Skin_Ma_Glad13",
+      "display_name": "Blindside",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 786
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_BlueB",
+      "display_name": "Blue Lowlight",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 341
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_OrangeF",
+      "display_name": "Bronzed",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_YellowG",
+      "display_name": "Brown Snake",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Skin_Ma_Glad05",
+      "display_name": "Captain Pandora",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_WhiteA",
+      "display_name": "Ceremonial Whites",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 396
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_GreenC",
+      "display_name": "Chitin",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 357
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_OrangeD",
+      "display_name": "Citrus Fade",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 372
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_CyanB",
+      "display_name": "Commander",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 346
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_BlueC",
+      "display_name": "Crystal Clear",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 342
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_DahlA",
+      "display_name": "Dahl Fatigues",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 350
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_DahlB",
+      "display_name": "Dahl NCO",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 351
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_DahlC",
+      "display_name": "Dahl Stencil",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 352
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Skin_Ma_Glad07",
+      "display_name": "Dark Orchid",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 780
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_BlackA",
+      "display_name": "Dark Purpose",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 339
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Skin_Ma_Glad06",
+      "display_name": "Deadly Knightshade",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_PurpleD",
+      "display_name": "Deceptive Violet",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 381
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_BlueF",
+      "display_name": "Dusty Blue",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Skin_Ma_Glad09",
+      "display_name": "Electron Warrior",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 782
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_CyanE",
+      "display_name": "Elven Armor",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 349
+    },
+    {
+      "id": "GD_AllCustoms_petunia.Gladiator.Skin_GladPet",
+      "display_name": "Eridian Made",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 513
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Skin_Ma_Glad20",
+      "display_name": "Escudo De La Muerte",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 792
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_CyanF",
+      "display_name": "Evening Out",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_RedH",
+      "display_name": "Ever Red",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_YellowA",
+      "display_name": "Fevered Dream",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 397
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_GreenF",
+      "display_name": "Flawed Jewel",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Skin_Ma_Glad11",
+      "display_name": "Flower Power",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 784
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_BlueD",
+      "display_name": "From Above",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 343
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_BlueE",
+      "display_name": "From Below",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 344
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_Gearbox",
+      "display_name": "Gearbox",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 353
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Skin_Ma_Glad18",
+      "display_name": "Glad I Ate Ya",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 790
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Skin_Ma_Glad08",
+      "display_name": "Gladi-Matrix",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 781
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Skin_Ma_Glad16",
+      "display_name": "Gladrechaun",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 788
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_YellowE",
+      "display_name": "Gold Dubloon",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 401
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_GreenG",
+      "display_name": "Grass Snake",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_GreenE",
+      "display_name": "Green Dragon",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 359
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_OrangeG",
+      "display_name": "Grunge Orange",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_YellowD",
+      "display_name": "Halcyon Gold",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 400
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Skin_Ma_Glad10",
+      "display_name": "Heather and Tartan",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 783
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_PurpleB",
+      "display_name": "Helios Trope",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 379
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_HyperionA",
+      "display_name": "Hyperion Boldness",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 360
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_HyperionB",
+      "display_name": "Hyperion Courage",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 361
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_HyperionC",
+      "display_name": "Hyperion Defender",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 362
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_CyanD",
+      "display_name": "Ice Cold",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 348
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_GreenB",
+      "display_name": "If it Bleeds",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 356
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_JakobsB",
+      "display_name": "Jakobs Ideals",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 364
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_JakobsC",
+      "display_name": "Jakobs Quality",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 365
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_JakobsA",
+      "display_name": "Jakobs Values",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 363
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_OrangeB",
+      "display_name": "Keen Orange",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 370
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_YellowB",
+      "display_name": "Killing Fields",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 398
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_CyanH",
+      "display_name": "Long Tour",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_GrayA",
+      "display_name": "Low Viz",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 354
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Gladiator.Skin_Pcorn",
+      "display_name": "Loyal in Pink",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 610
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_OrangeE",
+      "display_name": "Muzzle Flash",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 373
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_PinkC",
+      "display_name": "Ninja Blush",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 376
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Skin_Ma_Glad19",
+      "display_name": "Nutcracker",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 791
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_RedE",
+      "display_name": "Paid in Red",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 386
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_OrangeH",
+      "display_name": "Pale Rider",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_BlueG",
+      "display_name": "Parade Uniform",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_PinkB",
+      "display_name": "Pink Gleam",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 375
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_PinkA",
+      "display_name": "Proud Pink",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 374
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_GreenD",
+      "display_name": "Python",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 358
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_RedF",
+      "display_name": "Rosethorn",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_PurpleC",
+      "display_name": "Royal Guard",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 380
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_RedA",
+      "display_name": "Ruby Facets",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 382
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_RedD",
+      "display_name": "Sanguinator",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 385
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_YellowH",
+      "display_name": "Scales",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_RedB",
+      "display_name": "Scarlet Splash",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 383
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_BanditB",
+      "display_name": "Scav Oxidyze",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 337
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_BanditA",
+      "display_name": "Scav Rustbukkit",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 336
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_BanditC",
+      "display_name": "Scav Skorch",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 338
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Gladiator.Skin_MfrUnity",
+      "display_name": "Screw the Manufacturers",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 609
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_RedG",
+      "display_name": "Setting Sun",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_CyanG",
+      "display_name": "Shadowplay",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_YellowC",
+      "display_name": "Smart Wasp",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 399
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_Cricket",
+      "display_name": "Snick-It Whites",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 404
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_MaliwanC",
+      "display_name": "Solace by Maliwan",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 368
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_MaliwanB",
+      "display_name": "Sophistication by Maliwan",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 367
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_MaliwanA",
+      "display_name": "Spirit by Maliwan",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 366
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_OrangeA",
+      "display_name": "Splash of Orange",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 369
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Skin_Ma_Glad17",
+      "display_name": "Spring In Her Shield",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 789
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_YellowF",
+      "display_name": "Storm Break",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_CyanC",
+      "display_name": "Support Team",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 347
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Skin_Ma_Glad04",
+      "display_name": "Tale of Woe",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 779
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Gladiator.Skin_Ma_Glad12",
+      "display_name": "Tartan it Up",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 785
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_TedioreB",
+      "display_name": "Tediore After Market",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 388
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_TedioreA",
+      "display_name": "Tediore Economical",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 387
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_TedioreC",
+      "display_name": "Tediore Top Shelf",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 389
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Gladiator.Skin_MercDay",
+      "display_name": "The Spirit of Unspoken Love",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 608
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_TorgueB",
+      "display_name": "Torgue Blast Point",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 391
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_TorgueA",
+      "display_name": "Torgue Nitrous",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 390
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_TorgueC",
+      "display_name": "Torgue Shock Front",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 392
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Gladiator.Skin_BHarvest",
+      "display_name": "Trick or Stab",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 607
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_GreenA",
+      "display_name": "Valiant Green",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 355
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_BL1",
+      "display_name": "Vault Hunter Prime",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 402
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_DigitalEd",
+      "display_name": "Vault Hunter Resplendent",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 403
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_GreenH",
+      "display_name": "Venom Green",
+      "category": "Skin",
+      "character": "Athena",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_VladofC",
+      "display_name": "Vladof Comradeship",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 395
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_VladofB",
+      "display_name": "Vladof Hammer",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 394
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_VladofA",
+      "display_name": "Vladof Worker",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 393
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_PinkD",
+      "display_name": "Widow Flowers",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 377
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Gladiator.Skin_RedC",
+      "display_name": "You've Got Red on You",
+      "category": "Skin",
+      "character": "Athena",
+      "default": false,
+      "index": 384
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Head_Baron001",
+      "display_name": "Amazing Grace",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_DefaultCustoms_Crocus.Baroness.Head_Default",
+      "display_name": "Aurelia",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Head_Baron006",
+      "display_name": "Austere Adornments",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": false,
+      "index": 522
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Head_Baron004",
+      "display_name": "Cruel Streak",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Head_Baron009",
+      "display_name": "Death Masque",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": false,
+      "index": 525
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Head_Baron003",
+      "display_name": "Exceptional",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": false,
+      "index": 520
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Head_Ma_Bar07",
+      "display_name": "Frozen Turkey",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": false,
+      "index": 763
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Head_Baron007",
+      "display_name": "Ghost-Vision",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": false,
+      "index": 523
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Head_BaronPet",
+      "display_name": "Guardian Crown",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": false,
+      "index": 597
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Head_Baron005",
+      "display_name": "Let Them Eat Cake",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": false,
+      "index": 521
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Head_Ma_Bar08",
+      "display_name": "Lone Wassailaint",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": false,
+      "index": 764
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Head_Baron002",
+      "display_name": "Mad Couture",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": false,
+      "index": 519
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Head_Ma_Bar03",
+      "display_name": "Masque of the Trickster",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": false,
+      "index": 761
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Head_Ma_Bar01",
+      "display_name": "Pith Posh",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": false,
+      "index": 759
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Head_Baron008",
+      "display_name": "The #1 Head Biotch",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": false,
+      "index": 524
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Head_Baron011",
+      "display_name": "The Ultimate Trophy",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": false,
+      "index": 527
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Head_Ma_Bar02",
+      "display_name": "The Wild Huntress",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": false,
+      "index": 760
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Head_Baron010",
+      "display_name": "Vacation Souvenir",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": false,
+      "index": 526
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Head_Ma_Bar04",
+      "display_name": "Yvette's Regret",
+      "category": "Head",
+      "character": "Aurelia",
+      "default": false,
+      "index": 762
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_OrangeD",
+      "display_name": "Absolutely Nauseating",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 564
+    },
+    {
+      "id": "GD_DefaultCustoms_Crocus.Baroness.Skin_Default",
+      "display_name": "Aurelia's Designer Ensemble",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_YellowC",
+      "display_name": "Auric Ninja",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 591
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_CyanA",
+      "display_name": "Bargain Bin Skin",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 537
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_GreenC",
+      "display_name": "Bloody Money",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 549
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_BlueA",
+      "display_name": "Blueblood",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 532
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_BlueB",
+      "display_name": "Bold and Blutiful",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 533
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Skin_Ma_Bar05",
+      "display_name": "Bold Statement",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Skin_Ma_Bar18",
+      "display_name": "Bounty Huntress",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 846
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_GreenG",
+      "display_name": "Cash in Hand",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_GreenD",
+      "display_name": "Cash is Adorable",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 550
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_BlueG",
+      "display_name": "Cerulean Forms",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Skin_Ma_Bar10",
+      "display_name": "Check Please",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 839
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_CyanB",
+      "display_name": "Cyan is for Peasants",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 538
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_DahlA",
+      "display_name": "Dahl Fatigues",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 542
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_DahlB",
+      "display_name": "Dahl NCO",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 543
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_DahlC",
+      "display_name": "Dahl Stencil",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 544
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_CyanH",
+      "display_name": "Don't Make Me Wear This",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Skin_Ma_Bar17",
+      "display_name": "Egg Huntress",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 845
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Skin_Ma_Bar19",
+      "display_name": "Elfenging Angel",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 847
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_BaronPet",
+      "display_name": "Eridian Bought",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 598
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_PurpleD",
+      "display_name": "Evening Wear",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 573
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_PinkD",
+      "display_name": "Fashion From Overseas",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 569
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Skin_Ma_Bar08",
+      "display_name": "Fit for a Queen",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 837
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_RedF",
+      "display_name": "For Bank Holidays",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_RedD",
+      "display_name": "For Charity Galas",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 577
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_RedB",
+      "display_name": "For Dinner Parties",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 575
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_YellowE",
+      "display_name": "For Funerals",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 593
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_RedH",
+      "display_name": "For Heavy Brunches",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_RedG",
+      "display_name": "For Light Brunches",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_RedE",
+      "display_name": "For Throwing Rocks at Peasants",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 578
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Skin_Ma_Bar15",
+      "display_name": "Foxyhunty Lady",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 843
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Skin_Ma_Bar06",
+      "display_name": "Garden Estate",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_Gearbox",
+      "display_name": "Gearbox",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 545
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_YellowH",
+      "display_name": "Girl in Gold Bottes",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_GrayA",
+      "display_name": "Gray Streak",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 546
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_GreenA",
+      "display_name": "Greed is Lovely",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 547
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_PinkA",
+      "display_name": "How I Long to Kill One",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 566
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Skin_Ma_Bar16",
+      "display_name": "Huntrechaun",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 844
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_HyperionA",
+      "display_name": "Hyperion Boldness",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 552
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_HyperionB",
+      "display_name": "Hyperion Courage",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 553
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_HyperionC",
+      "display_name": "Hyperion Defender",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 554
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_PurpleC",
+      "display_name": "I am Basically Royalty",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 572
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_CyanE",
+      "display_name": "I Despise This Color",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 541
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_MfrUnity",
+      "display_name": "I Might Buy a Manufacturer",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 601
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Skin_Ma_Bar09",
+      "display_name": "Ice Hunting",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 838
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_BlueD",
+      "display_name": "Ironic Blue Collar",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 535
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_JakobsB",
+      "display_name": "Jakobs Ideals",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 556
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_JakobsC",
+      "display_name": "Jakobs Quality",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 557
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_JakobsA",
+      "display_name": "Jakobs Values",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 555
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_YellowF",
+      "display_name": "Jaune Jacket",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Skin_Ma_Bar20",
+      "display_name": "La Catrina",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 848
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_OrangeB",
+      "display_name": "Legendary Lady",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 562
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_PurpleA",
+      "display_name": "Mauve Mistress",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 570
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_GreenE",
+      "display_name": "Mistress Money",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 551
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Skin_Ma_Bar07",
+      "display_name": "Mourning Hue",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 836
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_PurpleB",
+      "display_name": "My Favourite Colour",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 571
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_BlackA",
+      "display_name": "Noire Couture",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 531
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Skin_Ma_Bar04",
+      "display_name": "Old Wives' Tale",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 835
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_CyanD",
+      "display_name": "Pale as a Pauper",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 540
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Skin_Ma_Bar13",
+      "display_name": "Playfully Gaudy",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 842
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_CyanF",
+      "display_name": "Positively Dreadful",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_BlueE",
+      "display_name": "Quaint Color",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 536
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_GreenH",
+      "display_name": "Rising Interest Rate",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_PinkB",
+      "display_name": "Rose Clair",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 567
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_RedA",
+      "display_name": "Rouge Rider",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 574
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_BlueF",
+      "display_name": "Sacré Bleu",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_BlueH",
+      "display_name": "Sadness is for the Poor",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_RedC",
+      "display_name": "Sang Froid",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 576
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_BanditB",
+      "display_name": "Scav Oxidyze",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 529
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_BanditA",
+      "display_name": "Scav Rustbukkit",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 528
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_BanditC",
+      "display_name": "Scav Skorch",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 530
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_YellowA",
+      "display_name": "She Has Arrived",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 589
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_Cricket",
+      "display_name": "Snick-It Whites",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 596
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_MaliwanC",
+      "display_name": "Solace by Maliwan",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 560
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_MaliwanB",
+      "display_name": "Sophistication by Maliwan",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 559
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_MaliwanA",
+      "display_name": "Spirit by Maliwan",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 558
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_BlueC",
+      "display_name": "Styles from the East",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 534
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Skin_Ma_Bar11",
+      "display_name": "Sunday Afternoon",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 840
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_OrangeG",
+      "display_name": "Talk Wealthy to Me",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_TedioreB",
+      "display_name": "Tediore After Market",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 580
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_TedioreA",
+      "display_name": "Tediore Economical",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 579
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_TedioreC",
+      "display_name": "Tediore Top Shelf",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 581
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_CyanC",
+      "display_name": "The Color of Poverty",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 539
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_YellowG",
+      "display_name": "The Gold Standard",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_YellowB",
+      "display_name": "The Golden Girl",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 590
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_PinkC",
+      "display_name": "The Hottest New Look",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 568
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_GreenB",
+      "display_name": "The Root of All Awesome",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 548
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_MercDay",
+      "display_name": "The Spirit of Malevolence",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 600
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_OrangeF",
+      "display_name": "The Stuff of Legends",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_OrangeA",
+      "display_name": "This Looks Expensive",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 561
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_OrangeE",
+      "display_name": "This One is a Bit Gauche",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 565
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_TorgueB",
+      "display_name": "Torgue Blast Point",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 583
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_TorgueA",
+      "display_name": "Torgue Nitrous",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 582
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_TorgueC",
+      "display_name": "Torgue Shock Front",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 584
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Baroness.Skin_Ma_Bar12",
+      "display_name": "Traditional Tartan",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 841
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_BHarvest",
+      "display_name": "Trick or Buy",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 599
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_CyanG",
+      "display_name": "Ugh",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_OrangeH",
+      "display_name": "Upper Class Garments",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_BL1",
+      "display_name": "Vault Hunter Prime",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 594
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_DigitalEd",
+      "display_name": "Vault Hunter Resplendent",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 595
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_VladofC",
+      "display_name": "Vladof Comradeship",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 587
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_VladofB",
+      "display_name": "Vladof Hammer",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 586
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_VladofA",
+      "display_name": "Vladof Worker",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 585
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_Pcorn",
+      "display_name": "Wealthy in Pink",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 602
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_OrangeC",
+      "display_name": "Weapon of the Aristocracy",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 563
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_WhiteA",
+      "display_name": "Welcome to Bright Veil",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 588
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_GreenF",
+      "display_name": "Who Uses Cash Anymore",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Baroness.Skin_YellowD",
+      "display_name": "You Sicken Me",
+      "category": "Skin",
+      "character": "Aurelia",
+      "default": false,
+      "index": 592
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Head_Ma_Prot08",
+      "display_name": "5N0-TP",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": false,
+      "index": 752
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Head_Ma_Prot07",
+      "display_name": "60BBL3-D-600K-TP",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": false,
+      "index": 751
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Head_Prot011",
+      "display_name": "Champion of Eleseer",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": false,
+      "index": 334
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.Prototype.Head_Default",
+      "display_name": "CL4P-TP",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Head_Prot009",
+      "display_name": "CMD0-TP",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": false,
+      "index": 333
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Head_Ma_Prot01",
+      "display_name": "CMPU-TP",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": false,
+      "index": 747
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Head_Prot008",
+      "display_name": "EMPR-TP",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": false,
+      "index": 332
+    },
+    {
+      "id": "GD_AllCustoms_petunia.Prototype.Head_ProtoPet",
+      "display_name": "Guardian Regret",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": false,
+      "index": 510
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Head_Prot004",
+      "display_name": "GYR0-TP",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Head_Prot001",
+      "display_name": "H4Z-TP",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": false,
+      "index": 327
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Head_Prot012",
+      "display_name": "Herald of the Eridian Night",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": false,
+      "index": 335
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Head_Ma_Prot02",
+      "display_name": "LUNR-TP",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": false,
+      "index": 748
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Head_Ma_Prot04",
+      "display_name": "Mini Bossa",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": false,
+      "index": 750
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Head_Prot005",
+      "display_name": "P4K-TP",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": false,
+      "index": 329
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Head_Ma_Prot03",
+      "display_name": "SHD0-TP",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": false,
+      "index": 749
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Head_Prot002",
+      "display_name": "T0NK-TP",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Head_Prot006",
+      "display_name": "TRSH-TP",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": false,
+      "index": 330
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Head_Prot003",
+      "display_name": "V4C-TP",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": false,
+      "index": 328
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Head_Prot007",
+      "display_name": "WR4P-TP",
+      "category": "Head",
+      "character": "Claptrap",
+      "default": false,
+      "index": 331
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Skin_Ma_Prot17",
+      "display_name": "366-TP",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 817
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Skin_Ma_Prot15",
+      "display_name": "3R05-TP",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 815
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_GreenB",
+      "display_name": "Acrid Green",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 425
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_OrangeD",
+      "display_name": "Amber Fluid",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 441
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Prototype.Skin_Pcorn",
+      "display_name": "Annoying in Pink",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 618
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_BlackA",
+      "display_name": "Black Box",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 408
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_BlueC",
+      "display_name": "Blue Light",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 411
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_BlueB",
+      "display_name": "Blue Screen",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 410
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_BlueF",
+      "display_name": "Blueish",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_YellowE",
+      "display_name": "Bold Gold",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 470
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Skin_Ma_Prot20",
+      "display_name": "C4L4C4-TP",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 820
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_OrangeH",
+      "display_name": "Cadmium Tint",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_RedA",
+      "display_name": "Carmine and Yours",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 451
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_OrangeG",
+      "display_name": "Carrot Bod",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_OrangeF",
+      "display_name": "Cast in Bronze",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_GreenE",
+      "display_name": "Cat Eye",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 428
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Skin_Ma_Prot10",
+      "display_name": "Check Box",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 811
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.Prototype.Skin_Default",
+      "display_name": "CL4P-TP's Factory Default",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_YellowH",
+      "display_name": "Condiment Compliment",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Skin_Ma_Prot11",
+      "display_name": "Couch Cushion",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 812
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Skin_Ma_Prot06",
+      "display_name": "Custom Case",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_DahlA",
+      "display_name": "Dahl Fatigues",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 419
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_DahlB",
+      "display_name": "Dahl NCO",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 420
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_DahlC",
+      "display_name": "Dahl Stencil",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 421
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_YellowB",
+      "display_name": "Daisy Daisy",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 467
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_RedC",
+      "display_name": "Dark Side",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 453
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_BlueE",
+      "display_name": "Deep Blue",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 413
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Skin_Ma_Prot09",
+      "display_name": "Digi-Kam",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 810
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_CyanA",
+      "display_name": "Eco-Friendly",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 414
+    },
+    {
+      "id": "GD_AllCustoms_petunia.Prototype.Skin_ProtoPet",
+      "display_name": "Eridian Mistaken",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 515
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_Gearbox",
+      "display_name": "Gearbox",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 422
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_YellowF",
+      "display_name": "Gold Spice",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_GreenH",
+      "display_name": "Green Around the Gills",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_CyanC",
+      "display_name": "Gym Clothes",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 416
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_CyanD",
+      "display_name": "Happy Blue",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 417
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_GrayA",
+      "display_name": "Hard Reset",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 423
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_PurpleA",
+      "display_name": "Hazey",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 447
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_PinkD",
+      "display_name": "Hint of Lavender",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 446
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_HyperionA",
+      "display_name": "Hyperion Boldness",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 429
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_HyperionB",
+      "display_name": "Hyperion Courage",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 430
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_HyperionC",
+      "display_name": "Hyperion Defender",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 431
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_BlueG",
+      "display_name": "In the Navy",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_PurpleC",
+      "display_name": "Indi Go Go",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 449
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_BlueH",
+      "display_name": "Ionosphere",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Skin_Ma_Prot19",
+      "display_name": "J1N6L3-TP",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 819
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_JakobsB",
+      "display_name": "Jakobs Ideals",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 433
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_JakobsC",
+      "display_name": "Jakobs Quality",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 434
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_JakobsA",
+      "display_name": "Jakobs Values",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 432
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Skin_Ma_Prot05",
+      "display_name": "Liberty",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_GreenF",
+      "display_name": "Locust",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_PinkC",
+      "display_name": "Magenta Who",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 445
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_RedD",
+      "display_name": "Marooned",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 454
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_CyanE",
+      "display_name": "Metal Highlights",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 418
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_GreenG",
+      "display_name": "Mossy",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_CyanB",
+      "display_name": "Mudflap",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 415
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Skin_Ma_Prot07",
+      "display_name": "N-D-G0",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 808
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Skin_Ma_Prot12",
+      "display_name": "Och Aye!",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 813
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_PinkA",
+      "display_name": "Oh So Sassy",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 443
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_PinkB",
+      "display_name": "One Red Sock",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 444
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_GreenC",
+      "display_name": "Ooh Sparkly",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 426
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_OrangeA",
+      "display_name": "Orangeade",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 438
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_RedE",
+      "display_name": "Overclocking",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 455
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Skin_Ma_Prot16",
+      "display_name": "P4T-TP",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 816
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_CyanF",
+      "display_name": "Pastel Drop",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_PurpleB",
+      "display_name": "Patched Up Purple",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 448
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_RedF",
+      "display_name": "Potpourri",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Prototype.Skin_MfrUnity",
+      "display_name": "Praise the Manufacturers",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 617
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_BlueA",
+      "display_name": "Primaries",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 409
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_RedG",
+      "display_name": "Red Desert",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_RedH",
+      "display_name": "Reddy or Not",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_OrangeC",
+      "display_name": "Retro Cyber",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 440
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_YellowA",
+      "display_name": "Retro Stylin",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 466
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_YellowC",
+      "display_name": "Safety First",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 468
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Skin_Ma_Prot13",
+      "display_name": "Saturday Morning",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 814
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_RedB",
+      "display_name": "Scarlet Text",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 452
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_BanditB",
+      "display_name": "Scav Oxidyze",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 406
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_BanditA",
+      "display_name": "Scav Rustbukkit",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 405
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_BanditC",
+      "display_name": "Scav Skorch",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 407
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_CyanG",
+      "display_name": "Shadow Box",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_BlueD",
+      "display_name": "Shiny Shiny",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 412
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_Cricket",
+      "display_name": "Snick-It Whites",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 473
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_MaliwanC",
+      "display_name": "Solace by Maliwan",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 437
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_MaliwanB",
+      "display_name": "Sophistication by Maliwan",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 436
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_OrangeE",
+      "display_name": "Sour Apricot",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 442
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_MaliwanA",
+      "display_name": "Spirit by Maliwan",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 435
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_YellowD",
+      "display_name": "Sun Bleached",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 469
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_OrangeB",
+      "display_name": "Sunset",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 439
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_YellowG",
+      "display_name": "Sure Would",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Skin_Ma_Prot04",
+      "display_name": "Tattle Tale",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 807
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_TedioreB",
+      "display_name": "Tediore After Market",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 457
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_TedioreA",
+      "display_name": "Tediore Economical",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 456
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_TedioreC",
+      "display_name": "Tediore Top Shelf",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 458
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_GreenD",
+      "display_name": "Tender Green",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 427
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Prototype.Skin_MercDay",
+      "display_name": "The Spirit of Irritation",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 616
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Skin_Ma_Prot18",
+      "display_name": "TKY-TP",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 818
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_WhiteA",
+      "display_name": "Toner Low",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 465
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Prototype.Skin_Ma_Prot08",
+      "display_name": "Too Violet For TV",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 809
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_TorgueB",
+      "display_name": "Torgue Blast Point",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 460
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_TorgueA",
+      "display_name": "Torgue Nitrous",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 459
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_TorgueC",
+      "display_name": "Torgue Shock Front",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 461
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Prototype.Skin_BHarvest",
+      "display_name": "Trick or Dance",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 615
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_GreenA",
+      "display_name": "Turquoise Finish",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 424
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_PurpleD",
+      "display_name": "Ultra Violent",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 450
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_CyanH",
+      "display_name": "User Interface",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_BL1",
+      "display_name": "Vault Hunter Prime",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 471
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_DigitalEd",
+      "display_name": "Vault Hunter Resplendent",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 472
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_VladofC",
+      "display_name": "Vladof Comradeship",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 464
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_VladofB",
+      "display_name": "Vladof Hammer",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 463
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Prototype.Skin_VladofA",
+      "display_name": "Vladof Worker",
+      "category": "Skin",
+      "character": "Claptrap",
+      "default": false,
+      "index": 462
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Head_Jack007",
+      "display_name": "A Dull Boy",
+      "category": "Head",
+      "character": "Jack",
+      "default": false,
+      "index": 433
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Head_Jack004",
+      "display_name": "And Broke His Crown",
+      "category": "Head",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Head_Jack002",
+      "display_name": "And Jill",
+      "category": "Head",
+      "character": "Jack",
+      "default": false,
+      "index": 429
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Head_Ma_Jack01",
+      "display_name": "Beardy Double",
+      "category": "Head",
+      "character": "Jack",
+      "default": false,
+      "index": 753
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Head_Jack008",
+      "display_name": "Could Eat No Fat",
+      "category": "Head",
+      "character": "Jack",
+      "default": false,
+      "index": 434
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Head_Jack005",
+      "display_name": "Frost",
+      "category": "Head",
+      "character": "Jack",
+      "default": false,
+      "index": 431
+    },
+    {
+      "id": "GD_AllCustoms_petunia.Doppel.Head_JackPet",
+      "display_name": "Guardian Plastic Surgery",
+      "category": "Head",
+      "character": "Jack",
+      "default": false,
+      "index": 511
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Head_Jack009",
+      "display_name": "Handsome",
+      "category": "Head",
+      "character": "Jack",
+      "default": false,
+      "index": 435
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Head_Jack006",
+      "display_name": "Hit the Road",
+      "category": "Head",
+      "character": "Jack",
+      "default": false,
+      "index": 432
+    },
+    {
+      "id": "GD_DefaultCustoms_Quince.Doppel.Head_Default",
+      "display_name": "Jack",
+      "category": "Head",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Head_Ma_Jack08",
+      "display_name": "Jack Frost",
+      "category": "Head",
+      "character": "Jack",
+      "default": false,
+      "index": 758
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Head_Jack001",
+      "display_name": "Jacked Up",
+      "category": "Head",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Head_Ma_Jack03",
+      "display_name": "Mask of the Trickster",
+      "category": "Head",
+      "character": "Jack",
+      "default": false,
+      "index": 755
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Head_Jack011",
+      "display_name": "Of All Trades",
+      "category": "Head",
+      "character": "Jack",
+      "default": false,
+      "index": 436
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Head_Jack003",
+      "display_name": "One-Eyed",
+      "category": "Head",
+      "character": "Jack",
+      "default": false,
+      "index": 430
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Head_Ma_Jack04",
+      "display_name": "Rhys's Rage",
+      "category": "Head",
+      "character": "Jack",
+      "default": false,
+      "index": 756
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Head_Ma_Jack07",
+      "display_name": "Second Helpings",
+      "category": "Head",
+      "character": "Jack",
+      "default": false,
+      "index": 757
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Head_Jack012",
+      "display_name": "The Ripper",
+      "category": "Head",
+      "character": "Jack",
+      "default": false,
+      "index": 437
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Head_Ma_Jack02",
+      "display_name": "Troll Face",
+      "category": "Head",
+      "character": "Jack",
+      "default": false,
+      "index": 754
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_CyanA",
+      "display_name": "Aquatic Adventures",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 447
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_BlueF",
+      "display_name": "Bloo Bloo",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_RedE",
+      "display_name": "Blood Money",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 488
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_RedA",
+      "display_name": "Blood Moon",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 484
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_RedC",
+      "display_name": "Blood on the Lapel",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 486
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_CyanF",
+      "display_name": "Blue Green and Mean",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_BlueC",
+      "display_name": "Blue in the Face",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 444
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_BlueB",
+      "display_name": "Blueglass",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 443
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_RedH",
+      "display_name": "Blush",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_BlueG",
+      "display_name": "Blutarch",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_OrangeE",
+      "display_name": "Burst",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 475
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_YellowC",
+      "display_name": "Buzz Buzz",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 501
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Skin_Ma_Jack05",
+      "display_name": "Contradistinction",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_BlueH",
+      "display_name": "Cool as Jack",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_YellowB",
+      "display_name": "Coward in the Making",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 500
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_CyanC",
+      "display_name": "Cyan Ya Dig It",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 449
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_DahlA",
+      "display_name": "Dahl Fatigues",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 452
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_DahlB",
+      "display_name": "Dahl NCO",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 453
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_DahlC",
+      "display_name": "Dahl Stencil",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 454
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_BlackA",
+      "display_name": "Dark Machinations",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 441
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Skin_Ma_Jack20",
+      "display_name": "Dia de El Jacko",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 834
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Skin_Ma_Jack12",
+      "display_name": "Dirk Claymore",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 827
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Doppel.Skin_MfrUnity",
+      "display_name": "Don't Trust Manufacturers",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 621
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_RedD",
+      "display_name": "Donor",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 487
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Skin_Ma_Jack16",
+      "display_name": "Dopplechaun",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 830
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Skin_Ma_Jack18",
+      "display_name": "Double Stuffed",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 832
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_GreenA",
+      "display_name": "Envious",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 457
+    },
+    {
+      "id": "GD_AllCustoms_petunia.Doppel.Skin_JackPet",
+      "display_name": "Eridian Loaned",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 516
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Skin_Ma_Jack11",
+      "display_name": "Flowers for the Widows",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 826
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_PinkC",
+      "display_name": "Flushed With Cash",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 478
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_Gearbox",
+      "display_name": "Gearbox",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 455
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_GreenG",
+      "display_name": "Grassbelly",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_GreenE",
+      "display_name": "Green-Eyed Jack",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 461
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_HyperionA",
+      "display_name": "Hyperion Boldness",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 462
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_HyperionB",
+      "display_name": "Hyperion Courage",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 463
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_HyperionC",
+      "display_name": "Hyperion Defender",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 464
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_CyanG",
+      "display_name": "I Cyan't Believe It",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_CyanE",
+      "display_name": "Icebreaker",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 451
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_GreenB",
+      "display_name": "Inexperienced",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 458
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_YellowA",
+      "display_name": "It POPS Better",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 499
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Skin_Ma_Jack13",
+      "display_name": "It's Party Time!",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 828
+    },
+    {
+      "id": "GD_DefaultCustoms_Quince.Doppel.Skin_Default",
+      "display_name": "Jack's Regular Attire",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_CyanD",
+      "display_name": "Jack-Ice",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 450
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_JakobsB",
+      "display_name": "Jakobs Ideals",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 466
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_JakobsC",
+      "display_name": "Jakobs Quality",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 467
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_JakobsA",
+      "display_name": "Jakobs Values",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 465
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_OrangeC",
+      "display_name": "Juicy",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 473
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_PurpleB",
+      "display_name": "King Jack",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 481
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_CyanB",
+      "display_name": "Leader of Men",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 448
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_YellowH",
+      "display_name": "Light in the Dark",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_PinkD",
+      "display_name": "Loud Bright and Deadly",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 479
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_CyanH",
+      "display_name": "Moonbound",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Skin_Ma_Jack15",
+      "display_name": "Narcissus",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 829
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_YellowG",
+      "display_name": "Nausea",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_PinkA",
+      "display_name": "Neon Badass",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 476
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Skin_Ma_Jack17",
+      "display_name": "Never Say Dye",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 831
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_WhiteA",
+      "display_name": "Pale Shooter",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 498
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_OrangeD",
+      "display_name": "Peel the Flesh",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 474
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Skin_Ma_Jack06",
+      "display_name": "Pleasin' Green",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_PinkB",
+      "display_name": "Pretty as a Picture",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 477
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Skin_Ma_Jack10",
+      "display_name": "Privilege in Check",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 825
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_PurpleD",
+      "display_name": "Purple Darkness",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 483
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Skin_Ma_Jack19",
+      "display_name": "Rantaclaus",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 833
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_RedB",
+      "display_name": "Red Eye",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 485
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_OrangeA",
+      "display_name": "Red Yellow Dead Fellow",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 471
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Doppel.Skin_Pcorn",
+      "display_name": "Regretful in Pink",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 622
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_GreenH",
+      "display_name": "Reptillian",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_PurpleA",
+      "display_name": "Royalty",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 480
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_RedF",
+      "display_name": "Scarlet Studies",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_BanditB",
+      "display_name": "Scav Oxidyze",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 439
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_BanditA",
+      "display_name": "Scav Rustbukkit",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 438
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_BanditC",
+      "display_name": "Scav Skorch",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 440
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_OrangeG",
+      "display_name": "Scurvy Slayer",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_RedG",
+      "display_name": "Send Jack Right Over",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Skin_Ma_Jack04",
+      "display_name": "Show and Tale",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 821
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_GrayA",
+      "display_name": "Smoke You",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 456
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Skin_Ma_Jack07",
+      "display_name": "Smooth CEO",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 822
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_GreenD",
+      "display_name": "Snake",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 460
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_Cricket",
+      "display_name": "Snick-It Whites",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 506
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_MaliwanC",
+      "display_name": "Solace by Maliwan",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 470
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_MaliwanB",
+      "display_name": "Sophistication by Maliwan",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 469
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_MaliwanA",
+      "display_name": "Spirit by Maliwan",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 468
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_OrangeH",
+      "display_name": "Sunblasted",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_OrangeF",
+      "display_name": "Tan Jack",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_TedioreB",
+      "display_name": "Tediore After Market",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 490
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_TedioreA",
+      "display_name": "Tediore Economical",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 489
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_TedioreC",
+      "display_name": "Tediore Top Shelf",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 491
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_BlueE",
+      "display_name": "The Bold",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 446
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_GreenC",
+      "display_name": "The Monster",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 459
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_BlueD",
+      "display_name": "The Pale",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 445
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Doppel.Skin_MercDay",
+      "display_name": "The Spirit of Regret",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 620
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_TorgueB",
+      "display_name": "Torgue Blast Point",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 493
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_TorgueA",
+      "display_name": "Torgue Nitrous",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 492
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_TorgueC",
+      "display_name": "Torgue Shock Front",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 494
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Doppel.Skin_BHarvest",
+      "display_name": "Trick or Cry",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 619
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_BlueA",
+      "display_name": "True Blue",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 442
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_BL1",
+      "display_name": "Vault Hunter Prime",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 504
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_DigitalEd",
+      "display_name": "Vault Hunter Resplendent",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 505
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_GreenF",
+      "display_name": "Vermillionaire",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_PurpleC",
+      "display_name": "Violet and Violent",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 482
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_OrangeB",
+      "display_name": "Vitamin Kill",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 472
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_VladofC",
+      "display_name": "Vladof Comradeship",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 497
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_VladofB",
+      "display_name": "Vladof Hammer",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 496
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_VladofA",
+      "display_name": "Vladof Worker",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 495
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Skin_Ma_Jack09",
+      "display_name": "Workin' Duds",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 824
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_YellowD",
+      "display_name": "Yell It Out",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 502
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_YellowE",
+      "display_name": "Yellowheart",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 503
+    },
+    {
+      "id": "GD_AllCustoms_Quince.Doppel.Skin_YellowF",
+      "display_name": "Yellowjack",
+      "category": "Skin",
+      "character": "Jack",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Doppel.Skin_Ma_Jack08",
+      "display_name": "Your Royalness",
+      "category": "Skin",
+      "character": "Jack",
+      "default": false,
+      "index": 823
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Head_Law009",
+      "display_name": "Bandita Brave",
+      "category": "Head",
+      "character": "Nisha",
+      "default": false,
+      "index": 324
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Head_Ma_Law01",
+      "display_name": "Captain Dredd",
+      "category": "Head",
+      "character": "Nisha",
+      "default": false,
+      "index": 741
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Head_Law011",
+      "display_name": "Champion of Eleseer",
+      "category": "Head",
+      "character": "Nisha",
+      "default": false,
+      "index": 325
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Head_Law006",
+      "display_name": "Dundette",
+      "category": "Head",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Head_Ma_Law02",
+      "display_name": "Earworm Addiction",
+      "category": "Head",
+      "character": "Nisha",
+      "default": false,
+      "index": 742
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Head_Law001",
+      "display_name": "Final Frontier",
+      "category": "Head",
+      "character": "Nisha",
+      "default": false,
+      "index": 318
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Head_Ma_Law04",
+      "display_name": "Fiona's Fury",
+      "category": "Head",
+      "character": "Nisha",
+      "default": false,
+      "index": 744
+    },
+    {
+      "id": "GD_AllCustoms_petunia.Lawbringer.Head_LawPet",
+      "display_name": "Guardian Mask",
+      "category": "Head",
+      "character": "Nisha",
+      "default": false,
+      "index": 509
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Head_Law012",
+      "display_name": "Herald of the Eridian Night",
+      "category": "Head",
+      "character": "Nisha",
+      "default": false,
+      "index": 326
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Head_Law007",
+      "display_name": "Hothead",
+      "category": "Head",
+      "character": "Nisha",
+      "default": false,
+      "index": 322
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Head_Law004",
+      "display_name": "Lady Danger",
+      "category": "Head",
+      "character": "Nisha",
+      "default": false,
+      "index": 320
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.Lawbringer.Head_Default",
+      "display_name": "Nisha",
+      "category": "Head",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Head_Law003",
+      "display_name": "Redemption",
+      "category": "Head",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Head_Ma_Law07",
+      "display_name": "Turkey Shoot",
+      "category": "Head",
+      "character": "Nisha",
+      "default": false,
+      "index": 745
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Head_Law005",
+      "display_name": "Undertaker",
+      "category": "Head",
+      "character": "Nisha",
+      "default": false,
+      "index": 321
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Head_Law002",
+      "display_name": "Unfriendly Skies",
+      "category": "Head",
+      "character": "Nisha",
+      "default": false,
+      "index": 319
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Head_Ma_Law03",
+      "display_name": "Veil of the Trickster",
+      "category": "Head",
+      "character": "Nisha",
+      "default": false,
+      "index": 743
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Head_Law008",
+      "display_name": "Voodoo Doll",
+      "category": "Head",
+      "character": "Nisha",
+      "default": false,
+      "index": 323
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Head_Ma_Law08",
+      "display_name": "Woman With Snow Name",
+      "category": "Head",
+      "character": "Nisha",
+      "default": false,
+      "index": 746
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_YellowF",
+      "display_name": "Amberguity",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_BlueG",
+      "display_name": "Blue Dog",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_BlueB",
+      "display_name": "Blue Moon",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 548
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_BlueE",
+      "display_name": "Blue Opal",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 551
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Skin_Ma_Law18",
+      "display_name": "Bounty Killer",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 804
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_OrangeF",
+      "display_name": "Bronze Star",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_YellowG",
+      "display_name": "Campfire Yellow",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Skin_Ma_Law13",
+      "display_name": "Cause a Scene",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 800
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_BlueC",
+      "display_name": "Clear Water",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 549
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_CyanE",
+      "display_name": "Cyan Night",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 556
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_DahlA",
+      "display_name": "Dahl Fatigues",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 557
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_DahlB",
+      "display_name": "Dahl NCO",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 558
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_DahlC",
+      "display_name": "Dahl Stencil",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 559
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_GreenF",
+      "display_name": "Down Home",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_GrayA",
+      "display_name": "Dusty Road",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 561
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_PurpleD",
+      "display_name": "Dye Violetly",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 588
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_GreenC",
+      "display_name": "Emerald Cut",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 564
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_OrangeD",
+      "display_name": "End of the Trail",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 579
+    },
+    {
+      "id": "GD_AllCustoms_petunia.Lawbringer.Skin_LawPet",
+      "display_name": "Eridian Born",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 514
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_OrangeB",
+      "display_name": "Eye Catching Orange",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 577
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_CyanD",
+      "display_name": "Fancy Pants",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 555
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_GreenA",
+      "display_name": "Forest Green",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 562
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_RedE",
+      "display_name": "Furnace Red",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 593
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_Gearbox",
+      "display_name": "Gearbox",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 560
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Skin_Ma_Law19",
+      "display_name": "Gift That Keeps Killing",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 805
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Skin_Ma_Law05",
+      "display_name": "Girl Out of the Country...",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_YellowE",
+      "display_name": "Gold Standard",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 608
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_GreenG",
+      "display_name": "Greenhorn",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Skin_Ma_Law15",
+      "display_name": "Heart of Pinkness",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 801
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_CyanB",
+      "display_name": "High Falutin'",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 553
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_BlueA",
+      "display_name": "Horizons",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 547
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_YellowH",
+      "display_name": "Hot Little Doggie",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_HypA",
+      "display_name": "Hyperion Boldness",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 567
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_HypB",
+      "display_name": "Hyperion Courage",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 568
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_HypC",
+      "display_name": "Hyperion Defender",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 569
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Skin_Ma_Law09",
+      "display_name": "Icy Stare",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 796
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Skin_Ma_Law07",
+      "display_name": "Irascible",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 794
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_JakobsB",
+      "display_name": "Jakobs Ideals",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 571
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_JakobsC",
+      "display_name": "Jakobs Quality",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 572
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_JakobsA",
+      "display_name": "Jakobs Values",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 570
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_OrangeC",
+      "display_name": "Last Thing You See",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 578
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Skin_Ma_Law16",
+      "display_name": "Lawbrechaun",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 802
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_YellowD",
+      "display_name": "Lemon Sun",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 607
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Lawbringer.Skin_MfrUnity",
+      "display_name": "Manufacturers Are Boring",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 613
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Skin_Ma_Law04",
+      "display_name": "Never Can Tale",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 793
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_CyanG",
+      "display_name": "Night Rider",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.Lawbringer.Skin_Default",
+      "display_name": "Nisha's Rustic Garb",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_BlueF",
+      "display_name": "Old Blue Jeans",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_BlueH",
+      "display_name": "On the Range",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_CyanA",
+      "display_name": "Orchard Dream",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 552
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_WhiteA",
+      "display_name": "Pale Rider",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 603
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_PinkD",
+      "display_name": "Patterson's Curse",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 584
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_PinkB",
+      "display_name": "Perfect Pink",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 582
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_PurpleA",
+      "display_name": "Peril in Purple",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 585
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Skin_Ma_Law17",
+      "display_name": "Piece-a-Easter Nisha",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 803
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_OrangeH",
+      "display_name": "Plain Jane",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Skin_Ma_Law11",
+      "display_name": "Prairie Flowers",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 798
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_YellowB",
+      "display_name": "Prairie Riding",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 605
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_PurpleB",
+      "display_name": "Purple Peace",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 586
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Skin_Ma_Law20",
+      "display_name": "Quick and the Dead",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 806
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_GreenE",
+      "display_name": "Quick Draw Green",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 566
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_OrangeE",
+      "display_name": "Rattler",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 580
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_RedH",
+      "display_name": "Red Darkly",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_RedD",
+      "display_name": "Red is the New Black",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 592
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_RedF",
+      "display_name": "Rose Petal Red",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_RedG",
+      "display_name": "Rosey Outlook",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Lawbringer.Skin_Pcorn",
+      "display_name": "Sadistic in Pink",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 614
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_CyanH",
+      "display_name": "Saloon Duds",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_BanditB",
+      "display_name": "Scav Oxidyze",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 544
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_BanditA",
+      "display_name": "Scav Rustbukkit",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 543
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_BanditC",
+      "display_name": "Scav Skorch",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 545
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_GreenH",
+      "display_name": "Sharp Eye",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_RedC",
+      "display_name": "She Bites",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 591
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_BlueD",
+      "display_name": "Skyward",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 550
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_Cricket",
+      "display_name": "Snick-It Whites",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 611
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_GreenD",
+      "display_name": "Soft Touch",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 565
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_MaliwanC",
+      "display_name": "Solace by Maliwan",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 575
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_MaliwanB",
+      "display_name": "Sophistication by Maliwan",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 574
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_MaliwanA",
+      "display_name": "Spirit by Maliwan",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 573
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Skin_Ma_Law06",
+      "display_name": "Springtime In The Hills",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_OrangeG",
+      "display_name": "Stained Orange",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_CyanF",
+      "display_name": "Sunday Best",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Skin_Ma_Law08",
+      "display_name": "Sunday Bestest",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 795
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_YellowA",
+      "display_name": "Swamp Itch",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 604
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_OrangeA",
+      "display_name": "Sweet and Sour",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 576
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_PinkA",
+      "display_name": "Sweet and Unsavory",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 581
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Skin_Ma_Law12",
+      "display_name": "Tartan Bitter",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 799
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Lawbringer.Skin_Ma_Law10",
+      "display_name": "Tartan Sweet",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 797
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_PinkC",
+      "display_name": "Techno Cowgirl",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 583
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_TedioreB",
+      "display_name": "Tediore After Market",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 595
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_TedioreA",
+      "display_name": "Tediore Economical",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 594
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_TedioreC",
+      "display_name": "Tediore Top Shelf",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 596
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Lawbringer.Skin_MercDay",
+      "display_name": "The Spirit of Malice",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 612
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_TorgueB",
+      "display_name": "Torgue Blast Point",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 598
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_TorgueA",
+      "display_name": "Torgue High Nitrous",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 597
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_TorgueC",
+      "display_name": "Torgue Shock Front",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 599
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_RedA",
+      "display_name": "Touched by Red",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 589
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_GreenB",
+      "display_name": "Toxicity",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 563
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Lawbringer.Skin_BHarvest",
+      "display_name": "Trick or Strangle",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 611
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_BlackA",
+      "display_name": "Undertaker",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 546
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_CyanC",
+      "display_name": "Urban Cowgirl",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 554
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_BL1",
+      "display_name": "Vault Hunter Prime",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 609
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_DigEd",
+      "display_name": "Vault Hunter Resplendent",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 610
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_VladofC",
+      "display_name": "Vladof Comradeship",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 602
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_VladofB",
+      "display_name": "Vladof Hammer",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 601
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_VladofA",
+      "display_name": "Vladof Worker",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 600
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_PurpleC",
+      "display_name": "Where You Go Indigo",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 587
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_RedB",
+      "display_name": "Widow Scarlet",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 590
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Lawbringer.Skin_YellowC",
+      "display_name": "You've Been Warned",
+      "category": "Skin",
+      "character": "Nisha",
+      "default": false,
+      "index": 606
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Head_Enf006",
+      "display_name": "Admirable Admiral",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 303
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Head_Enf001",
+      "display_name": "Beany Badass",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Head_Ma_Enf04",
+      "display_name": "Bossanova's Bluster",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 732
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Head_Ma_Enf01",
+      "display_name": "Cable Ties",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 729
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Head_Enf011",
+      "display_name": "Champion of Eleseer",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 307
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Head_Enf007",
+      "display_name": "Cyber Scientist",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 304
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Head_Ma_Enf03",
+      "display_name": "Grille of the Trickster",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 731
+    },
+    {
+      "id": "GD_AllCustoms_petunia.Enforcer.Head_EnfPet",
+      "display_name": "Guardian Tusks",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 507
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Head_Enf003",
+      "display_name": "Hacker",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 301
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Head_Enf012",
+      "display_name": "Herald of the Eridian Night",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 308
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Head_Enf009",
+      "display_name": "Lunar Knight",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 306
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Head_Enf005",
+      "display_name": "Shock Trooper",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 302
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Head_Ma_Enf08",
+      "display_name": "Snowborg",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 734
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Head_Enf002",
+      "display_name": "Space Pirate",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 300
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Head_Ma_Enf02",
+      "display_name": "Special Enforces",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 730
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Head_Enf004",
+      "display_name": "Star Hawk",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Head_Ma_Enf07",
+      "display_name": "The Pardonator",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 733
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Head_Enf008",
+      "display_name": "Void Rocker",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 305
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.Enforcer.Head_Default",
+      "display_name": "Wilhelm",
+      "category": "Head",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_OrangeA",
+      "display_name": "Accented Tang",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 507
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_PinkA",
+      "display_name": "Awareness Pink",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 512
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_BlueF",
+      "display_name": "Beyond the Pale",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_OrangeC",
+      "display_name": "Bitter Pill",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 509
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_BlueD",
+      "display_name": "Blue Steel",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 481
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_OrangeE",
+      "display_name": "Burning Bright",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 511
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_RedD",
+      "display_name": "Cardinal Points",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 523
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_WhiteA",
+      "display_name": "Clean Slate",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 534
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_BlueA",
+      "display_name": "Columbia Falls",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 478
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_GreenE",
+      "display_name": "CRT Glow",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 497
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_CyanC",
+      "display_name": "Cyan Dipped",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 485
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_CyanE",
+      "display_name": "Cyan Shallows",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 487
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_CyanF",
+      "display_name": "Cyanide",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_DahlA",
+      "display_name": "Dahl Fatigues",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 488
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_DahlB",
+      "display_name": "Dahl NCO",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 489
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_DahlC",
+      "display_name": "Dahl Stencil",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 490
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_BlueG",
+      "display_name": "Deep Six Blue",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_YellowH",
+      "display_name": "Desert Warfare",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Skin_Ma_Enf09",
+      "display_name": "Digital Kamo",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 768
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_YellowB",
+      "display_name": "Dirty Lime",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 536
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_OrangeH",
+      "display_name": "Dustup",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_BlueB",
+      "display_name": "Earth Sky",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 479
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_GreenC",
+      "display_name": "Emerald Adder",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 495
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_BlueE",
+      "display_name": "Enforcement Blue",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 482
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Skin_Ma_Enf16",
+      "display_name": "Enforcerechaun",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 774
+    },
+    {
+      "id": "GD_AllCustoms_petunia.Enforcer.Skin_EnfPet",
+      "display_name": "Eridian Enhanced",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 512
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_YellowA",
+      "display_name": "Factory Specs",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 535
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_GreenD",
+      "display_name": "Fade to Green",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 496
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_CyanH",
+      "display_name": "Faded Hope",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_PurpleA",
+      "display_name": "Feature Purple",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 516
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_GrayA",
+      "display_name": "Form Factor",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 492
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_BlackA",
+      "display_name": "Functionality",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 477
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_RedE",
+      "display_name": "Fury Red",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 524
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_Gearbox",
+      "display_name": "Gearbox",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 491
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Skin_Ma_Enf06",
+      "display_name": "Going Clubbing",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_YellowE",
+      "display_name": "Goldenrod",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 539
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_GreenH",
+      "display_name": "Green Wash",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_OrangeD",
+      "display_name": "Haggard Orange",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 510
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_PurpleC",
+      "display_name": "Hero Suit",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 518
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Skin_Ma_Enf10",
+      "display_name": "Highlander",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 769
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_YellowF",
+      "display_name": "Highlighter",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_BlueH",
+      "display_name": "Horizon",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_GreenB",
+      "display_name": "Hydraulic Fluid Green",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 494
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_HyperionA",
+      "display_name": "Hyperion Boldness",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 498
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_HyperionB",
+      "display_name": "Hyperion Courage",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 499
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_HyperionC",
+      "display_name": "Hyperion Defender",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 500
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Skin_Ma_Enf07",
+      "display_name": "Ind-Transigent",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 766
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Skin_Ma_Enf11",
+      "display_name": "It's a Trick!",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 770
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_JakobsB",
+      "display_name": "Jakobs Ideals",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 502
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_JakobsC",
+      "display_name": "Jakobs Quality",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 503
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_JakobsA",
+      "display_name": "Jakobs Values",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 501
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_OrangeG",
+      "display_name": "Juicy Flesh",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_GreenA",
+      "display_name": "Jungle Vine",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 493
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_PinkB",
+      "display_name": "Just a Touch",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 513
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Skin_Ma_Enf12",
+      "display_name": "Lowlander",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 771
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Enforcer.Skin_MfrUnity",
+      "display_name": "Manufacturers Are Whatever",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 605
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Skin_Ma_Enf17",
+      "display_name": "Metal Spring",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 775
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_CyanG",
+      "display_name": "Night Manuevers",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_RedH",
+      "display_name": "Old Blood",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_YellowD",
+      "display_name": "Pale Gold",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 538
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_PinkD",
+      "display_name": "Pink Irony",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 515
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_PinkC",
+      "display_name": "Ranger Pink",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 514
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Skin_Ma_Enf05",
+      "display_name": "Raw Patriotism",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_RedB",
+      "display_name": "Redback",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 521
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_RedC",
+      "display_name": "Redextra",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 522
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_OrangeB",
+      "display_name": "Reflector",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 508
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Skin_Ma_Enf13",
+      "display_name": "Retro Stylin'",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 772
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Enforcer.Skin_Pcorn",
+      "display_name": "Robotic in Pink",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 606
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_GreenG",
+      "display_name": "Safari Green",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_BanditB",
+      "display_name": "Scav Oxidyze",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 475
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_BanditA",
+      "display_name": "Scav Rustbukkit",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 474
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_BanditC",
+      "display_name": "Scav Skorch",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 476
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_GreenF",
+      "display_name": "Sea Shadow",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_Cricket",
+      "display_name": "Snick-It Whites",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 542
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_MaliwanC",
+      "display_name": "Solace by Maliwan",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 506
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_MaliwanB",
+      "display_name": "Sophistication by Maliwan",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 505
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_BlueC",
+      "display_name": "Special Forces",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 480
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_MaliwanA",
+      "display_name": "Spirit by Maliwan",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 504
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_YellowG",
+      "display_name": "Swampman",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Skin_Ma_Enf04",
+      "display_name": "Tale it Like it Is",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 765
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_OrangeF",
+      "display_name": "Tarnished Orange",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_RedA",
+      "display_name": "Taste of Copper",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 520
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_TedioreB",
+      "display_name": "Tediore Aftermarket",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 526
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_TedioreA",
+      "display_name": "Tediore Economical",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 525
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_TedioreC",
+      "display_name": "Tediore Top Shelf",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 527
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Skin_Ma_Enf20",
+      "display_name": "The Calacanator",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 778
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Skin_Ma_Enf15",
+      "display_name": "The Crushinator",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 773
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Enforcer.Skin_MercDay",
+      "display_name": "The Spirit of Programming",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 604
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Skin_Ma_Enf18",
+      "display_name": "The Turkinator",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 776
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Skin_Ma_Enf19",
+      "display_name": "The Yule-a-nator",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 777
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_RedF",
+      "display_name": "Thorns",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_PurpleB",
+      "display_name": "Titan Clash",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 517
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_TorgueB",
+      "display_name": "Torgue Blast Point",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 529
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_TorgueA",
+      "display_name": "Torgue Nitrous",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 528
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_TorgueC",
+      "display_name": "Torgue Shock Front",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 530
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_CyanB",
+      "display_name": "Trenchbound",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 484
+    },
+    {
+      "id": "GD_AllCustoms_crocus.Enforcer.Skin_BHarvest",
+      "display_name": "Trick or Enhance",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 603
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_CyanA",
+      "display_name": "User Friendly",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 483
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_BL1",
+      "display_name": "Vault Hunter Prime",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 540
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_DigitalEd",
+      "display_name": "Vault Hunter Resplendent",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 541
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_PurpleD",
+      "display_name": "Violent Shade",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 519
+    },
+    {
+      "id": "GD_AllCustoms_Marigold.Enforcer.Skin_Ma_Enf08",
+      "display_name": "Violet Semper",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 767
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_VladofC",
+      "display_name": "Vladof Comradeship",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 533
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_VladofB",
+      "display_name": "Vladof Hammer",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 532
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_VladofA",
+      "display_name": "Vladof Worker",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 531
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_YellowC",
+      "display_name": "Warning Signs",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 537
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_CyanD",
+      "display_name": "Waterproof",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": false,
+      "index": 486
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Enforcer.Skin_RedG",
+      "display_name": "Weathered and Worn",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.Enforcer.Skin_Default",
+      "display_name": "Wilhelm's Battle Gear",
+      "category": "Skin",
+      "character": "Wilhelm",
+      "default": true
+    }
+  ]
+}

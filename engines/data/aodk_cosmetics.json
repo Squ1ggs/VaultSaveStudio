@@ -1,0 +1,6314 @@
+{
+  "game": "aodk",
+  "source": "Installed CustomizationDefinition objects and INT localization",
+  "packages": 1,
+  "count": 832,
+  "unlockable": 480,
+  "max_index": 767,
+  "entries": [
+    {
+      "id": "GD_DefaultCustoms_Orchid.Hovercraft.Skin_Default",
+      "display_name": "Default",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_DefaultCustoms_Sage.FanBoat.Skin_Default",
+      "display_name": "Default",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.BanditTech.Skin_Default",
+      "display_name": "Default Camo",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.Runner.Skin_Default",
+      "display_name": "Default Camo",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Anemone.BanditTech.Skin_PinUp",
+      "display_name": "Hats Off",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Anemone.Runner.Skin_PinUp",
+      "display_name": "Hats Off",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Anemone.BanditTech.Skin_Infect",
+      "display_name": "Infechnical",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Anemone.Runner.Skin_Effer",
+      "display_name": "Rainbow Runner",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Anemone.BanditTech.Skin_Effer",
+      "display_name": "Technical Spectacle",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Anemone.Runner.Skin_Infect",
+      "display_name": "Virulent Strain",
+      "category": "Skin",
+      "character": "All",
+      "default": true
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.Soldier.Head_Default",
+      "display_name": "Axton",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia04.Soldier.Head_SoldierHP04",
+      "display_name": "Bearded Justice",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Head_Soldier001",
+      "display_name": "Bone Blinder",
+      "category": "Head",
+      "character": "Axton",
+      "default": false,
+      "index": 564
+    },
+    {
+      "id": "GD_AllCustoms_CommDay2013.Soldier.Head_SoldierCD",
+      "display_name": "Call Down The Thunder",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Iris.Soldier.Head_Iris",
+      "display_name": "Chopper Topper",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Sage.Soldier.Head_SoldierSage",
+      "display_name": "Clever Boy",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Anemone.Soldier.Head_SoldHaz",
+      "display_name": "Colonel Mustard",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Soldier.Head_SoldHP01",
+      "display_name": "Covert Op",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lobelia.Soldier.Head_Lobelia",
+      "display_name": "Crown of Bones",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Head_Soldier038",
+      "display_name": "Dapper Gent",
+      "category": "Head",
+      "character": "Axton",
+      "default": false,
+      "index": 572
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Soldier.Head_SoldHP01b",
+      "display_name": "Ex-Axton",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Aster.Soldier.Head_SoldPawPaw",
+      "display_name": "Eye of the Beholder",
+      "category": "Head",
+      "character": "Axton",
+      "default": false,
+      "index": 759
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Head_Soldier013",
+      "display_name": "Gallant Grunt",
+      "category": "Head",
+      "character": "Axton",
+      "default": false,
+      "index": 568
+    },
+    {
+      "id": "GD_AllCustoms_allium.Soldier.Head_Turkey",
+      "display_name": "Get The Flock Outta Here",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Peony.Soldier.Head_SoldrPeony",
+      "display_name": "Goddess of Wisdom",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_LootChest2.Soldier.Head_LootChest2",
+      "display_name": "Goliath",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Head_Soldier007",
+      "display_name": "Grizzled Veteran",
+      "category": "Head",
+      "character": "Axton",
+      "default": false,
+      "index": 566
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Head_SoldierHJ",
+      "display_name": "Handsome Jack's Mask",
+      "category": "Head",
+      "character": "Axton",
+      "default": false,
+      "index": 574
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Soldier.Head_SoldierVday",
+      "display_name": "Head Case",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Soldier.Head_SoldHP01c",
+      "display_name": "Headbanger",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_allium.Soldier.Head_Snowman",
+      "display_name": "Ice to Meet You",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Head_Soldier017",
+      "display_name": "Medic Mantis",
+      "category": "Head",
+      "character": "Axton",
+      "default": false,
+      "index": 571
+    },
+    {
+      "id": "GD_AllCustoms_flax.Soldier.Head_Pumpkin",
+      "display_name": "Out of Your Gourd",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Head_Soldier015",
+      "display_name": "Radar Ranger",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Head_Soldier014",
+      "display_name": "Roguish Renegade",
+      "category": "Head",
+      "character": "Axton",
+      "default": false,
+      "index": 569
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Head_Soldier040",
+      "display_name": "Sandblaster",
+      "category": "Head",
+      "character": "Axton",
+      "default": false,
+      "index": 573
+    },
+    {
+      "id": "GD_AllCustoms_Orchid.Soldier.Head_SoOrchid",
+      "display_name": "Scurvy Dog",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Head_Soldier004",
+      "display_name": "Shadaloo Stylish",
+      "category": "Head",
+      "character": "Axton",
+      "default": false,
+      "index": 565
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia05.Soldier.Head_SoldierHP05",
+      "display_name": "Smile at the Devil",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Head_Soldier016",
+      "display_name": "Space Knight",
+      "category": "Head",
+      "character": "Axton",
+      "default": false,
+      "index": 570
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Head_Soldier003",
+      "display_name": "Special Edition: Snowblind",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Head_Soldier008",
+      "display_name": "The Hawk",
+      "category": "Head",
+      "character": "Axton",
+      "default": false,
+      "index": 567
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Soldier.Head_SoldierE",
+      "display_name": "To The Max",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Head_SoldierBL1",
+      "display_name": "Vault Veteran: Lancer",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Aster.Soldier.Head_SoldAster",
+      "display_name": "Warrior of Light",
+      "category": "Head",
+      "character": "Axton",
+      "default": false,
+      "index": 758
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Head_Soldier022",
+      "display_name": "Wetworker",
+      "category": "Head",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Soldier.Skin_SoPower",
+      "display_name": "Advanced Warfare",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_YellowB",
+      "display_name": "At Arms",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 494
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_RedD",
+      "display_name": "At Attention",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 481
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Soldier.Skin_SoldierE",
+      "display_name": "Axton P.I.",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_BlueG",
+      "display_name": "Axton's Blue Period",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.Soldier.Skin_Default",
+      "display_name": "Axton's Regulation Attire",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_BanditA",
+      "display_name": "Bandit Blood and Rust",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 432
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_BanditC",
+      "display_name": "Bandit Incineration",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 434
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_BanditB",
+      "display_name": "Bandit War Paint",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 433
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_BlackA",
+      "display_name": "Black Ops",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 435
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_BlueC",
+      "display_name": "Blue Bomber",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 438
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_BlueF",
+      "display_name": "Blue Serenity",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_GreenF",
+      "display_name": "Bluegrass",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_YellowH",
+      "display_name": "Bright Boy",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_YellowF",
+      "display_name": "Bright Idea",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_OrangeG",
+      "display_name": "Burning Love",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Anemone.Soldier.Skin_SoldAne",
+      "display_name": "Button Up",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Soldier.Skin_SoCool",
+      "display_name": "Crash Test Soldier",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_DahlB",
+      "display_name": "Dahl Efficiency",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 447
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_DahlA",
+      "display_name": "Dahl Elite",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 446
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_DahlC",
+      "display_name": "Dahl Predator",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 448
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_CyanC",
+      "display_name": "Dark and Light",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 443
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Soldier.Skin_SoZany",
+      "display_name": "Delicious Flesh",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_CyanE",
+      "display_name": "Denim Dynamo",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 445
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_CyanF",
+      "display_name": "Do or Die",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_YellowG",
+      "display_name": "Double Down Browntown",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_BlueH",
+      "display_name": "Fade to Blue",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_PinkC",
+      "display_name": "Fierce and Flowery",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 472
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_OrangeE",
+      "display_name": "Fire and Forget",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 469
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_Gearbox",
+      "display_name": "Gearbox",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 449
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_YellowD",
+      "display_name": "Golden Boy",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 496
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_GreenA",
+      "display_name": "Green Beret",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 451
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_GreenH",
+      "display_name": "Greenback",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_GreenE",
+      "display_name": "Greener Pastures",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 455
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_GreenD",
+      "display_name": "Greenhorn",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 454
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_GrayA",
+      "display_name": "Grey Matter",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 450
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_OrangeH",
+      "display_name": "Gruff Around the Edges",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_OrangeA",
+      "display_name": "He's On Fire",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 465
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_OrangeB",
+      "display_name": "Heating Up",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 466
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_HyperionB",
+      "display_name": "Hyperion Heroism",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 457
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_HyperionA",
+      "display_name": "Hyperion Honor",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 456
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_HyperionC",
+      "display_name": "Hyperion Hornet",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 458
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_OrangeD",
+      "display_name": "Ice and Fire",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 468
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_GreenC",
+      "display_name": "It's Kinda Easy Being Green",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 453
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_JakobsB",
+      "display_name": "Jakobs Family",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 460
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_JakobsC",
+      "display_name": "Jakobs Filigree",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 461
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_JakobsA",
+      "display_name": "Jakobs Old-Fashioned",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 459
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_BlueA",
+      "display_name": "Last Boy Scout",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 436
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_OrangeC",
+      "display_name": "Licking Flames",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 467
+    },
+    {
+      "id": "GD_AllCustoms_Lobelia.Soldier.Skin_Lobelia",
+      "display_name": "Lord of Justice",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_MaliwanB",
+      "display_name": "Maliwan Elegance",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 463
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_MaliwanC",
+      "display_name": "Maliwan Grace",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 464
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_MaliwanA",
+      "display_name": "Maliwan Style",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 462
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_RedH",
+      "display_name": "Marooned",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_allium.Soldier.Skin_Thanks",
+      "display_name": "May Power",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_BlueB",
+      "display_name": "Midnight Sky",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 437
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_RedE",
+      "display_name": "Miss O'Hara",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 482
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_YellowA",
+      "display_name": "Mister Blonde",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 493
+    },
+    {
+      "id": "GD_AllCustoms_Aster.Soldier.Skin_SoldAster",
+      "display_name": "Natural Twenty",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 766
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_BL1",
+      "display_name": "Pandoran Legend",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Sage.Soldier.Skin_Snake",
+      "display_name": "Patient",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_PinkA",
+      "display_name": "Pink Pandoracorn",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 470
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_PurpleD",
+      "display_name": "Purple Haze",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 477
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_PurpleC",
+      "display_name": "Purple Nurple",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 476
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_PurpleB",
+      "display_name": "Purple Prose",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 475
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_PurpleA",
+      "display_name": "Purple Sun",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 474
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia04.Soldier.Skin_SoldierHP04",
+      "display_name": "Quack Attack",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_PinkB",
+      "display_name": "Real Men Wear Pink",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 471
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_RedF",
+      "display_name": "Red Fraction",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_RedC",
+      "display_name": "Red Letter Day",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 480
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_RedG",
+      "display_name": "Red Right Hand",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_RedB",
+      "display_name": "Red Rover",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 479
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_CyanH",
+      "display_name": "Rough and Tumble",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_OrangeF",
+      "display_name": "Scurvy Prevention",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_BlueE",
+      "display_name": "Self Azured",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 440
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_CyanB",
+      "display_name": "Shadowy Warrior",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 442
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_BlueD",
+      "display_name": "Skyward",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 439
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_GreenG",
+      "display_name": "Snake in the Grass",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_DigitalEd",
+      "display_name": "Special Edition: Fired Up",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_CyanD",
+      "display_name": "Special Forces",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 444
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia05.Soldier.Skin_SoldierHP05",
+      "display_name": "Splattered With Red",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_CommDay2013.Soldier.Skin_SoldierCD",
+      "display_name": "Stand There and Bleed",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_TedioreB",
+      "display_name": "Tediore Customer Service",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 484
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_TedioreA",
+      "display_name": "Tediore Low Price",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 483
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_TedioreC",
+      "display_name": "Tediore Value",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 485
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_GreenB",
+      "display_name": "The Grass is Greener",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 452
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_YellowE",
+      "display_name": "The Man With the Golden Pun",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 497
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_PinkD",
+      "display_name": "The Pink Panzer",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 473
+    },
+    {
+      "id": "GD_AllCustoms_flax.Soldier.Skin_Wolf",
+      "display_name": "Thrilled and Killed",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_allium.Soldier.Skin_Xmas",
+      "display_name": "Tin Soldier",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_TorgueB",
+      "display_name": "Torgue Explosiveness",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 487
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_TorgueA",
+      "display_name": "Torgue High Octane",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 486
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_TorgueC",
+      "display_name": "Torgue Speed Demon",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 488
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_CyanA",
+      "display_name": "Twenty Thousand Leagues",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 441
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_CyanG",
+      "display_name": "Undah Da Sea",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Soldier.Skin_SoldierVday",
+      "display_name": "Unlucky in Love",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_VladofC",
+      "display_name": "Vladof Freedom",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 491
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_VladofA",
+      "display_name": "Vladof Revolution",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 489
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_VladofB",
+      "display_name": "Vladof Sickle",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 490
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_RedA",
+      "display_name": "Volcanic",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 478
+    },
+    {
+      "id": "GD_AllCustoms_Peony.Soldier.Skin_SoldrPeony",
+      "display_name": "Wandering Lance",
+      "category": "Skin",
+      "character": "Axton",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_WhiteA",
+      "display_name": "White Knight",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 492
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Soldier.Skin_YellowC",
+      "display_name": "Yellowjacket",
+      "category": "Skin",
+      "character": "Axton",
+      "default": false,
+      "index": 495
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Mechro.Head_MechroVday",
+      "display_name": "A Bone to Pick",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_CommDay2013.Mechro.Head_MechroCD",
+      "display_name": "A Bullet In Her Bonnet",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Head_Mechro036",
+      "display_name": "Bang Bangs",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_allium.Mechro.Head_Snowman",
+      "display_name": "Be Cool",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia04.Mechro.Head_MechroHP04",
+      "display_name": "Bright Idea",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Orchid.Mechro.Head_Mechro042",
+      "display_name": "Bullet Buccaneer",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Aster.Mechro.Head_MechroPawPaw",
+      "display_name": "Deadly Druid",
+      "category": "Head",
+      "character": "Gaige",
+      "default": false,
+      "index": 753
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Head_Mechro002",
+      "display_name": "Digitized Death",
+      "category": "Head",
+      "character": "Gaige",
+      "default": false,
+      "index": 511
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia05.Mechro.Head_MechroHP05",
+      "display_name": "Don't Stop the Beat",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_allium.Mechro.Head_Turkey",
+      "display_name": "Fowl Play",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Head_Mechro018",
+      "display_name": "Fragger",
+      "category": "Head",
+      "character": "Gaige",
+      "default": false,
+      "index": 515
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Mechro.Head_MechroHP01b",
+      "display_name": "Furry Ferocity",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_LootChest2.Mechro.Head_LootChest2",
+      "display_name": "Goliath",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Iris.Mechro.Head_Iris",
+      "display_name": "Grease Monkey",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Head_MechroHJ",
+      "display_name": "Handsome Jack's Mask",
+      "category": "Head",
+      "character": "Gaige",
+      "default": false,
+      "index": 519
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Mechro.Head_MechroHP01c",
+      "display_name": "Horned Child",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Anemone.Mechro.Head_MechroHaz",
+      "display_name": "Infector Gadget",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Head_Mechro008",
+      "display_name": "Keeping it Real",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Head_Mechro040",
+      "display_name": "Lovely Corpse",
+      "category": "Head",
+      "character": "Gaige",
+      "default": false,
+      "index": 518
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Head_Mechro009",
+      "display_name": "Mecha Wrecka",
+      "category": "Head",
+      "character": "Gaige",
+      "default": false,
+      "index": 513
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Head_Mechro001",
+      "display_name": "Metal Blood",
+      "category": "Head",
+      "character": "Gaige",
+      "default": false,
+      "index": 510
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Mechro.Head_MechroHP01",
+      "display_name": "Necrosis",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lobelia.Mechro.Head_Lobelia",
+      "display_name": "Neverending and Gory",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Sage.Mechro.Head_MechroSage",
+      "display_name": "Pithy Rejoinder",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Head_Mechro026",
+      "display_name": "Read All About It",
+      "category": "Head",
+      "character": "Gaige",
+      "default": false,
+      "index": 516
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Head_Mechro016",
+      "display_name": "Sinful Sweetheart",
+      "category": "Head",
+      "character": "Gaige",
+      "default": false,
+      "index": 514
+    },
+    {
+      "id": "GD_AllCustoms_flax.Mechro.Head_Pumpkin",
+      "display_name": "Smashing",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Head_Mechro035",
+      "display_name": "Speak No Evil",
+      "category": "Head",
+      "character": "Gaige",
+      "default": false,
+      "index": 517
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Mechro.Head_MechroEaster",
+      "display_name": "Stuck In My Craw",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Peony.Mechro.Head_MechroPeony",
+      "display_name": "The Girl From The Moon",
+      "category": "Head",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Aster.Mechro.Head_MechroAster",
+      "display_name": "Wayfarer Wizard",
+      "category": "Head",
+      "character": "Gaige",
+      "default": false,
+      "index": 752
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Head_Mechro005",
+      "display_name": "XXX",
+      "category": "Head",
+      "character": "Gaige",
+      "default": false,
+      "index": 512
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_CyanA",
+      "display_name": "A Misfit",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 453
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_RedG",
+      "display_name": "A Study in Red",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_BlueH",
+      "display_name": "Acid Washed",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_CommDay2013.Mechro.Skin_MechroCD",
+      "display_name": "Alive and Kicking",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_YellowG",
+      "display_name": "And Hell Followed With Her",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_OrangeB",
+      "display_name": "Angry Machine",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 478
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_BanditA",
+      "display_name": "Bandit Blood and Rust",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 444
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_BanditC",
+      "display_name": "Bandit Incineration",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 446
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_BanditB",
+      "display_name": "Bandit War Paint",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 445
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_WhiteA",
+      "display_name": "Beyond the Pale",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 504
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_BlueD",
+      "display_name": "Blue Sky",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 451
+    },
+    {
+      "id": "GD_AllCustoms_allium.Mechro.Skin_Thanks",
+      "display_name": "Bow Your Head",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_YellowE",
+      "display_name": "Break Some Jaws",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 509
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Mechro.Skin_MecZany",
+      "display_name": "Bring Out Your Dead",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_PurpleB",
+      "display_name": "Bring the Pain",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 487
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_BlueG",
+      "display_name": "Bye Bye Baby",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_RedD",
+      "display_name": "Candy Apple",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 493
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_PinkC",
+      "display_name": "Candy Cane",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 484
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_YellowA",
+      "display_name": "Candy Corn",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 505
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Mechro.Skin_MecPower",
+      "display_name": "Chaos Reigns",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_RedE",
+      "display_name": "Cherry Bomb",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 494
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_BlueF",
+      "display_name": "Chilling and Killing",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_OrangeF",
+      "display_name": "Citrus Salvation",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_PurpleA",
+      "display_name": "Clashing Colors",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 486
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_GrayA",
+      "display_name": "Colorblind",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 462
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_BlueE",
+      "display_name": "Cool as Ice",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 452
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_CyanG",
+      "display_name": "Cool Cool Cool",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_RedB",
+      "display_name": "Crimson Raiding",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 491
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_DahlB",
+      "display_name": "Dahl Efficiency",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 459
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_DahlA",
+      "display_name": "Dahl Elite",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 458
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_DahlC",
+      "display_name": "Dahl Predator",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 460
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_CyanD",
+      "display_name": "Dead Lincolns",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 456
+    },
+    {
+      "id": "GD_AllCustoms_allium.Mechro.Skin_Xmas",
+      "display_name": "Deathtrap's Little Helper",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_BlueB",
+      "display_name": "Denim Dynamite",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 449
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_CyanC",
+      "display_name": "Distorted Socially",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 455
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_GreenE",
+      "display_name": "Don't Call Her Green",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 467
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_CyanF",
+      "display_name": "Don't Drink the Water",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_BlueC",
+      "display_name": "Don't Feel Blue",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 450
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_OrangeE",
+      "display_name": "Ecstastic Tuesdays",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 481
+    },
+    {
+      "id": "GD_AllCustoms_Sage.Mechro.Skin_Leopard",
+      "display_name": "Elusive",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_GreenH",
+      "display_name": "Emerald Executioner",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_OrangeA",
+      "display_name": "Firestarter",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 477
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_Gearbox",
+      "display_name": "Gearbox",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 461
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_OrangeG",
+      "display_name": "Girly Rotten",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_GreenD",
+      "display_name": "Green Meanie",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 466
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_YellowD",
+      "display_name": "Gummi Worm",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 508
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_PinkB",
+      "display_name": "Gumming the Works",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 483
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_CyanE",
+      "display_name": "Horrible Religion",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 457
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Mechro.Skin_MechroEaster",
+      "display_name": "Hula Hellion",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_HyperionB",
+      "display_name": "Hyperion Heroism",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 469
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_HyperionA",
+      "display_name": "Hyperion Honor",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 468
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_HyperionC",
+      "display_name": "Hyperion Hornet",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 470
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_YellowH",
+      "display_name": "It's Always Sunny On Pandora",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_JakobsB",
+      "display_name": "Jakobs Family",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 472
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_JakobsC",
+      "display_name": "Jakobs Filigree",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 473
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_JakobsA",
+      "display_name": "Jakobs Old-Fashioned",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 471
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_PurpleC",
+      "display_name": "Joy Divide",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 488
+    },
+    {
+      "id": "GD_AllCustoms_Anemone.Mechro.Skin_MechroAne",
+      "display_name": "Killer Chemist",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_BlueA",
+      "display_name": "Lemon Swirl",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 448
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_YellowB",
+      "display_name": "Licorice Whip",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 506
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_GreenC",
+      "display_name": "Lime Lollipop",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 465
+    },
+    {
+      "id": "GD_AllCustoms_Lobelia.Mechro.Skin_Lobelia",
+      "display_name": "Lord of Wisdom",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_YellowF",
+      "display_name": "Loud and Proud",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_MaliwanB",
+      "display_name": "Maliwan Elegance",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 475
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_MaliwanC",
+      "display_name": "Maliwan Grace",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 476
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_MaliwanA",
+      "display_name": "Maliwan Style",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 474
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_OrangeC",
+      "display_name": "Miss Ramone",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 479
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_RedC",
+      "display_name": "Muddy and Bloody",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 492
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_BlackA",
+      "display_name": "None Blacker",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 447
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_PinkA",
+      "display_name": "Pink Pandoracorn",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 482
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_PinkD",
+      "display_name": "Pop and Rock",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 485
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_GreenG",
+      "display_name": "Punk You",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_PurpleD",
+      "display_name": "Pure Velvet",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 489
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_RedF",
+      "display_name": "Reddy Steddy Go",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_GreenF",
+      "display_name": "Reptillian Brain",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_RedA",
+      "display_name": "Rosy and Riveting",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 490
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Mechro.Skin_MechroVday",
+      "display_name": "Shillelagh Slaughterer",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_GreenA",
+      "display_name": "Snot Stew",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 463
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_GreenB",
+      "display_name": "Sour Apple",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 464
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_RedH",
+      "display_name": "Stark Raving",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia04.Mechro.Skin_MechroHP04",
+      "display_name": "Steampunk Rock",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_CyanB",
+      "display_name": "Steampunky",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 454
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_YellowC",
+      "display_name": "Stinger Missile",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 507
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_CyanH",
+      "display_name": "Streets Ahead",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia05.Mechro.Skin_MechroHP05",
+      "display_name": "Striped and Strapped",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Aster.Mechro.Skin_MechroAster",
+      "display_name": "Summoner Sickness",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 763
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_OrangeH",
+      "display_name": "Sun Blister",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_TedioreB",
+      "display_name": "Tediore Customer Service",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 496
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_TedioreA",
+      "display_name": "Tediore Low Price",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 495
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_TedioreC",
+      "display_name": "Tediore Value",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 497
+    },
+    {
+      "id": "GD_AllCustoms_Peony.Mechro.Skin_MechroPeony",
+      "display_name": "The Cosplay Singularity",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_flax.Mechro.Skin_Witch",
+      "display_name": "The Witching Hour",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_TorgueB",
+      "display_name": "Torgue Explosiveness",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 499
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_TorgueA",
+      "display_name": "Torgue High Octane",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 498
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_TorgueC",
+      "display_name": "Torgue Speed Demon",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 500
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_VladofC",
+      "display_name": "Vladof Freedom",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 503
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_VladofA",
+      "display_name": "Vladof Revolution",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 501
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_VladofB",
+      "display_name": "Vladof Sickle",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 502
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Mechro.Skin_MecCool",
+      "display_name": "Warm and Fuzzy",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Tulip.Mechro.Skin_OrangeD",
+      "display_name": "YESFX",
+      "category": "Skin",
+      "character": "Gaige",
+      "default": false,
+      "index": 480
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Psycho.Head_PsychoEaster",
+      "display_name": "AM I PRETTY NOW",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Psycho.Head_PsychoVday",
+      "display_name": "BONE DADDYYYYY",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia04.Psycho.Head_PsychoHP04",
+      "display_name": "BREATHE DEEP",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Anemone.Psycho.Head_PsychHaz",
+      "display_name": "BREATHE IT IN YOUR BONES",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Head_Psycho009",
+      "display_name": "CHOKE IT OUTTA ME",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Head_Psycho012",
+      "display_name": "COMING FOR YOU",
+      "category": "Head",
+      "character": "Krieg",
+      "default": false,
+      "index": 730
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Head_Psycho005",
+      "display_name": "DOUBLE SUPLEX TIME",
+      "category": "Head",
+      "character": "Krieg",
+      "default": false,
+      "index": 724
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia05.Psycho.Head_PsychoHP05",
+      "display_name": "GLUG GLUG GLUG",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Head_PsychoJack",
+      "display_name": "GO TO HELL DIE DIE DIE",
+      "category": "Head",
+      "character": "Krieg",
+      "default": false,
+      "index": 731
+    },
+    {
+      "id": "GD_AllCustoms_LootChest2.Psycho.Head_LootChest2",
+      "display_name": "GOLIATH",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Head_Psycho008",
+      "display_name": "HAHAHAHAHAH",
+      "category": "Head",
+      "character": "Krieg",
+      "default": false,
+      "index": 727
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Head_Psycho010",
+      "display_name": "HELL OF AN UNDERBITE",
+      "category": "Head",
+      "character": "Krieg",
+      "default": false,
+      "index": 728
+    },
+    {
+      "id": "GD_AllCustoms_Aster.Psycho.Head_PsychoPawPaw",
+      "display_name": "I AM BECOME DEATH",
+      "category": "Head",
+      "character": "Krieg",
+      "default": false,
+      "index": 761
+    },
+    {
+      "id": "GD_AllCustoms_allium.Psycho.Head_Turkey",
+      "display_name": "I AM DELICIOUS",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Head_Psycho004",
+      "display_name": "I CAN'T BREATHE IN THIS",
+      "category": "Head",
+      "character": "Krieg",
+      "default": false,
+      "index": 723
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Head_Psycho003",
+      "display_name": "I HEAR YOUR BLOOD",
+      "category": "Head",
+      "character": "Krieg",
+      "default": false,
+      "index": 722
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia04.Psycho.Head_PsychoHP04B",
+      "display_name": "I WANNA BE WANTED",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_allium.Psycho.Head_Snowman",
+      "display_name": "I'M MELTIIIING",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Head_Psycho_DLC1",
+      "display_name": "KEELHAUL YOUR INFANT",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Head_Psycho002",
+      "display_name": "LONG LIVE THE MEAT",
+      "category": "Head",
+      "character": "Krieg",
+      "default": false,
+      "index": 721
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Head_Psycho011",
+      "display_name": "LOOK IN MY EYE DAMMIT",
+      "category": "Head",
+      "character": "Krieg",
+      "default": false,
+      "index": 729
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Head_Psycho_DLC3",
+      "display_name": "MASKS MAKE ME LOOK FAT",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia04.Psycho.Head_PsychoHP04D",
+      "display_name": "MY AXE IS THIRSTY",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Aster.Psycho.Head_PsychoAster",
+      "display_name": "MY EARS ARE RINGING",
+      "category": "Head",
+      "character": "Krieg",
+      "default": false,
+      "index": 760
+    },
+    {
+      "id": "GD_AllCustoms_flax.Psycho.Head_Pumpkin",
+      "display_name": "MY HEAD IS NOW A PUMPKIN",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Head_Psycho006",
+      "display_name": "MY MIND IS A PRISON",
+      "category": "Head",
+      "character": "Krieg",
+      "default": false,
+      "index": 725
+    },
+    {
+      "id": "GD_AllCustoms_Peony.Psycho.Head_PsychoPeony",
+      "display_name": "PUT A SHANK INTO BOBBY",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_CommDay2013.Psycho.Head_PsychoCD",
+      "display_name": "REACH FOR THE SKIS",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia04.Psycho.Head_PsychoHP04C",
+      "display_name": "SPLITTING HEADACHE HAHAHA",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Head_Psycho007",
+      "display_name": "STAY IN SCHOOL KIDS",
+      "category": "Head",
+      "character": "Krieg",
+      "default": false,
+      "index": 726
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Head_Psycho001",
+      "display_name": "TURN AROUND DO IT",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lobelia.Psycho.Head_Lobelia",
+      "display_name": "WEAR YOUR TORSO LIKE A HAT",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Head_Psycho_DLC2",
+      "display_name": "ZEN AND THE ART OF MEAT",
+      "category": "Head",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_YellowD",
+      "display_name": "BABY APPETIZERS",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 719
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia04.Psycho.Skin_PsychoHP04D",
+      "display_name": "BATHE IN THE GORE",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Psycho.Skin_PsychoEaster",
+      "display_name": "BEEN WORKING ON MY TAN",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_BlackA",
+      "display_name": "BLACK AS DAY",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 658
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_BlueC",
+      "display_name": "BLUE BULLSEYE ON MY CHEST",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 661
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_BlueA",
+      "display_name": "CAN YOU HEAR MY PANTS",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 659
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_GreenF",
+      "display_name": "CAN'T CAN'T CAN'T DO IT",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_RedB",
+      "display_name": "CRIMSON WAVE MR HALL",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 702
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia04.Psycho.Skin_PsychoHP04C",
+      "display_name": "CROSSED THE LINE",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_BlueE",
+      "display_name": "DON'T MAKE ME CALM DOWN",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 663
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_YellowH",
+      "display_name": "DON'T MAKE ME DO IT",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_PinkC",
+      "display_name": "DON'T SNIFF MY NIPPLES",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 695
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_CyanE",
+      "display_name": "DON'T STOP PLEASE HELP ME",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 668
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_OrangeH",
+      "display_name": "DON'T TOUCH MY COMB",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia05.Psycho.Skin_PsychoHP05",
+      "display_name": "DRINK IT DOWN",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_PinkA",
+      "display_name": "EAT THE PRETTY PONY",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 693
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_MaliwanB",
+      "display_name": "ELEGANT INTESTINES",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 686
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_PinkD",
+      "display_name": "EVERYTHING IS FINE",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 696
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_OrangeD",
+      "display_name": "FEEL THE MEAT",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 691
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_RedA",
+      "display_name": "FIRE A CROWDED BUILDING",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 701
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_YellowC",
+      "display_name": "FLOAT AND STING LIKE MEAT",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 718
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_VladofC",
+      "display_name": "FREE TO MURDER YOU",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 714
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_OrangeG",
+      "display_name": "GAUZE IT YOU IDIOT",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_MaliwanA",
+      "display_name": "GET STYLED UPON",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 685
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_GreenE",
+      "display_name": "GLOWY PANTS",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 678
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_RedG",
+      "display_name": "HNNNNNNG",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_OrangeA",
+      "display_name": "HOT NIPPLES HOT HOT HOT",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 688
+    },
+    {
+      "id": "GD_AllCustoms_CommDay2013.Psycho.Skin_PsychoCD",
+      "display_name": "HOW DO I VESTS",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_GrayA",
+      "display_name": "HOW DO YOU SPELL NOSTLGA",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 673
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_GreenB",
+      "display_name": "I AM A FASHION",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 675
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_Tribal",
+      "display_name": "I AM THE ONLY ONE LEFT",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_BlueH",
+      "display_name": "I CAN SMELL MYSELF",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_BlueF",
+      "display_name": "I CAN'T HEAR YOU SHUT UP",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_YellowG",
+      "display_name": "I CAN'T I CAN'T I CAN'T",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_Gearbox",
+      "display_name": "I SEE THE FACE OF GOD",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 672
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia04.Psycho.Skin_PsychoHP04B",
+      "display_name": "I'LL NEVER GO BACK",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_YellowE",
+      "display_name": "I'LL SNORT YOUR SCABS",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 720
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Psycho.Skin_PsychoVday",
+      "display_name": "I'LL TEAR YOUR LEAVES OFF",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_PurpleC",
+      "display_name": "I'M A MEAT THROWING STAR",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 699
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_CyanA",
+      "display_name": "I'M GONNA VOMIT",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 664
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_VladofA",
+      "display_name": "I'M NOT REVOLTING",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 712
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_BanditC",
+      "display_name": "INCINERATE MEEEEEEE",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 657
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_YellowF",
+      "display_name": "INJECT THE PAIN",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_PinkB",
+      "display_name": "IT'S WRONG ALL WRONG",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 694
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_BlueD",
+      "display_name": "JEEEEEEEEEEEEEANS",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 662
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_DahlB",
+      "display_name": "LEAVE NO MAN UNEATEN",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 670
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_HyperionA",
+      "display_name": "LEG STRIPE YEEEAH",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 679
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_TedioreB",
+      "display_name": "LET ME SERVICE YOU",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 707
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_RedF",
+      "display_name": "LICK THE MARROW",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_TedioreA",
+      "display_name": "LIFE IS CHEAP",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 706
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_CyanF",
+      "display_name": "LISTEN TO YOUR MOTHER",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lobelia.Psycho.Skin_Lobelia",
+      "display_name": "LORD OF MEAT",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_DahlA",
+      "display_name": "MEAT MARINE",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 669
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_JakobsB",
+      "display_name": "METAL PANTS OF METAL",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 683
+    },
+    {
+      "id": "GD_AllCustoms_Anemone.Psycho.Skin_PsychAne",
+      "display_name": "MY BLISTERS HAVE BLISTERS",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Aster.Psycho.Skin_PsychoAster",
+      "display_name": "MY FANTASIES INVOLVE BLOOD",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 767
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_JakobsA",
+      "display_name": "MY LEFT BOOB SAYS ''OBS''",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 682
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_HyperionC",
+      "display_name": "MY PANTS ARE BEES",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 681
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_GreenA",
+      "display_name": "MY PANTS HAVE DOTS",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 674
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_OrangeB",
+      "display_name": "NEVER STOP CRYING",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 689
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_OrangeC",
+      "display_name": "NO NO NO NO NO",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 690
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_JakobsC",
+      "display_name": "ON GOLDEN CROTCH",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 684
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_HyperionB",
+      "display_name": "OTHER LEG STRIPE YEEEAH",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 680
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_OrangeF",
+      "display_name": "PAIN IS EVERYTHING",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_BanditB",
+      "display_name": "PAINT THE WAR DO IT",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 656
+    },
+    {
+      "id": "GD_AllCustoms_allium.Psycho.Skin_Thanks",
+      "display_name": "PAINUCOPIA",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_GreenC",
+      "display_name": "PEEL THE SKIN",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 676
+    },
+    {
+      "id": "GD_AllCustoms_Peony.Psycho.Skin_PsychoPeony",
+      "display_name": "PICK THE SCAV",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_BlueG",
+      "display_name": "POOP TRAIN CONDUCTOR",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_PurpleD",
+      "display_name": "PURR LIKE A DEAD KITTEN",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 700
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_RedE",
+      "display_name": "SALT IT ALL",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 705
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_VladofB",
+      "display_name": "SICKLE TO THE EYE SEE RED",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 713
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_DahlC",
+      "display_name": "SIR YES SIR YES SIR YES",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 671
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_OrangeE",
+      "display_name": "SLURP IT ALL DOWN",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 692
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_CyanG",
+      "display_name": "SO DAPPER",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_TorgueC",
+      "display_name": "SOMEBODY CALL A DEMON",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 711
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_YellowB",
+      "display_name": "SPLEEN FIESTA",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 717
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_GreenH",
+      "display_name": "SPLIT YOU OPEN COWARD",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_RedC",
+      "display_name": "STEP ON IT EAT THE GUTS",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 703
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_CyanB",
+      "display_name": "STILL HEAR THE SCREAMIES",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 665
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_BlueB",
+      "display_name": "STOP LAUGHING AT ME",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 660
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_GreenG",
+      "display_name": "SUCK MY RIBCAGE",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_PurpleB",
+      "display_name": "TAKE A NAP IN YOUR SKULL",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 698
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_CyanH",
+      "display_name": "THE BLOOD IS CRUSTING",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia04.Psycho.Skin_PsychoHP04",
+      "display_name": "THE DARK LEAKS OUTTA ME",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_RedD",
+      "display_name": "THUMB IN THE WOUND",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 704
+    },
+    {
+      "id": "GD_AllCustoms_flax.Psycho.Skin_Frank",
+      "display_name": "TRICKS ARE TREATS",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_BanditA",
+      "display_name": "TRUSTY RUSTY",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 655
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_CyanD",
+      "display_name": "USE YOUR INSIDE VOICE",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 667
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_TedioreC",
+      "display_name": "VALUE OUR PAIN TOGETHER",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 708
+    },
+    {
+      "id": "GD_AllCustoms_allium.Psycho.Skin_Xmas",
+      "display_name": "WARM AND TOASTY",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_PurpleA",
+      "display_name": "WHAAAAAAT",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 697
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_MaliwanC",
+      "display_name": "WHERE ARE YOU GRACE",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 687
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_TorgueA",
+      "display_name": "WHO SAID OCTOPUS",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 709
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_RedH",
+      "display_name": "WHO THREW THAT",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_YellowA",
+      "display_name": "WHY DOES IT SAY ''ANGLE''",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 716
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_GreenD",
+      "display_name": "WHYYYYYYYY",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 677
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_TorgueB",
+      "display_name": "YES YES YES EXPLODE YES",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 710
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_WhiteA",
+      "display_name": "YOU BASTARD",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 715
+    },
+    {
+      "id": "GD_AllCustoms_Lilac.Psycho.Skin_CyanC",
+      "display_name": "YOUR EYES TASTE LIKE CHEESE",
+      "category": "Skin",
+      "character": "Krieg",
+      "default": false,
+      "index": 666
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Head_Siren015",
+      "display_name": "A Crying Shame",
+      "category": "Head",
+      "character": "Maya",
+      "default": false,
+      "index": 577
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Head_Siren018",
+      "display_name": "Admiral Asskick",
+      "category": "Head",
+      "character": "Maya",
+      "default": false,
+      "index": 579
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Head_Siren004",
+      "display_name": "Alkaline Mistress",
+      "category": "Head",
+      "character": "Maya",
+      "default": false,
+      "index": 575
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Siren.Head_SirenHP01",
+      "display_name": "Ascendant",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Siren.Head_SirenVday",
+      "display_name": "Bad to The...",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lobelia.Siren.Head_Lobelia",
+      "display_name": "Blight of the Valkyries",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Siren.Head_SirenEaster",
+      "display_name": "Can O' Worms",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_CommDay2013.Siren.Head_SirenCD",
+      "display_name": "Closing Time",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_allium.Siren.Head_Snowman",
+      "display_name": "Cold Blooded",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Head_Siren022",
+      "display_name": "Cold Steel",
+      "category": "Head",
+      "character": "Maya",
+      "default": false,
+      "index": 580
+    },
+    {
+      "id": "GD_AllCustoms_Orchid.Siren.Head_SiOrchid",
+      "display_name": "Cutthroat Combatant",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Aster.Siren.Head_SirenAster",
+      "display_name": "Elven Eliminator",
+      "category": "Head",
+      "character": "Maya",
+      "default": false,
+      "index": 756
+    },
+    {
+      "id": "GD_AllCustoms_allium.Siren.Head_Turkey",
+      "display_name": "For The Birds",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_LootChest2.Siren.Head_LootChest2",
+      "display_name": "Goliath",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Head_SirenHJ",
+      "display_name": "Handsome Jack's Mask",
+      "category": "Head",
+      "character": "Maya",
+      "default": false,
+      "index": 585
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Head_Siren025",
+      "display_name": "Kawaii Killer",
+      "category": "Head",
+      "character": "Maya",
+      "default": false,
+      "index": 582
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.Siren.Head_Default",
+      "display_name": "Maya",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Head_Siren023",
+      "display_name": "Metal Fear",
+      "category": "Head",
+      "character": "Maya",
+      "default": false,
+      "index": 581
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Head_Siren007",
+      "display_name": "Nevermore",
+      "category": "Head",
+      "character": "Maya",
+      "default": false,
+      "index": 576
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Head_Siren030",
+      "display_name": "One-Eye Spy",
+      "category": "Head",
+      "character": "Maya",
+      "default": false,
+      "index": 584
+    },
+    {
+      "id": "GD_AllCustoms_flax.Siren.Head_Pumpkin",
+      "display_name": "Patch That Up",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia04.Siren.Head_SirenHP04",
+      "display_name": "Phaselock and Roll",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Siren.Head_SirenHP01c",
+      "display_name": "Pigtail Pugilist",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Iris.Siren.Head_Iris",
+      "display_name": "Pretty in Punk",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia05.Siren.Head_SirenHP05",
+      "display_name": "Professor of Pain",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Head_Siren017",
+      "display_name": "Shrapnel Slayer",
+      "category": "Head",
+      "character": "Maya",
+      "default": false,
+      "index": 578
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Head_Siren011",
+      "display_name": "Sleek and Suave",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Head_Siren009",
+      "display_name": "Special Edition: Clean Shave",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Peony.Siren.Head_SirenPeony",
+      "display_name": "Spin the Cylinder",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Aster.Siren.Head_SirenPawPaw",
+      "display_name": "Stygian Sorcerer",
+      "category": "Head",
+      "character": "Maya",
+      "default": false,
+      "index": 757
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Head_Siren005",
+      "display_name": "The Sidewinder",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Siren.Head_SirenHP01b",
+      "display_name": "Throatcutter",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Head_Siren028",
+      "display_name": "Til Death Do Us Part",
+      "category": "Head",
+      "character": "Maya",
+      "default": false,
+      "index": 583
+    },
+    {
+      "id": "GD_AllCustoms_Anemone.Siren.Head_SirenHaz",
+      "display_name": "Toxic Defender",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Sage.Siren.Head_SirenSage",
+      "display_name": "Trigger Pull",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Head_SirenBL1",
+      "display_name": "Vault Veteran: Dr. Crazy",
+      "category": "Head",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Siren.Skin_SiZany",
+      "display_name": "A Quick Death",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_RedF",
+      "display_name": "A Rose is a Rose",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_WhiteA",
+      "display_name": "All-Seeing Eye",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 360
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_YellowA",
+      "display_name": "Angled Mosquito",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 361
+    },
+    {
+      "id": "GD_AllCustoms_flax.Siren.Skin_Mummy",
+      "display_name": "Are You My Mummy",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_BlueC",
+      "display_name": "Azure Wave",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 306
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_BanditA",
+      "display_name": "Bandit Blood and Rust",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 300
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_BanditC",
+      "display_name": "Bandit Incineration",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 302
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_BanditB",
+      "display_name": "Bandit War Paint",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 301
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_OrangeC",
+      "display_name": "Bittersweet Ninja",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 335
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_RedC",
+      "display_name": "Black Widow",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 348
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_CyanG",
+      "display_name": "Blackest Night",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_OrangeG",
+      "display_name": "Bloody Orange",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_BlueB",
+      "display_name": "Blue Widow",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 305
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_BlueH",
+      "display_name": "Broken Sky",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_OrangeF",
+      "display_name": "Bronze Age",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_RedD",
+      "display_name": "Cardinal Sin",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 349
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_CyanF",
+      "display_name": "Classy",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_GrayA",
+      "display_name": "Clean Slate",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 318
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_RedE",
+      "display_name": "Crimson Fastness",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 350
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_CyanD",
+      "display_name": "Cyan Dreams",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 312
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_DahlB",
+      "display_name": "Dahl Efficiency",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 315
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_DahlA",
+      "display_name": "Dahl Elite",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 314
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_DahlC",
+      "display_name": "Dahl Predator",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 316
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_BlackA",
+      "display_name": "Dark Focus",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 303
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_RedB",
+      "display_name": "Dark Scarlet",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 347
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_BlueG",
+      "display_name": "Darkest Blue",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_BlueE",
+      "display_name": "Deep Blue She",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 308
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia05.Siren.Skin_SirenHP05",
+      "display_name": "Dial M for Maya",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Siren.Skin_SirenEaster",
+      "display_name": "Dolphins Are Badass",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_YellowE",
+      "display_name": "Ecstasy in Gold",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 365
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_CyanE",
+      "display_name": "Elven Glamour",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 313
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_GreenC",
+      "display_name": "Emerald Hornet",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 321
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_CyanB",
+      "display_name": "Empress",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 310
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Siren.Skin_SiPower",
+      "display_name": "Ethereal",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Siren.Skin_SirenVday",
+      "display_name": "Fenian Femme",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_YellowC",
+      "display_name": "Fright of the Bumblebee",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 363
+    },
+    {
+      "id": "GD_AllCustoms_Sage.Siren.Skin_WTiger",
+      "display_name": "Frozen Wrath",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 588
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_Gearbox",
+      "display_name": "Gearbox",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 317
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_GreenD",
+      "display_name": "Gecko",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 322
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_YellowG",
+      "display_name": "Golden Brown",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_GreenH",
+      "display_name": "Green as Envy",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_GreenB",
+      "display_name": "Greenblood",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 320
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_BlueD",
+      "display_name": "Gunmetal Blue",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 307
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_BlueF",
+      "display_name": "Gunslinger",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Anemone.Siren.Skin_SirenAne",
+      "display_name": "Hazardous Immaterial",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Aster.Siren.Skin_SirenAster",
+      "display_name": "Her Violent Nature",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 765
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_HyperionB",
+      "display_name": "Hyperion Heroism",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 325
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_HyperionA",
+      "display_name": "Hyperion Honor",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 324
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_HyperionC",
+      "display_name": "Hyperion Hornet",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 326
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_PurpleC",
+      "display_name": "Indigo Lady",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 344
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_CyanH",
+      "display_name": "Insecticide",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_JakobsB",
+      "display_name": "Jakobs Family",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 328
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_JakobsC",
+      "display_name": "Jakobs Filigree",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 329
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_JakobsA",
+      "display_name": "Jakobs Old-Fashioned",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 327
+    },
+    {
+      "id": "GD_AllCustoms_CommDay2013.Siren.Skin_SirenCD",
+      "display_name": "Last Call",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_PurpleB",
+      "display_name": "Light Urple",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 343
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_PinkD",
+      "display_name": "Lilac Combatant",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 341
+    },
+    {
+      "id": "GD_AllCustoms_Lobelia.Siren.Skin_Lobelia",
+      "display_name": "Lord of Power",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_PurpleA",
+      "display_name": "Loud and Proud",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 342
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Siren.Skin_SiCool",
+      "display_name": "Love and Death",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_MaliwanB",
+      "display_name": "Maliwan Elegance",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 331
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_MaliwanC",
+      "display_name": "Maliwan Grace",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 332
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_MaliwanA",
+      "display_name": "Maliwan Style",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 330
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.Siren.Skin_Default",
+      "display_name": "Maya's Combat Outfit",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_YellowB",
+      "display_name": "Mellow Yellow",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 362
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_PinkC",
+      "display_name": "Ninja Rose",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 340
+    },
+    {
+      "id": "GD_AllCustoms_allium.Siren.Skin_Thanks",
+      "display_name": "No Thanks",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_OrangeB",
+      "display_name": "Nothing Rhymes with Orange",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 334
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_OrangeE",
+      "display_name": "Orange You Glad…",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 337
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_BL1",
+      "display_name": "Pandoran Legend",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_PinkA",
+      "display_name": "Pink Pandoracorn",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 338
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_PinkB",
+      "display_name": "Pretty and Pink",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 339
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_GreenE",
+      "display_name": "Preying Mantis",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 323
+    },
+    {
+      "id": "GD_AllCustoms_allium.Siren.Skin_Xmas",
+      "display_name": "Red-Nosed Paindeer",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_RedH",
+      "display_name": "Reddish",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_RedG",
+      "display_name": "Rose Tailor",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_RedA",
+      "display_name": "Ruby Wings",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 346
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_YellowF",
+      "display_name": "Slice of Fried Gold",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_OrangeH",
+      "display_name": "Sound and Fury",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_DigitalEd",
+      "display_name": "Special Edition: Fired Up",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_YellowH",
+      "display_name": "Spicy Brown Mustard",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_CyanA",
+      "display_name": "Starry",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 309
+    },
+    {
+      "id": "GD_AllCustoms_Peony.Siren.Skin_SirenPeony",
+      "display_name": "Strangle a Puppy",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_GreenA",
+      "display_name": "Supergreen",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 319
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_OrangeD",
+      "display_name": "Tangerine Dreaming",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 336
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_TedioreB",
+      "display_name": "Tediore Customer Service",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 352
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_TedioreA",
+      "display_name": "Tediore Low Price",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 351
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_TedioreC",
+      "display_name": "Tediore Value",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 353
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_CyanC",
+      "display_name": "To the Rescue",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 311
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_TorgueB",
+      "display_name": "Torgue Explosiveness",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 355
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_TorgueA",
+      "display_name": "Torgue High Octane",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 354
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_TorgueC",
+      "display_name": "Torgue Speed Demon",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 356
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia04.Siren.Skin_SirenHP04",
+      "display_name": "Vaguely Outrageous",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_OrangeA",
+      "display_name": "Vault Burst",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 333
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_BlueA",
+      "display_name": "Vault Dweller",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 304
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_GreenG",
+      "display_name": "Verdant Violence",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_PurpleD",
+      "display_name": "Violent Violet",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 345
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_VladofC",
+      "display_name": "Vladof Freedom",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 359
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_VladofA",
+      "display_name": "Vladof Revolution",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 357
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_VladofB",
+      "display_name": "Vladof Sickle",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 358
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_YellowD",
+      "display_name": "White Gold",
+      "category": "Skin",
+      "character": "Maya",
+      "default": false,
+      "index": 364
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Siren.Skin_GreenF",
+      "display_name": "Wise Grasshopper",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Sage.Siren.Skin_Tiger",
+      "display_name": "Wrath",
+      "category": "Skin",
+      "character": "Maya",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Head_Merc006",
+      "display_name": "A Sense of Dread",
+      "category": "Head",
+      "character": "Salvador",
+      "default": false,
+      "index": 601
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Head_Merc009",
+      "display_name": "Boatmurderer",
+      "category": "Head",
+      "character": "Salvador",
+      "default": false,
+      "index": 604
+    },
+    {
+      "id": "GD_AllCustoms_Aster.Mercenary.Head_MercPawPaw",
+      "display_name": "Born of Dragons",
+      "category": "Head",
+      "character": "Salvador",
+      "default": false,
+      "index": 755
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Head_Merc008",
+      "display_name": "Bowler Badass",
+      "category": "Head",
+      "character": "Salvador",
+      "default": false,
+      "index": 603
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Head_Merc010",
+      "display_name": "Breaking Bald",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Mercenary.Head_MercE",
+      "display_name": "Crabby",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Mercenary.Head_MercHP01b",
+      "display_name": "El Diablo",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Head_Merc005",
+      "display_name": "Gearhead",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_LootChest2.Merc.Head_LootChest2",
+      "display_name": "Goliath",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia05.Mercenary.Head_MercHP05",
+      "display_name": "Gratuitous Grimace",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Head_MercHJ",
+      "display_name": "Handsome Jack's Mask",
+      "category": "Head",
+      "character": "Salvador",
+      "default": false,
+      "index": 607
+    },
+    {
+      "id": "GD_AllCustoms_Anemone.Mercenary.Head_MercHaz",
+      "display_name": "Hazardous Hombre",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_flax.Mercenary.Head_Pumpkin",
+      "display_name": "Hollowed",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Peony.Mercenary.Head_MercPeony",
+      "display_name": "Machine Meets Man",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Mercenary.Head_MercHP01c",
+      "display_name": "Major Malfunction",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Head_Merc004",
+      "display_name": "Marshall Mustache",
+      "category": "Head",
+      "character": "Salvador",
+      "default": false,
+      "index": 600
+    },
+    {
+      "id": "GD_AllCustoms_Sage.Mercenary.Head_MercSage",
+      "display_name": "Mustache of Legend",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Orchid.Mercenary.Head_MOrchid",
+      "display_name": "Not-So-Jolly Roger",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Iris.Mercenary.Head_Iris",
+      "display_name": "Nutz and Boltz",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Head_Merc002",
+      "display_name": "Pistola",
+      "category": "Head",
+      "character": "Salvador",
+      "default": false,
+      "index": 598
+    },
+    {
+      "id": "GD_AllCustoms_Lobelia.Mercenary.Head_Lobelia",
+      "display_name": "Pointed Argument",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Head_Merc001",
+      "display_name": "Rasta-nefarious",
+      "category": "Head",
+      "character": "Salvador",
+      "default": false,
+      "index": 597
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia04.Mercenary.Head_MercHP04",
+      "display_name": "Refined Ruffian",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.Mercenary.Head_Default",
+      "display_name": "Salvador",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_allium.Mercenary.Head_Snowman",
+      "display_name": "Snow Problem",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Head_Merc013",
+      "display_name": "Special Edition: Private Eyes",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_allium.Mercenary.Head_Turkey",
+      "display_name": "Stay Hungry",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Head_Merc011",
+      "display_name": "Superduperfly",
+      "category": "Head",
+      "character": "Salvador",
+      "default": false,
+      "index": 605
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Head_Merc003",
+      "display_name": "The Baron",
+      "category": "Head",
+      "character": "Salvador",
+      "default": false,
+      "index": 599
+    },
+    {
+      "id": "GD_AllCustoms_CommDay2013.Mercenary.Head_MercCD",
+      "display_name": "The Beard With No Name",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Aster.Mercenary.Head_MercAster",
+      "display_name": "The Beast Within",
+      "category": "Head",
+      "character": "Salvador",
+      "default": false,
+      "index": 754
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Head_Merc007",
+      "display_name": "Top Card",
+      "category": "Head",
+      "character": "Salvador",
+      "default": false,
+      "index": 602
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Mercenary.Head_MercVday",
+      "display_name": "Using Your Head",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Head_MercBL1",
+      "display_name": "Vault Veteran: Sledgehammer",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Head_Merc012",
+      "display_name": "Wizened Warrior",
+      "category": "Head",
+      "character": "Salvador",
+      "default": false,
+      "index": 606
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Mercenary.Head_MercHP01",
+      "display_name": "ZerkerBot2000",
+      "category": "Head",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_GreenB",
+      "display_name": "A Green Day",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 518
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_CyanG",
+      "display_name": "Aggression",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_YellowB",
+      "display_name": "Amarillo",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 560
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_CyanD",
+      "display_name": "Anger Issues",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 510
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_OrangeD",
+      "display_name": "Annoying Orange",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 534
+    },
+    {
+      "id": "GD_AllCustoms_Peony.Mercenary.Skin_MercPeony",
+      "display_name": "Ashes of New Haven",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_BanditA",
+      "display_name": "Bandit Blood and Rust",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 498
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_BanditC",
+      "display_name": "Bandit Incineration",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 500
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_BanditB",
+      "display_name": "Bandit War Paint",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 499
+    },
+    {
+      "id": "GD_AllCustoms_Aster.Mercenary.Skin_MercAster",
+      "display_name": "Bear Naked",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 764
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_BlueH",
+      "display_name": "Black and Blue",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_BlackA",
+      "display_name": "Black is Back",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 501
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_PinkC",
+      "display_name": "Blacklight",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 538
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_CyanF",
+      "display_name": "Blanco y Turquesa",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_BlueF",
+      "display_name": "Bluebeard",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_BlueB",
+      "display_name": "Blueblood",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 503
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_RedB",
+      "display_name": "Caught Red Handed",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 545
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia04.Mercenary.Skin_MercHP04",
+      "display_name": "Classiest Man Alive",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_DahlB",
+      "display_name": "Dahl Efficiency",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 513
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_DahlA",
+      "display_name": "Dahl Elite",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 512
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_DahlC",
+      "display_name": "Dahl Predator",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 514
+    },
+    {
+      "id": "GD_AllCustoms_Anemone.Mercenary.Skin_MercAne",
+      "display_name": "Dirty Work",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_CyanC",
+      "display_name": "Don't Tell Me What I Cyan't Do",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 509
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_RedA",
+      "display_name": "En Fuego",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 544
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_BlueG",
+      "display_name": "Feeling Blue",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_PurpleD",
+      "display_name": "Flying Purple People Shooter",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 543
+    },
+    {
+      "id": "GD_AllCustoms_flax.Mercenary.Skin_Zombie",
+      "display_name": "Frankenzerker",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_Gearbox",
+      "display_name": "Gearbox",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 515
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_YellowA",
+      "display_name": "Gold Standard",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 559
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_YellowE",
+      "display_name": "Golden Trigger Finger",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 563
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_GreenG",
+      "display_name": "Green Jeans",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_GreenH",
+      "display_name": "Green Sleeves",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_YellowH",
+      "display_name": "Haggard and Horrible",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_HyperionB",
+      "display_name": "Hyperion Heroism",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 523
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_HyperionA",
+      "display_name": "Hyperion Honor",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 522
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_HyperionC",
+      "display_name": "Hyperion Hornet",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 524
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_BlueE",
+      "display_name": "I Blue Myself",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 506
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_OrangeC",
+      "display_name": "I Don't Wanna Explode",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 533
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia05.Mercenary.Skin_MercHP05",
+      "display_name": "I Just Work Here",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Mercenary.Skin_MerCool",
+      "display_name": "In the Trenches",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_PurpleB",
+      "display_name": "Indigo Montoya",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 541
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_JakobsB",
+      "display_name": "Jakobs Family",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 526
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_JakobsC",
+      "display_name": "Jakobs Filigree",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 527
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_JakobsA",
+      "display_name": "Jakobs Old-Fashioned",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 525
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_YellowC",
+      "display_name": "Killer Bee",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 561
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_YellowF",
+      "display_name": "Laundry Accident",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_OrangeF",
+      "display_name": "Laundry Day",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_PinkD",
+      "display_name": "Lavender But Not Brown",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 539
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_GreenC",
+      "display_name": "Let's Be Bad Guys",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 519
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_OrangeE",
+      "display_name": "Like a Moth to the Flame",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 535
+    },
+    {
+      "id": "GD_AllCustoms_Lobelia.Mercenary.Skin_Lobelia",
+      "display_name": "Lord of Rage",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_OrangeG",
+      "display_name": "Magmanimous",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_MaliwanB",
+      "display_name": "Maliwan Elegance",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 529
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_MaliwanC",
+      "display_name": "Maliwan Grace",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 530
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_MaliwanA",
+      "display_name": "Maliwan Style",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 528
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Mercenary.Skin_MerZany",
+      "display_name": "Mess With The Bull",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_PurpleC",
+      "display_name": "Midget Ninja",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 542
+    },
+    {
+      "id": "GD_AllCustoms_allium.Mercenary.Skin_Xmas",
+      "display_name": "Naughty List",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_allium.Mercenary.Skin_Thanks",
+      "display_name": "New World Order",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Mercenary.Skin_MercVday",
+      "display_name": "Not a Leprechaun",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_YellowD",
+      "display_name": "Pale Rider",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 562
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_BL1",
+      "display_name": "Pandoran Legend",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_PinkB",
+      "display_name": "Pink Eyes",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 537
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_PinkA",
+      "display_name": "Pink Pandoracorn",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 536
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_GreenD",
+      "display_name": "Radioactive",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 520
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_RedE",
+      "display_name": "Red Baron",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 548
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_RedG",
+      "display_name": "Red Dwarf",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_RedF",
+      "display_name": "Red Herring",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_RedD",
+      "display_name": "Red Hull",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 547
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_BlueC",
+      "display_name": "Ride the Wave",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 504
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_CyanH",
+      "display_name": "Roid Rage",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_PurpleA",
+      "display_name": "Root for the Home Team",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 540
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_GreenA",
+      "display_name": "Salvador SMASH!",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 517
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.Mercenary.Skin_Default",
+      "display_name": "Salvador's Duds",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Mercenary.Skin_MerPower",
+      "display_name": "Skin of Steel",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_BlueD",
+      "display_name": "Sky's the Limit",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 505
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_OrangeH",
+      "display_name": "Smoke Gets In Your Eyes",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_DigitalEd",
+      "display_name": "Special Edition: Fired Up",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_CyanA",
+      "display_name": "Starry Night",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 507
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_WhiteA",
+      "display_name": "Stonewashed",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 558
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_BlueA",
+      "display_name": "Strong Liver",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 502
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_OrangeA",
+      "display_name": "Sun of the Vault",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 531
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_YellowG",
+      "display_name": "Sunstroke",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_CyanB",
+      "display_name": "Teal Me the Truth",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 508
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_TedioreB",
+      "display_name": "Tediore Customer Service",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 550
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_TedioreA",
+      "display_name": "Tediore Low Price",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 549
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_TedioreC",
+      "display_name": "Tediore Value",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 551
+    },
+    {
+      "id": "GD_AllCustoms_CommDay2013.Mercenary.Skin_MercCD",
+      "display_name": "The Dwarf With No Name",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_RedH",
+      "display_name": "Tin Roof -- Rusted",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_GreenF",
+      "display_name": "Tiny Emerald",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_TorgueB",
+      "display_name": "Torgue Explosiveness",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 553
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_TorgueA",
+      "display_name": "Torgue High Octane",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 552
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_TorgueC",
+      "display_name": "Torgue Speed Demon",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 554
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_CyanE",
+      "display_name": "Turquesa",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 511
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_VladofC",
+      "display_name": "Vladof Freedom",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 557
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_VladofA",
+      "display_name": "Vladof Revolution",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 555
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_VladofB",
+      "display_name": "Vladof Sickle",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 556
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_OrangeB",
+      "display_name": "Walking Kumquat",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 532
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Mercenary.Skin_MercE",
+      "display_name": "Wet T-Shirt",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_GrayA",
+      "display_name": "When I'm Old and Grey",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 516
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_RedC",
+      "display_name": "Widowmaker",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 546
+    },
+    {
+      "id": "GD_AllCustoms_Sage.Mercenary.Skin_Rhino",
+      "display_name": "Wise",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Mercenary.Skin_GreenE",
+      "display_name": "Woe-in-the-Dark",
+      "category": "Skin",
+      "character": "Salvador",
+      "default": false,
+      "index": 521
+    },
+    {
+      "id": "GD_AllCustoms_flax.Assassin.Head_Pumpkin",
+      "display_name": "0-Lantern",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Head_Zero015",
+      "display_name": "3ng13",
+      "category": "Head",
+      "character": "Zer0",
+      "default": false,
+      "index": 591
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia05.Assassin.Head_ZeroHP05",
+      "display_name": "Aer0dynamic",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Head_Zero010",
+      "display_name": "Alienati0n",
+      "category": "Head",
+      "character": "Zer0",
+      "default": false,
+      "index": 588
+    },
+    {
+      "id": "GD_AllCustoms_Orchid.Assassin.Head_ZOrchid",
+      "display_name": "B0ne H3ad",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Head_Zero017",
+      "display_name": "Blast Shield",
+      "category": "Head",
+      "character": "Zer0",
+      "default": false,
+      "index": 593
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Head_Zero026",
+      "display_name": "C0al Train",
+      "category": "Head",
+      "character": "Zer0",
+      "default": false,
+      "index": 595
+    },
+    {
+      "id": "GD_AllCustoms_Anemone.Assassin.Head_ZeroHaz",
+      "display_name": "C0rrupti0n",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_allium.Assassin.Head_Snowman",
+      "display_name": "Chill 0ut",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Iris.Assassin.Head_Iris",
+      "display_name": "d00med",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Sage.Assassin.Head_ZeroSage",
+      "display_name": "D4rk Expl0rer",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Head_Zero018",
+      "display_name": "Disharm0ny",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Assassin.Head_ZeroHP01b",
+      "display_name": "Ech0location",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_allium.Assassin.Head_Turkey",
+      "display_name": "F0ul Feast",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_LootChest2.Assassin.Head_LootChest2",
+      "display_name": "G0liath",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Aster.Assassin.Head_ZeroAster",
+      "display_name": "G0ry Gh0ul",
+      "category": "Head",
+      "character": "Zer0",
+      "default": false,
+      "index": 750
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Head_Zero025",
+      "display_name": "G4l4h4d",
+      "category": "Head",
+      "character": "Zer0",
+      "default": false,
+      "index": 594
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Head_Zero012",
+      "display_name": "Gh0st",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Head_ZeroHJ",
+      "display_name": "Handsome Jack's Mask",
+      "category": "Head",
+      "character": "Zer0",
+      "default": false,
+      "index": 596
+    },
+    {
+      "id": "GD_AllCustoms_Aster.Assassin.Head_ZeroPawPaw",
+      "display_name": "Heart 0f St0ne",
+      "category": "Head",
+      "character": "Zer0",
+      "default": false,
+      "index": 751
+    },
+    {
+      "id": "GD_AllCustoms_Peony.Assassin.Head_ZeroPeony",
+      "display_name": "Hell0000 Assassin",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_CommDay2013.Assassin.Head_ZeroCD",
+      "display_name": "I D0 Declare",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Assassin.Head_ZeroHP01",
+      "display_name": "Infern0",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia04.Assassin.Head_ZeroHP04",
+      "display_name": "L0rd of Blades",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Head_Zero009",
+      "display_name": "M0t0cross Marauder",
+      "category": "Head",
+      "character": "Zer0",
+      "default": false,
+      "index": 587
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Assassin.Head_ZeroHP01c",
+      "display_name": "Murder of Cr0ws",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Assassin.Head_ZeroVday",
+      "display_name": "N0t C4n0n",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Head_Zero016",
+      "display_name": "Nihilism",
+      "category": "Head",
+      "character": "Zer0",
+      "default": false,
+      "index": 592
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Head_Zero014",
+      "display_name": "Punk",
+      "category": "Head",
+      "character": "Zer0",
+      "default": false,
+      "index": 590
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Head_Zero002",
+      "display_name": "Raz0r",
+      "category": "Head",
+      "character": "Zer0",
+      "default": false,
+      "index": 586
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Head_Zero030",
+      "display_name": "Special Edition: F0rg0tten",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Lobelia.Assassin.Head_Lobelia",
+      "display_name": "The Dark Within",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Head_Zero013",
+      "display_name": "Unreality",
+      "category": "Head",
+      "character": "Zer0",
+      "default": false,
+      "index": 589
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Head_ZeroBL1",
+      "display_name": "Vault Veteran: Arachn1d",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Assassin.Head_ZeroEaster",
+      "display_name": "W0rmt0ngue",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.Assassin.Head_Default",
+      "display_name": "Zer0",
+      "category": "Head",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Assassin.Skin_AsPower",
+      "display_name": "A Cleansing Fire",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Peony.Assassin.Skin_ZeroPeony",
+      "display_name": "Aaaaaand Zer0",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_OrangeE",
+      "display_name": "Amber Assassin",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 403
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_BlueH",
+      "display_name": "Azure Knight",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_BanditA",
+      "display_name": "Bandit Blood and Rust",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 366
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_BanditC",
+      "display_name": "Bandit Incineration",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 368
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_BanditB",
+      "display_name": "Bandit War Paint",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 367
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_RedE",
+      "display_name": "Better Red",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 416
+    },
+    {
+      "id": "GD_AllCustoms_allium.Assassin.Skin_Pilgrim",
+      "display_name": "Bl00dy Pilgrimage",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_RedD",
+      "display_name": "Blood and Bone",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 415
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_OrangeH",
+      "display_name": "Blood from a Stone",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_BlueE",
+      "display_name": "Blue Bot",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 374
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_BlueG",
+      "display_name": "Blue Light Special",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_BlueB",
+      "display_name": "Blue Scarab",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 371
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_OrangeF",
+      "display_name": "Bruised Orange",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_OrangeA",
+      "display_name": "Burst Fire",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 399
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_CyanF",
+      "display_name": "Cool as Ice",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_CyanB",
+      "display_name": "Cyanide",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 376
+    },
+    {
+      "id": "GD_AllCustoms_allium.Assassin.Skin_Xmas",
+      "display_name": "D0 N0t 0pen",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_CommDay2013.Assassin.Skin_ZeroCD",
+      "display_name": "D0n't Get My Dander Up",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_DahlB",
+      "display_name": "Dahl Efficiency",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 381
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_DahlA",
+      "display_name": "Dahl Elite",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 380
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_DahlC",
+      "display_name": "Dahl Predator",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 382
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_BlackA",
+      "display_name": "Dark Night",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 369
+    },
+    {
+      "id": "GD_AllCustoms_flax.Assassin.Skin_Skele",
+      "display_name": "Dem B0nes",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_YellowG",
+      "display_name": "Earth Tone",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_GreenC",
+      "display_name": "Emerald Assassin",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 387
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_CyanG",
+      "display_name": "Emotional Distance",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_PurpleD",
+      "display_name": "Enigmatic Executioner",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 411
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_OrangeG",
+      "display_name": "Evil Orange",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_GreenG",
+      "display_name": "Eyes of a Snake",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Assassin.Skin_ZeroVday",
+      "display_name": "Far D0r0cha",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_nasturtium.Assassin.Skin_ZeroEaster",
+      "display_name": "Fashi0nable Swimwear",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_PinkC",
+      "display_name": "Flowers On Your Grave",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 406
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_PurpleB",
+      "display_name": "Full Purps",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 409
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_Gearbox",
+      "display_name": "Gearbox",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 383
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_GreenB",
+      "display_name": "Green-Eyed Monster",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 386
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_CyanC",
+      "display_name": "Harmonious",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 377
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_CyanE",
+      "display_name": "Haze of Violence",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 379
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_YellowC",
+      "display_name": "Hornet's Nest",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 429
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_HyperionB",
+      "display_name": "Hyperion Heroism",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 391
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_HyperionA",
+      "display_name": "Hyperion Honor",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 390
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_HyperionC",
+      "display_name": "Hyperion Hornet",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 392
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_JakobsB",
+      "display_name": "Jakobs Family",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 394
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_JakobsC",
+      "display_name": "Jakobs Filigree",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 395
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_JakobsA",
+      "display_name": "Jakobs Old-Fashioned",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 393
+    },
+    {
+      "id": "GD_AllCustoms_Lobelia.Assassin.Skin_Lobelia",
+      "display_name": "L0rd of Darkness",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_GreenF",
+      "display_name": "Leaf on the Wind",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia05.Assassin.Skin_ZeroHP05",
+      "display_name": "Like Cl0ckw0rk",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_MaliwanB",
+      "display_name": "Maliwan Elegance",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 397
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_MaliwanC",
+      "display_name": "Maliwan Grace",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 398
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_MaliwanA",
+      "display_name": "Maliwan Style",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 396
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_GrayA",
+      "display_name": "Moral Grey Area",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 384
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_GreenH",
+      "display_name": "Mutant",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_PurpleC",
+      "display_name": "Ninja Star",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 410
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Assassin.Skin_AsCool",
+      "display_name": "Obsidian Justice",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia04.Assassin.Skin_ZeroHP04",
+      "display_name": "P0wer T00led",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_BL1",
+      "display_name": "Pandoran Legend",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_PinkA",
+      "display_name": "Pink Pandoracorn",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 404
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_PinkD",
+      "display_name": "Pinky Has a Brain",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 407
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_GreenD",
+      "display_name": "Racer",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 388
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_RedA",
+      "display_name": "Red-Eye",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 412
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_RedB",
+      "display_name": "Redshirt",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 413
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_GreenA",
+      "display_name": "Reptillian",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 385
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_YellowA",
+      "display_name": "Right Angle",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 427
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_RedF",
+      "display_name": "Rosy Cheeks",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_BlueD",
+      "display_name": "Skyblood",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 373
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_DigitalEd",
+      "display_name": "Special Edition: Fired Up",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_RedC",
+      "display_name": "Spider Bite",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 414
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_YellowB",
+      "display_name": "Sting Like a Bee",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 428
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_RedH",
+      "display_name": "Stonehearted",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_PurpleA",
+      "display_name": "Streamlined",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 408
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_YellowD",
+      "display_name": "Sunblasted",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 430
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_TedioreB",
+      "display_name": "Tediore Customer Service",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 418
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_TedioreA",
+      "display_name": "Tediore Low Price",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 417
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_TedioreC",
+      "display_name": "Tediore Value",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 419
+    },
+    {
+      "id": "GD_AllCustoms_Gardenia01.Assassin.Skin_AsZany",
+      "display_name": "The Nature of Fear",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Aster.Assassin.Skin_ZeroAster",
+      "display_name": "The Pandora Chainmail Massacre",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 762
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_YellowF",
+      "display_name": "The Yellow Dart",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_OrangeC",
+      "display_name": "This is HEV-y",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 401
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_CyanD",
+      "display_name": "This Skin is Cyan",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 378
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_PinkB",
+      "display_name": "Tiptoe Through the Tulips",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 405
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_CyanH",
+      "display_name": "Toad of Battle",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_OrangeB",
+      "display_name": "Top Brass",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 400
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_TorgueB",
+      "display_name": "Torgue Explosiveness",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 421
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_TorgueA",
+      "display_name": "Torgue High Octane",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 420
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_TorgueC",
+      "display_name": "Torgue Speed Demon",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 422
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_RedG",
+      "display_name": "True Red",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_BlueC",
+      "display_name": "Tsunami of Bullets",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 372
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_BlueF",
+      "display_name": "Ultra Marine",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_Anemone.Assassin.Skin_ZeroAne",
+      "display_name": "Unt0uchable",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_BlueA",
+      "display_name": "Vault Suit",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 370
+    },
+    {
+      "id": "GD_AllCustoms_Sage.Assassin.Skin_Zebra",
+      "display_name": "Vigilant",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_OrangeD",
+      "display_name": "Vitamin C",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 402
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_VladofC",
+      "display_name": "Vladof Freedom",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 425
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_VladofA",
+      "display_name": "Vladof Revolution",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 423
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_VladofB",
+      "display_name": "Vladof Sickle",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 424
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_WhiteA",
+      "display_name": "Whiteout",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 426
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_YellowE",
+      "display_name": "Who You Callin' Yellow",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 431
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_GreenE",
+      "display_name": "Why So Serious",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 389
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_CyanA",
+      "display_name": "Wish Upon a Star",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": false,
+      "index": 375
+    },
+    {
+      "id": "GD_AllCustoms_MainGame.Assassin.Skin_YellowH",
+      "display_name": "Worn and Torn",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    },
+    {
+      "id": "GD_DefaultCustoms_MainGame.Assassin.Skin_Default",
+      "display_name": "Zer0's Sneaking Suit",
+      "category": "Skin",
+      "character": "Zer0",
+      "default": true
+    }
+  ]
+}

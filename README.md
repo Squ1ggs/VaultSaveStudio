@@ -1,0 +1,73 @@
+<div align="center">
+<img src="screenshots/icon.png" width="88" alt="">
+<h1>Vault Save Studio</h1>
+<p>One Windows editor for seven Borderlands games</p>
+<p><strong>1.30.0</strong> · Windows x64 · Portable · Free for personal use</p>
+
+[Download for Windows](https://github.com/Squ1ggs/VaultSaveStudio/releases/latest) · [Getting started](#getting-started) · [Game and platform guide](FEATURE_MATRIX.md) · [Editing guide](GUIDE.md) · [Release notes](CHANGELOG.md)
+</div>
+
+Edit your Vault Hunter, tune account-wide bonuses and build gear in a working copy. Compare changes before installing them or export a separate save to try a new build.
+
+**Always keep a separate backup of your saves and profiles.** Before editing, copy the whole save folder somewhere outside the game’s save folder and any cloud sync folders. Keep the originals until you’ve loaded the edited save in game and checked your progress.
+
+![Borderlands 4 Auto-fit showing a barrel swap and changes to damage, magazine size and DPS](screenshots/swap.png)
+
+## A note from Squ1ggs
+
+I’ve been working on Vault Save Studio for a while. It grew out of my work on XSave Bridge, Scooter’s Toolbox and Squ1ggs Boosting Tools. I wanted to open a Borderlands save, change a build or fix a profile, and know exactly what I was about to put back into the game. That’s why the same working copy, review and backup steps run through all seven workspaces.
+
+I’d planned to wait until every feature on my list was in. As word spread about what’s possible with Xbox cloud saves and Badass Rank editing, more people started exploring it too. I think it’s time to put it in your hands. I want making a change and undoing it to feel just as straightforward in every game.
+
+**1.30.0 is my starting point for the public release.** If something behaves differently on your setup, [tell me which game, edition and platform you used](CONTRIBUTING.md). Please keep your saves and account details private.
+
+— Squ1ggs
+
+## Getting started
+
+1. Download [VaultSaveStudio-1.30.0-portable.zip](https://github.com/Squ1ggs/VaultSaveStudio/releases/download/v1.30.0/VaultSaveStudio-1.30.0-portable.zip). The separate source archives are for building the app yourself.
+2. Extract the entire ZIP to a writable folder. Keep **VaultSaveStudio.exe** and **vss-core.exe** together. Windows 10 or 11 x64 needs the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) and [Visual C++ x64 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
+3. Close the game and back up your saves. Launch **VaultSaveStudio.exe**, select your game and choose **Add save**.
+4. Choose **Open to edit**. Use **Review** to check changes and undo edits. Export to a new file for your first test.
+
+## Choose the right file
+
+| I want to… | Start here |
+| --- | --- |
+| Change level, currency, equipment or progress | Open a character and choose **Character** or **Items**. |
+| Edit Badass Rank, tokens or bonuses | Open the matching BL2 or Pre-Sequel profile and choose **Profile & Badass Rank**. These changes affect multiple characters. |
+| Start another character | Choose **Add save → New character** and pick an unused slot. |
+| Work with Xbox Cloud Saves | Choose a supported title and open **Xbox Cloud Saves**. Edit a local download. Preparing and confirming an upload are separate steps. |
+| Inspect individual fields | Use **Review → Advanced** for searchable records, editable collections and a read-only hex view. |
+
+![Borderlands 2 profile workspace with separate Badass Rank and unspent token fields](screenshots/rank.png)
+
+## Seven workspaces
+
+| Game | Highlights |
+| --- | --- |
+| Borderlands Classic & Enhanced | Proficiencies, equipment parts and campaign progress |
+| Borderlands 2 | Badass bonuses, OP levels, loadouts and hybrid saves |
+| Borderlands: The Pre-Sequel | Skill trees, Fusion, vehicle unlocks and profile editing |
+| Tiny Tina’s Assault on Dragon Keep | Boosted XP copies, skills and equipment |
+| Borderlands 3 | Class changes, Mayhem, Guardian Rank and named gear parts |
+| Tiny Tina’s Wonderlands | Fatemakers, inventory and Myth Rank |
+| Borderlands 4 | Guided gear editing, live weapon cards and Scooter’s Toolbox |
+
+In **Borderlands 4**, try a part to preview its effect before committing. **Manual** preserves your part order for hybrid builds. **Auto-fit** fills known dependencies and can replace occupied slots. Review its warnings. The live card uses the Squ1ggs Boosting Tools calculator to estimate base stats before skills and buffs. No separate calculator download is needed.
+
+## Bringing a save across platforms
+
+![Add a save dialog with local, Xbox and PlayStation options](screenshots/sources.png)
+
+PlayStation support has had some testing, but it could use a little more. As always, if you run into any bugs or issues on any platform, [let me know](CONTRIBUTING.md) so I can look into them.
+
+Xbox Cloud Saves covers the first six titles above. BL2 and The Pre-Sequel also support adding a local character to a free slot in an existing matching download. Console package support varies by format. Check the [platform limits](FEATURE_MATRIX.md#console-files) before editing. Keep an independent backup until you have loaded the result in game.
+
+## Support and credits
+
+[Report a problem](CONTRIBUTING.md) · [Privacy and security](SECURITY.md) · [Freeware licence](LICENSE.txt) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+
+I’ve put the source here so you can see how Studio handles your saves and [build it yourself](BUILDING.md). You’re welcome to inspect it and make personal builds. Please ask before reusing Studio code in another editor or distributing a modified build. See the [source licence](SOURCE-LICENSE.md) for the details. Separately licensed components keep their own terms.
+
+Vault Save Studio is an unofficial community tool by Squ1ggs. It is independent of Gearbox, 2K, Microsoft and Sony.

@@ -1,0 +1,29 @@
+# Local builds and Python environments
+/.venv/
+/build/
+/dist/
+/cores/target/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.exe
+*.zip
+/SHA256SUMS.txt
+
+# Local saves and application state
+/Backups/
+/Exports/
+/StarterLibraryUser/
+/Releases/
+/Private/
+/qa/
+/config.json
+/vault_timeline.json
+*.sav
+*.bak
+*.log
+.env*
+*.pem
+*.key
+.vscode/
+.idea/

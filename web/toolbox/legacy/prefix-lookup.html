@@ -1,0 +1,2389 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<script src="../assets/js/cc-browser-compat.js"></script>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#0b1020" name="theme-color"/>
+<meta content="dark" name="color-scheme"/>
+<meta content="https://scooterstoolbox.com/track.php" name="stx-analytics-endpoint"/>
+<meta content="https://scooterstoolbox.com/counter_v2.php" name="stx-counter-url"/>
+<meta content="https://scooterstoolbox.com/items-bump.php" name="stx-items-bump-url"/>
+<meta content="Kh5diS5ddIEi//uGVWFeyKlkOpFcFGLedyg0OZwcfTo=" name="stx-analytics-track-key"/>
+<meta content="wdA7kGwfbKBd5XFKH0dlsCxUwUmNW/UIt6sT5jptc1s=" name="stx-counter-key"/>
+<meta content="u0M3YoF4teWu6dpnne8kirI/bE9sVuWSNT1noWS45bY=" name="stx-items-bump-key"/>
+<title>BL4 Prefix Lookup — Scooter's Toolbox</title>
+<meta content="index,follow" name="robots"/>
+<link href="https://scooterstoolbox.com/legacy/prefix-lookup.html" rel="canonical"/>
+<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../assets/favicon.ico" rel="icon" sizes="any" type="image/x-icon"/>
+<link href="../assets/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="../assets/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="../assets/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<style>
+:root { color-scheme: dark; --stx-cyan:#00f3ff; --stx-cyan-dim:rgba(0,243,255,0.45); --stx-cyan-glow:rgba(0,255,200,0.22); --stx-bg:rgba(10,18,28,0.6); --stx-card:linear-gradient(145deg, rgba(5,10,15,0.9) 0%, rgba(10,20,30,0.8) 100%); --stx-text:#e9feff; --stx-muted:rgba(233,254,255,0.7); }
+* { box-sizing:border-box; }
+html, body { margin:0; padding:0; width:100%; min-height:100%; overflow-x:hidden; }
+body.stx-prefix-page {
+  font:14px/1.45 system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color:var(--stx-text);
+  background:
+    radial-gradient(ellipse 120% 80% at 70% 10%, rgba(0, 100, 200, 0.2) 0%, transparent 50%),
+    radial-gradient(ellipse 80% 60% at 20% 90%, rgba(255, 0, 200, 0.12) 0%, transparent 45%),
+    radial-gradient(ellipse 60% 80% at 90% 50%, rgba(0, 243, 255, 0.08) 0%, transparent 40%),
+    radial-gradient(ellipse 50% 50% at 50% 50%, rgba(180, 0, 100, 0.06) 0%, transparent 60%),
+    linear-gradient(165deg, #050a14 0%, #080d18 35%, #060a12 100%);
+}
+.stx-page-topbar {
+  display:flex; flex-wrap:wrap; align-items:center; gap:12px;
+  padding:12px 16px; margin:16px auto 0; max-width:1400px;
+  background:linear-gradient(135deg,rgba(0,243,255,0.08) 0%,rgba(255,0,200,0.05) 100%);
+  border:1px solid rgba(0,243,255,0.22); border-radius:12px;
+  box-shadow:0 8px 24px rgba(0,0,0,0.45), 0 0 20px rgba(255,0,200,0.08);
+}
+.stx-page-topbar img { width:48px; height:48px; border-radius:10px; filter:drop-shadow(0 0 12px rgba(0,243,255,0.45)) drop-shadow(0 0 8px rgba(255,0,200,0.25)); }
+.stx-page-topbar-text { display:flex; flex-direction:column; gap:2px; flex:1; min-width:200px; }
+.stx-page-topbar-brand { font-size:0.68rem; font-weight:800; text-transform:uppercase; letter-spacing:0.1em; color:rgba(233,254,255,0.45); }
+.stx-page-topbar-title { font-size:1.12rem; font-weight:700; color:var(--stx-text); text-shadow:0 0 12px rgba(0,243,255,0.3), 0 0 6px rgba(255,0,200,0.15); }
+.stx-back {
+  margin-left:auto; padding:8px 16px; border-radius:10px; font-weight:600; font-size:13px; text-decoration:none; color:var(--stx-text);
+  border:1px solid rgba(0,243,255,0.35);
+  background:linear-gradient(135deg, rgba(0,243,255,0.12) 0%, rgba(255,0,200,0.08) 100%);
+  box-shadow:0 4px 14px rgba(0,0,0,0.25);
+  transition:border-color 0.15s ease, box-shadow 0.15s ease, transform 0.12s ease;
+}
+.stx-back:hover { border-color:rgba(0,255,200,0.55); box-shadow:0 0 16px rgba(0,243,255,0.2), 0 0 12px rgba(255,0,200,0.12); transform:translateY(-1px); }
+.support-menu {
+  position: relative;
+  display: inline-block;
+}
+.support-menu > summary {
+  list-style: none;
+  cursor: pointer;
+}
+.support-menu > summary::-webkit-details-marker { display: none; }
+.support-menu.instructions-menu[open] {
+  z-index: 10050;
+}
+.support-menu__panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 230px;
+  z-index: 90;
+  display: grid;
+  gap: 6px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(0,243,255,0.28);
+  background: linear-gradient(145deg, rgba(5,12,24,0.94) 0%, rgba(10,8,22,0.9) 100%);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.45), 0 0 18px rgba(0,243,255,0.16);
+}
+.support-menu__link {
+  display: block;
+  padding: 7px 9px;
+  border-radius: 8px;
+  color: var(--stx-text);
+  text-decoration: none;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.02);
+  font-size: 0.84rem;
+}
+.support-menu__link:hover { text-decoration: none; border-color: rgba(0,243,255,0.35); }
+.stx-counter-menu[open] { z-index: 10040; }
+.stx-counter-menu__panel {
+  min-width: min(288px, 92vw);
+  max-width: min(320px, 94vw);
+  padding: 12px 14px;
+  gap: 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--stx-muted);
+}
+.stx-counter-menu__panel h4 {
+  margin: 0 0 8px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(0, 243, 255, 0.88);
+}
+.stx-counter-menu__panel .stx-counter-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin: 5px 0;
+}
+.stx-counter-menu__panel .stx-counter-val {
+  font-weight: 700;
+  color: var(--stx-text);
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 10px rgba(0, 243, 255, 0.2);
+}
+.stx-counter-menu__panel .stx-counter-note {
+  margin: 10px 0 0;
+  font-size: 0.78rem;
+  color: rgba(233,254,255,0.52);
+  line-height: 1.45;
+}
+.stx-counter-menu__panel .stx-counter-note code {
+  font-size: 0.85em;
+  color: rgba(0, 243, 255, 0.75);
+}
+.stx-counter-menu__panel hr.stx-counter-hr {
+  border: none;
+  border-top: 1px solid rgba(0, 243, 255, 0.16);
+  margin: 12px 0;
+}
+.instructions-menu__panel {
+  min-width: min(920px, 92vw);
+  max-width: min(920px, 94vw);
+  max-height: min(85vh, calc(100dvh - 88px));
+  overflow-x: hidden;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+.instructions-menu__text {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+  font: 12px/1.45 ui-monospace, Consolas, monospace;
+  color: rgba(233,254,255,0.7);
+}
+main { max-width:1400px; margin:0 auto; padding:16px 24px 24px; }
+h1, .lookup-title {
+  margin:0 0 6px; font-size:28px; font-weight:800; color:var(--stx-cyan); text-shadow:0 0 20px rgba(0,243,255,0.3);
+  position:relative; padding-bottom:10px;
+}
+h1::after, .lookup-title::after {
+  content:""; position:absolute; left:0; right:0; bottom:0; height:2px; border-radius:999px;
+  background:linear-gradient(90deg, transparent, rgba(0,255,200,0.75), rgba(0,200,255,0.75), transparent); opacity:0.8;
+}
+p { color:var(--stx-muted); margin:0 0 16px; }
+.card {
+  background:linear-gradient(145deg, rgba(5,12,24,0.88) 0%, rgba(10,8,22,0.78) 100%);
+  border:1px solid rgba(0,243,255,0.22);
+  border-radius:14px;
+  padding:20px;
+  box-shadow:0 10px 40px rgba(0,0,0,.45), 0 0 0 1px rgba(0,243,255,0.06), inset 0 0 24px rgba(0,243,255,0.03);
+  backdrop-filter:blur(8px);
+}
+input[type=search] {
+  width:100%; max-width:400px; padding:10px 14px;
+  background:var(--stx-bg); color:var(--stx-text);
+  border:1px solid var(--stx-cyan-dim); border-radius:10px; font:inherit;
+  box-shadow:inset 0 0 0 1px rgba(0,243,255,0.05);
+}
+input[type=search]:focus {
+  outline:none; border-color:rgba(0,243,255,0.85);
+  box-shadow:0 0 0 2px rgba(0,243,255,0.18), inset 0 0 0 1px rgba(0,243,255,0.15);
+}
+.toolbar { display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-bottom:12px; }
+.filters { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+.filters label { display:flex; align-items:center; gap:6px; cursor:pointer; font-size:13px; color:var(--stx-muted); }
+.filters input[type=checkbox] { accent-color:var(--stx-cyan); }
+.sort-wrap { display:flex; align-items:center; gap:6px; }
+.sort-wrap select {
+  padding:8px 12px; background:var(--stx-bg); color:var(--stx-text);
+  border:1px solid var(--stx-cyan-dim); border-radius:10px; font:inherit;
+  box-shadow:inset 0 0 0 1px rgba(0,243,255,0.05);
+}
+.sort-wrap select:focus { outline:none; border-color:rgba(0,243,255,0.85); }
+.btn {
+  padding:10px 16px; border-radius:12px; font:inherit; font-weight:700; cursor:pointer; text-decoration:none;
+  border:1px solid rgba(0,255,200,0.4);
+  background:linear-gradient(135deg, rgba(0,243,255,0.28) 0%, rgba(255,0,200,0.18) 100%);
+  color:var(--stx-text);
+  box-shadow:0 4px 16px rgba(0,0,0,0.35), 0 0 12px rgba(0,243,255,0.12);
+  transition:border-color 0.2s, filter 0.2s, transform 0.12s, box-shadow 0.2s;
+}
+.btn:hover { border-color:rgba(0,255,200,0.75); filter:brightness(1.08); transform:translateY(-1px); box-shadow:0 0 16px rgba(0,243,255,0.2), 0 6px 20px rgba(0,0,0,0.35); }
+.btn-export { margin-left:auto; }
+.table-wrap {
+  overflow:auto; border-radius:12px; margin-top:16px; max-height:70vh;
+  border:1px solid var(--stx-cyan-dim);
+  box-shadow:inset 0 0 0 1px rgba(0,243,255,0.05);
+}
+table { width:100%; border-collapse:collapse; min-width:700px; }
+th, td { padding:10px 12px; border-bottom:1px solid rgba(0,243,255,0.15); vertical-align:top; text-align:left; }
+th {
+  position:sticky; top:0; z-index:1; cursor:pointer; user-select:none;
+  background:linear-gradient(180deg, rgba(10,25,45,0.95) 0%, rgba(5,15,30,0.9) 100%);
+  color:var(--stx-cyan); font-weight:700; font-size:12px; text-transform:uppercase; letter-spacing:0.5px;
+}
+th:hover { color:#fff; text-shadow:0 0 10px rgba(0,243,255,0.5); }
+tr:hover { background:rgba(0,243,255,0.04); }
+.prefix { font-weight:600; color:var(--stx-cyan); cursor:pointer; }
+.prefix:hover { text-decoration:underline; text-shadow:0 0 8px rgba(0,243,255,0.4); }
+.type { font-size:12px; color:var(--stx-muted); }
+.parts { font-family:ui-monospace, SFMono-Regular, monospace; font-size:12px; word-break:break-word; }
+.exact-parts { color:#00ffc8; text-shadow:0 0 8px rgba(0,255,200,0.2); }
+.raw-parts { font-size:11px; color:var(--stx-muted); cursor:pointer; padding:2px 4px; margin:-2px -4px; border-radius:4px; }
+.raw-parts:hover { background:rgba(0,243,255,0.1); }
+.variant-summary { font-size:15px; margin:0 0 8px; line-height:1.5; }
+.spawn-tokens { margin-top:10px; font-size:13px; }
+.spawn-tokens summary { cursor:pointer; color:var(--stx-cyan-dim); }
+.spawn-token-list { margin:8px 0 0; padding-left:1.25rem; }
+.spawn-token-list li { margin:6px 0; }
+.spawn-token-label { color:var(--stx-muted); margin-right:6px; }
+.editor-match { margin-top:10px; padding:10px 12px; border-radius:8px; border:1px solid rgba(0,243,255,0.2); background:rgba(0,40,60,0.25); }
+.editor-match ol { margin:8px 0 0; padding-left:1.25rem; }
+.editor-match li { margin:8px 0; }
+.editor-match code { font-size:12px; }
+.editor-match .editor-search-btns { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+.prefix-part-finder { margin-top:12px; padding-top:10px; border-top:1px solid rgba(0,243,255,0.15); }
+.prefix-part-finder-btns { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0; }
+.prefix-part-finder-list {
+  max-height:200px; overflow:auto; margin:0; padding:0; list-style:none;
+  border:1px solid rgba(0,243,255,0.18); border-radius:8px; background:rgba(0,0,0,0.25);
+}
+.prefix-part-finder-list li {
+  padding:6px 10px; font-size:12px; font-family:ui-monospace, SFMono-Regular, monospace;
+  border-bottom:1px solid rgba(255,255,255,0.06); cursor:pointer;
+}
+.prefix-part-finder-list li:last-child { border-bottom:none; }
+.prefix-part-finder-list li:hover { background:rgba(0,243,255,0.1); }
+.prefix-part-finder-list li.likely { border-left:3px solid rgba(125,255,179,0.85); background:rgba(0,180,100,0.12); }
+.prefix-part-finder-list li .pf-badge { color:#7dffb3; font-weight:700; margin-right:6px; font-family:system-ui,sans-serif; }
+.prefix-part-finder-list li .pf-ids { color:#00f3ff; font-weight:700; margin-right:6px; }
+.prefix-part-finder-list li .pf-type { color:rgba(233,254,255,0.5); font-size:10px; margin-right:6px; font-family:system-ui,sans-serif; }
+.prefix-part-finder-list li .pf-path { color:var(--stx-muted); font-size:11px; word-break:break-all; }
+.prefix-part-finder-meta { font-size:11px; color:var(--stx-muted); margin-top:6px; }
+.stat-match-panel {
+  margin-top:10px; padding:12px 14px; border-radius:10px;
+  border:1px solid rgba(255,180,80,0.35); background:rgba(40,28,8,0.35);
+}
+.stat-match-kicker {
+  display:inline-block; font-size:10px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase;
+  color:rgba(255,200,120,0.95); margin-bottom:8px;
+}
+.stat-match-hero { margin-bottom:12px; }
+.stat-match-hero p { margin:6px 0; line-height:1.45; }
+.stat-match-hero .stat-match-primary,
+.stat-match-hero .stat-match-secondary { font-size:15px; color:var(--stx-text); }
+.stat-match-hero .stat-match-primary strong,
+.stat-match-hero .stat-match-secondary strong { color:#ffd080; text-shadow:0 0 10px rgba(255,180,80,0.25); }
+.stat-match-note { font-size:12px; color:var(--stx-muted); margin-top:8px !important; }
+.stat-exact-parts { margin:10px 0; padding:8px 10px; border-radius:8px; background:rgba(0,0,0,0.22); border:1px solid rgba(255,180,80,0.2); }
+.stat-exact-parts strong { color:#ffd080; }
+.stat-raw-keys { margin-top:10px; font-size:12px; color:var(--stx-muted); }
+.stat-raw-keys summary { cursor:pointer; color:var(--stx-cyan-dim); }
+.detail-panel .variant-summary.stat-variant-muted { font-size:13px; color:var(--stx-muted); }
+.status { font-size:12px; color:var(--stx-muted); margin-top:8px; }
+.checklist { list-style:none; margin:4px 0 0; padding:0; }
+.checklist li { padding:4px 0; font-size:12px; word-break:break-all; }
+.checklist li { cursor:pointer; padding-left:4px; margin-left:-4px; border-radius:4px; }
+.checklist li:hover { background:rgba(0,243,255,0.1); }
+.checklist li::before { content:'☐ '; color:var(--stx-cyan); }
+.build-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; align-items:center; }
+.build-guide { margin-top:12px; padding:12px; background:rgba(0,243,255,0.06); border:1px solid rgba(0,243,255,0.2); border-radius:8px; font-size:12px; color:var(--stx-muted); }
+.build-guide strong { color:var(--stx-cyan); }
+.build-guide ol { margin:6px 0 0 16px; padding:0; }
+.build-guide li { margin:4px 0; }
+.build-guide code { background:rgba(0,0,0,0.3); padding:2px 6px; border-radius:4px; font-size:0.9em; }
+.paste-flash { animation: copyFlash 0.4s ease; }
+@keyframes copyFlash { 50% { background:rgba(0,255,200,0.3); } }
+.detail-panel {
+  margin-top:12px; padding:12px; border-radius:10px; font-size:13px;
+  background:rgba(0,0,0,0.25); border:1px solid rgba(0,243,255,0.2);
+}
+.detail-panel h4 { margin:0 0 8px; font-size:14px; color:var(--stx-cyan); }
+.part-link { color:var(--stx-cyan); text-decoration:none; }
+.part-link:hover { text-decoration:underline; text-shadow:0 0 8px rgba(0,243,255,0.4); }
+#detailModal { background:rgba(0,5,15,0.85); backdrop-filter:blur(8px); }
+.fav-btn { background:none; border:none; cursor:pointer; font-size:1.2em; padding:2px 6px; opacity:0.6; }
+.fav-btn:hover { opacity:1; }
+.fav-btn.faved { opacity:1; color:#ffd700; }
+.rarity-badge { font-size:10px; padding:2px 6px; border-radius:6px; display:inline-block; }
+.rarity-legendary { background:rgba(255,215,0,0.2); color:#ffd700; }
+.rarity-part { background:rgba(0,243,255,0.15); color:var(--stx-cyan); }
+.rarity-slot { background:rgba(120,220,255,0.14); color:#9ee8ff; }
+.rarity-stat { background:rgba(255,100,200,0.15); color:#ff64c8; }
+.rarity-licensed { background:rgba(180,100,255,0.2); color:#d4a5ff; }
+.rarity-body { background:rgba(255,170,80,0.18); color:#ffb347; }
+.rarity-enh-core { background:rgba(60,200,180,0.18); color:#50e0c8; }
+.index-section { margin-top:16px; }
+.index-section details { margin-bottom:8px; }
+.index-section summary { cursor:pointer; padding:10px 12px; background:rgba(0,243,255,0.06); border-radius:8px; font-weight:700; color:var(--stx-cyan); }
+.index-section summary:hover { background:rgba(0,243,255,0.1); }
+.index-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(140px, 1fr)); gap:8px; margin-top:8px; }
+.index-item { padding:6px 10px; background:rgba(0,0,0,0.2); border-radius:6px; font-size:12px; }
+.index-item a { color:var(--stx-cyan); text-decoration:none; }
+.index-item a:hover { text-decoration:underline; }
+.prefix-note { margin-top:8px; }
+.prefix-note textarea { width:100%; min-height:50px; padding:8px; background:var(--stx-bg); border:1px solid var(--stx-cyan-dim); border-radius:8px; color:var(--stx-text); font:inherit; resize:vertical; }
+.compare-panel { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.compare-panel .compare-col { padding:12px; background:rgba(0,0,0,0.2); border-radius:8px; }
+.search-history { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+.search-history span { padding:4px 10px; background:rgba(0,243,255,0.1); border-radius:6px; font-size:12px; cursor:pointer; }
+.search-history span:hover { background:rgba(0,243,255,0.2); }
+@media (max-width: 768px) {
+  .toolbar { flex-direction:column; align-items:stretch; }
+  .filters { flex-wrap:wrap; }
+  .table-wrap { max-height:50vh; }
+  table { min-width:500px; font-size:12px; }
+  th, td { padding:6px 8px; }
+  .compare-panel { grid-template-columns:1fr; }
+  .stx-back { width:100%; text-align:center; margin-left:0; }
+}
+.compare-panel label { display:block; margin-bottom:4px; font-weight:700; color:var(--stx-cyan); }
+.compare-panel select { width:100%; padding:8px; margin-bottom:8px; background:var(--stx-bg); border:1px solid var(--stx-cyan-dim); border-radius:8px; color:var(--stx-text); }
+.simple-list-section h3 { margin:0 0 8px; font-size:1.05rem; color:var(--stx-cyan); }
+.simple-list-section .type { margin-bottom:10px; }
+.simple-list-search-wrap { margin-bottom:12px; }
+.simple-list-search-wrap input[type=search] { max-width:420px; }
+.simple-prefix-list {
+  max-height:55vh;
+  overflow-y:auto;
+  border:1px solid var(--stx-cyan-dim);
+  border-radius:12px;
+  padding:12px 14px;
+  box-shadow:inset 0 0 0 1px rgba(0,243,255,0.05);
+}
+.simple-prefix-block {
+  margin-bottom:14px;
+  padding-bottom:12px;
+  border-bottom:1px solid rgba(0,243,255,0.12);
+}
+.simple-prefix-block:last-child { margin-bottom:0; padding-bottom:0; border-bottom:none; }
+.simple-prefix-name {
+  font-weight:700;
+  color:var(--stx-cyan);
+  cursor:pointer;
+  margin-bottom:6px;
+  font-size:15px;
+}
+.simple-prefix-name:hover { text-decoration:underline; text-shadow:0 0 8px rgba(0,243,255,0.35); }
+.simple-prefix-block ul { margin:0; padding-left:1.25em; color:var(--stx-muted); font-size:13px; line-height:1.55; }
+.simple-prefix-block li { margin:3px 0; word-break:break-word; }
+.simple-prefix-weapon { font-size:11px; color:rgba(233,254,255,0.45); margin-left:4px; }
+#simpleListStatus { font-size:12px; color:var(--stx-muted); margin-top:6px; }
+@media print {
+  body { background:#fff; color:#111; }
+  .card { background:#fff; border-color:#ccc; box-shadow:none; }
+  .toolbar, #detailModal, #compareModal, .index-section, #searchHistory { display:none !important; }
+  .table-wrap { max-height:none; overflow:visible; }
+  .fav-btn { display:none !important; }
+  .exact-parts { color:#0a0; }
+  .raw-parts { color:#666; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stx-back:hover { transform: none; transition: none; }
+}
+.stx-site-stats-hidden { display: none !important; }
+.prefix-primary-intro { margin:0 0 14px; max-width:72ch; }
+.prefix-testing-panel { margin-top:16px; }
+.prefix-testing-panel > summary {
+  cursor:pointer; padding:12px 14px; font-weight:700; color:var(--stx-cyan);
+  background:rgba(0,243,255,0.06); border-radius:10px; list-style:none;
+}
+.prefix-testing-panel > summary::-webkit-details-marker { display:none; }
+.prefix-testing-panel > summary::before { content:'▸ '; }
+.prefix-testing-panel[open] > summary::before { content:'▾ '; }
+.prefix-testing-panel[open] > summary { margin-bottom:14px; border-radius:10px 10px 0 0; }
+.prefix-testing-panel .prefix-testing-inner { padding-top:4px; }
+@media print {
+  .prefix-testing-panel { display:none !important; }
+}
+</style>
+<link href="../assets/css/stx-section-borders.css" rel="stylesheet"/>
+</head>
+<body class="stx-prefix-page">
+<header class="stx-page-topbar" role="banner">
+<img alt="" height="48" src="../assets/favicon.ico" width="48"/>
+<div class="stx-page-topbar-text">
+<span class="stx-page-topbar-brand">Scooter's Toolbox</span>
+<span class="stx-page-topbar-title">BL4 Prefix Lookup</span>
+</div>
+<a class='stx-back' href='../index.html'>← Main toolbox</a>
+<a class='stx-back' href='../assets/stx-save-yaml-full.html'>Save / YAML</a>
+<details class="support-menu stx-counter-menu stx-site-stats-hidden" data-stx-stats-dev="1" id="stxPublicCounterMenu">
+<summary class="stx-back" title="Site visits &amp; craft tallies">📊 Stats</summary>
+<div aria-label="Toolbox stats" class="support-menu__panel stx-counter-menu__panel" role="region">
+<h4>Site (server)</h4>
+<div class="stx-counter-row"><span>Page views</span><span class="stx-counter-val" id="stx-counter-server-total">—</span></div>
+<div class="stx-counter-row"><span>Unique visitors</span><span class="stx-counter-val" id="stx-counter-server-unique">—</span></div>
+<div class="stx-counter-row"><span>Items crafted (world)</span><span class="stx-counter-val" id="stx-counter-server-items">—</span></div>
+<p class="stx-counter-note" id="stx-counter-server-hint" style="display:none;">Stats unavailable.</p>
+<hr class="stx-counter-hr"/>
+<h4>Your browser</h4>
+<div class="stx-counter-row"><span>Items crafted (local)</span><span class="stx-counter-val" id="stx-counter-local-total">0</span></div>
+<p class="stx-counter-note" id="stx-counter-local-breakdown">Simple 0 · Guided 0 · Legit 0</p>
+</div>
+</details>
+<details class="support-menu instructions-menu" id="stxInstructionsMenuPrefix">
+<summary class="stx-back" title="Open Scooter's Toolbox instructions">📄 Instructions</summary>
+<div aria-label="Scooter's Toolbox instructions" class="support-menu__panel instructions-menu__panel" role="region">
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+<button class="stx-back active" id="stxInstructionsExpandedBtnPrefix" style="padding:6px 10px;" type="button">Full guide</button>
+<button class="stx-back" id="stxInstructionsSimpleBtnPrefix" style="padding:6px 10px;" type="button">Quick guide</button>
+</div>
+<pre class="instructions-menu__text" id="stxInstructionsTextPrefix">Loading instructions…</pre>
+<iframe class="instructions-menu__embed" id="stxInstructionsFramePrefix" style="display:none;width:100%;min-height:420px;border:1px solid #2a2f3a;border-radius:8px;background:#0b1020;" title="Scooter's Toolbox instructions"></iframe>
+</div>
+</details>
+<details class="support-menu">
+<summary class="stx-back" title="Support the project - I wouldn’t be here without you. Every bit of support helps me keep creating, and I appreciate it more than words can say!">🫶 Support / Donate</summary>
+<div aria-label="Support links" class="support-menu__panel" role="menu">
+<a class="support-menu__link" href="https://ko-fi.com/rdpsqu1ggs" rel="noopener noreferrer" role="menuitem" target="_blank">Ko-fi</a>
+<a class="support-menu__link" href="https://buymeacoffee.com/scooterstoolbox" rel="noopener noreferrer" role="menuitem" target="_blank">Buy Me a Coffee</a>
+<a class="support-menu__link" href="https://paypal.me/ScootersToolbox" rel="noopener noreferrer" role="menuitem" target="_blank">PayPal.me</a>
+</div>
+</details>
+</header>
+<script>
+(function () {
+  var menu = document.getElementById('stxInstructionsMenuPrefix');
+  var out = document.getElementById('stxInstructionsTextPrefix');
+  var frame = document.getElementById('stxInstructionsFramePrefix');
+  var expandedBtn = document.getElementById('stxInstructionsExpandedBtnPrefix');
+  var simpleBtn = document.getElementById('stxInstructionsSimpleBtnPrefix');
+  var loaded = { expanded: false, simple: false };
+  var cache = { expanded: '', simple: '' };
+  var mode = 'expanded';
+  if (!menu || !out) return;
+  function setMode(nextMode) {
+    mode = nextMode;
+    if (expandedBtn) expandedBtn.classList.toggle('active', mode === 'expanded');
+    if (simpleBtn) simpleBtn.classList.toggle('active', mode === 'simple');
+  }
+  function loadText(nextMode) {
+    var url = nextMode === 'simple'
+      ? '../assets/SCOOTERS_TOOLBOX_USER_GUIDE_SIMPLE.txt'
+      : '../assets/SCOOTERS_TOOLBOX_USER_GUIDE.txt';
+    if (location && location.protocol === 'file:') {
+      if (frame) frame.style.display = 'none';
+      if (out) out.style.display = 'block';
+      if (loaded[nextMode]) {
+        out.textContent = cache[nextMode] || 'Could not load instructions file.';
+        return;
+      }
+      var localTxt = typeof window.stxLoadLocalTextSync === 'function' ? window.stxLoadLocalTextSync(url) : '';
+      loaded[nextMode] = true;
+      cache[nextMode] = localTxt || ('Could not load instructions from ' + url + '. Run a local web server (e.g. npx serve) for the full guide.');
+      if (mode === nextMode) out.textContent = cache[nextMode];
+      return;
+    }
+    if (frame) frame.style.display = 'none';
+    if (out) out.style.display = 'block';
+    if (loaded[nextMode]) {
+      out.textContent = cache[nextMode] || 'Could not load instructions file.';
+      return;
+    }
+    out.textContent = 'Loading instructions...';
+    fetch(url)
+      .then(function (resp) { if (!resp.ok) throw new Error('HTTP ' + resp.status); return resp.text(); })
+      .then(function (txt) {
+        loaded[nextMode] = true;
+        cache[nextMode] = txt;
+        if (mode === nextMode) out.textContent = txt;
+      })
+      .catch(function () {
+        loaded[nextMode] = true;
+        cache[nextMode] = 'Could not load instructions file.';
+        if (mode === nextMode) out.textContent = cache[nextMode];
+      });
+  }
+  if (expandedBtn) expandedBtn.addEventListener('click', function () {
+    setMode('expanded');
+    if (menu.open) loadText('expanded');
+  });
+  if (simpleBtn) simpleBtn.addEventListener('click', function () {
+    setMode('simple');
+    if (menu.open) loadText('simple');
+  });
+  menu.addEventListener('toggle', function () {
+    if (!menu.open) return;
+    loadText(mode);
+  });
+})();
+(function () {
+  var stats = document.getElementById('stxPublicCounterMenu');
+  if (!stats || stats.getAttribute('data-stx-stats-dev') !== '1') return;
+  var hdr = document.querySelector('.header-bar, .legit-header, .bl4-bulk-topbar[role="banner"], header.stx-page-topbar, header.stx-topbar');
+  var logo = hdr && hdr.querySelector('img');
+  try {
+    if (sessionStorage.getItem('stx-stats-dev-visible') === '1') stats.classList.remove('stx-site-stats-hidden');
+  } catch (e1) {}
+  if (!logo) return;
+  logo.addEventListener('click', function (e) {
+    if (!(e.shiftKey || e.ctrlKey)) return;
+    e.preventDefault();
+    e.stopPropagation();
+    stats.classList.toggle('stx-site-stats-hidden');
+    var on = !stats.classList.contains('stx-site-stats-hidden');
+    stats.open = on;
+    try {
+      if (on) sessionStorage.setItem('stx-stats-dev-visible', '1');
+      else sessionStorage.removeItem('stx-stats-dev-visible');
+    } catch (e2) {}
+  });
+})();
+</script>
+<main>
+<section class="card prefix-primary">
+<h1 class="lookup-title">Prefix lookup</h1>
+<p class="prefix-primary-intro type">Prefixes name <strong>enhancements</strong> from matched core part pairs — not weapon barrel parts. Click a prefix for exact requirements and build steps. Reverse lookup: search a part ID (e.g. <code>Part_Core_ATL_Protractor</code>) to see which prefixes need it.</p>
+<p class="type" id="datasetMeta" style="margin-top:6px;"></p>
+<p class="type" id="totalCountHint"></p>
+<div class="simple-list-search-wrap" style="margin-top:12px;">
+<label class="type" for="mainSearch" style="display:block;margin-bottom:6px;">Search</label>
+<input autocomplete="off" autofocus="" id="mainSearch" name="mainSearch" placeholder="Prefix name or part ID…" type="search"/>
+</div>
+<p class="type" style="margin-top:8px;">Share: <code>?q=</code> in the URL (e.g. <code>prefix-lookup.html?q=crit</code>). <strong>Extended tools</strong> below has filters, CSV export, and compare.</p>
+<div aria-live="polite" class="status" id="simpleListStatus">Loading…</div>
+<div class="simple-prefix-list" id="simpleListBody"></div>
+</section>
+<details class="card prefix-testing-panel" id="prefixTestingPanel" open>
+<summary>Extended tools</summary>
+<div class="prefix-testing-inner">
+<h2 class="lookup-title" style="font-size:1.15rem;margin-top:0;">Table, filters &amp; export</h2>
+<p class="type">Full data grid for power users: type filters, weapon family, favorites, stat/slot indexes, CSV/TSV, and side-by-side compare.</p>
+<div class="toolbar">
+<input id="search" name="search" placeholder="Same as main search (synced)" type="search"/>
+<div class="filters">
+<label><input checked="" id="filter-legendary" name="filter-legendary" type="checkbox"/> Legendary</label>
+<label><input checked="" id="filter-part-display" name="filter-part-display" type="checkbox"/> Part display</label>
+<label><input checked="" id="filter-part-slot" name="filter-part-slot" type="checkbox"/> Part slot / mag</label>
+<label><input checked="" id="filter-stat" name="filter-stat" type="checkbox"/> Stat-based</label>
+<label><input id="filter-favorites" name="filter-favorites" type="checkbox"/> Favorites only</label>
+</div>
+<div class="sort-wrap">
+<label for="weaponFilter">Weapon:</label>
+<select id="weaponFilter" name="weaponFilter">
+<option value="">All</option>
+</select>
+</div>
+<div class="sort-wrap">
+<label for="sort">Sort:</label>
+<select id="sort" name="sort">
+<option value="prefix">Prefix A–Z</option>
+<option value="prefix-desc">Prefix Z–A</option>
+<option value="type">Type</option>
+<option value="weapon">Weapon family</option>
+<option value="source">Source</option>
+</select>
+</div>
+<button class="btn btn-export" id="exportCsv" type="button">Export CSV</button>
+<button class="btn" id="exportTsv" type="button">Export TSV</button>
+<a class='btn' href='../legacy/legit-builder.html' rel='noopener noreferrer' target='_blank'>Legit Builder →</a>
+<a class='btn' href='../legacy/bl4-bulk-decoder.html' rel='noopener noreferrer' target='_blank'>Bulk decoder</a>
+<button class="btn" id="compareBtn" type="button">Compare</button>
+</div>
+<div class="search-history" id="searchHistory"></div>
+<div class="status" id="status">Loading...</div>
+<div class="index-section">
+<details><summary>Prefixes by stat</summary><div class="index-grid" id="statIndex"></div></details>
+<details><summary>Prefixes by part slot</summary><div class="index-grid" id="slotIndex"></div></details>
+</div>
+<div class="table-wrap">
+<table>
+<thead><tr><th></th><th data-sort="prefix">Prefix</th><th data-sort="type">Type</th><th>Weapon</th><th>Exact Parts Required</th><th>Source</th></tr></thead>
+<tbody id="tbody"></tbody>
+</table>
+</div>
+</div>
+</details>
+</main>
+<div aria-labelledby="detailTitle" aria-modal="true" id="detailModal" role="dialog" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,.6); z-index:1000; align-items:center; justify-content:center; padding:24px; box-sizing:border-box;">
+<div class="card" style="max-width:600px; max-height:80vh; overflow:auto;">
+<h2 id="detailTitle" style="margin:0 0 12px;"></h2>
+<div id="detailBody"></div>
+<div class="prefix-note" id="detailNoteWrap" style="margin-top:12px;">
+<label for="detailNote">Your note:</label>
+<textarea id="detailNote" name="detailNote" placeholder="Add a note for this prefix..."></textarea>
+</div>
+<button class="btn" id="detailClose" style="margin-top:16px;" type="button">Close</button>
+</div>
+</div>
+<div id="compareModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,.6); z-index:1000; align-items:center; justify-content:center; padding:24px; box-sizing:border-box;">
+<div class="card" style="max-width:900px; max-height:85vh; overflow:auto;">
+<h2 style="margin:0 0 12px;">Compare prefixes</h2>
+<div class="compare-panel" id="comparePanel"></div>
+<button class="btn" id="compareClose" style="margin-top:16px;" type="button">Close</button>
+</div>
+</div>
+<script src="../assets/js/prefix_parts_table_data.js"></script>
+<script src="../assets/js/stat_parts_lookup_data.js"></script>
+<script defer="" id="stxDatasetForPrefixLookup" src="../assets/data/stx_dataset.js"></script>
+<script>
+(function(){
+  const mainSearchEl = document.getElementById('mainSearch');
+  const searchEl = document.getElementById('search');
+  const tbody = document.getElementById('tbody');
+  const statusEl = document.getElementById('status');
+  const testingPanel = document.getElementById('prefixTestingPanel');
+  const exportCsvBtn = document.getElementById('exportCsv');
+  const exportTsvBtn = document.getElementById('exportTsv');
+  const detailModal = document.getElementById('detailModal');
+  const detailTitle = document.getElementById('detailTitle');
+  const detailBody = document.getElementById('detailBody');
+  const detailClose = document.getElementById('detailClose');
+  let data = [];
+  let filteredData = [];
+  let prefixListCache = null;
+  const MAIN_SEARCH_DEBOUNCE_MS = 350;
+  let mainSearchDebounceTimer = null;
+  const STORAGE_FAV = 'prefix_lookup_favorites';
+  const STORAGE_NOTES = 'prefix_lookup_notes';
+  const STORAGE_HISTORY = 'prefix_lookup_search_history';
+  const MAX_HISTORY = 10;
+
+  function getFavorites() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_FAV) || '[]'); } catch(_) { return []; }
+  }
+  function setFavorites(arr) {
+    try { localStorage.setItem(STORAGE_FAV, JSON.stringify(arr)); } catch(_) {}
+  }
+  function getNotes() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_NOTES) || '{}'); } catch(_) { return {}; }
+  }
+  function setNote(prefix, note) {
+    const n = getNotes();
+    if (note) n[prefix] = note; else delete n[prefix];
+    try { localStorage.setItem(STORAGE_NOTES, JSON.stringify(n)); } catch(_) {}
+  }
+  function getSearchHistory() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_HISTORY) || '[]'); } catch(_) { return []; }
+  }
+  function addSearchHistory(q) {
+    if (!q || q.length < 2) return;
+    let h = getSearchHistory().filter(function(x) { return x !== q; });
+    h.unshift(q);
+    h = h.slice(0, MAX_HISTORY);
+    try { localStorage.setItem(STORAGE_HISTORY, JSON.stringify(h)); } catch(_) {}
+  }
+
+  const STAT_LABELS = {
+    CritDamage: 'Critical Hit Damage', critdamage: 'Critical Hit Damage',
+    Damage: 'Damage', damage: 'Damage',
+    FireRate: 'Fire Rate', firerate: 'Fire Rate',
+    ReloadSpeed: 'Reload Speed', reloadspeed: 'Reload Speed',
+    MagSize: 'Magazine Size', magsize: 'Magazine Size',
+    EquipSpeed: 'Equip Speed', equipspeed: 'Equip Speed',
+    Accuracy: 'Accuracy', accuracy: 'Accuracy',
+    ElementalPower: 'Elemental Power', elementalpower: 'Elemental Power',
+    ADSProficiency: 'ADS Proficiency', adsproficiency: 'ADS Proficiency',
+    SplashDmg: 'Splash Damage', splashdamage: 'Splash Damage',
+    StatusEffect_Chance: 'Status Effect Chance', statuseffect_chance: 'Status Effect Chance',
+    StatusEffect_Damage: 'Status Effect Damage', statuseffect_damage: 'Status Effect Damage',
+    single: 'Single stat only (no secondary)',
+    default: 'Single stat only',
+  };
+
+  const SLOT_LABELS = {
+    jak_barrel_acc: 'Jakobs barrel accessory',
+    hyp_shield: 'Hyperion shield',
+    licensed_ted: 'Tediore licensed part',
+    ted_mirv: 'Tediore MIRV',
+    ted_shooting: 'Tediore shooting',
+    ted_combo: 'Tediore combo',
+    ted_replicator: 'Tediore replicator',
+    ted_mirv_plus: 'Tediore MIRV + combo',
+    default: 'Default mag',
+    cov_mag: 'COV mag',
+    tor_mag: 'Torgue mag',
+    borg_mag: 'Borg mag',
+    body_mod_a: 'Body mod A', body_mod_b: 'Body mod B', body_mod_c: 'Body mod C', body_mod_d: 'Body mod D',
+    barrel_mod_a: 'Barrel mod A', barrel_mod_b: 'Barrel mod B', barrel_mod_c: 'Barrel mod C', barrel_mod_d: 'Barrel mod D',
+    moda: 'Mod A', modb: 'Mod B', modc: 'Mod C', modd: 'Mod D',
+    singleornomod: 'Single or no mod',
+    comment: 'Comment / special',
+    aggrovator: 'Aggrovator (grenade)',
+    atlien: 'Atlien (Tediore)',
+    core_boxmagazine: 'Core: Box Magazine',
+    core_recycler: 'Core: Recycler',
+    core_trackerantenna: 'Core: Tracker Antenna',
+    core_highroller: 'Core: High Roller',
+    core_coldopen: 'Core: Cold Open',
+    core_boompuppy: 'Core: Boompuppy',
+    core_stimconverter: 'Core: Stim Converter',
+    core_stockpiler: 'Core: Stockpiler',
+    core_freecharger: 'Core: Free Charger',
+    core_mixologist: 'Core: Mixologist',
+    core_leaper: 'Core: Leaper',
+    core_bulletfabricator: 'Core: Bullet Fabricator',
+    core_primedpotency: 'Core: Primed Potency',
+    core_bullethose: 'Core: Bullet Hose',
+    core_traumabond: 'Core: Trauma Bond',
+    core_freeloader: 'Core: Free Loader',
+    core_shockguard: 'Core: Shock Guard',
+    core_muzzlebrake: 'Core: Muzzle Brake',
+    core_underdog: 'Core: Underdog',
+    core_sureshot: 'Core: Sure Shot',
+    core_hardcharger: 'Core: Hard Charger',
+    core_shortcircuit: 'Core: Short Circuit',
+    core_ventilator: 'Core: Ventilator',
+    core_smelter: 'Core: Smelter',
+    core_accelerator: 'Core: Accelerator',
+    core_backupplan: 'Core: Backup Plan',
+    core_bulwark: 'Core: Bulwark',
+    core_stabilizer: 'Core: Stabilizer',
+    core_piercer: 'Core: Piercer',
+    core_sequencer: 'Core: Sequencer',
+    core_synthesizer: 'Core: Synthesizer',
+    core_transfuser: 'Core: Transfuser',
+    core_powershot: 'Core: Power Shot',
+    core_headringer: 'Core: Head Ringer',
+    core_bottomfeeder: 'Core: Bottom Feeder',
+    core_protractor: 'Core: Protractor',
+    core_ammogenerator: 'Core: Ammo Generator',
+    core_banger: 'Core: Banger',
+    core_extendafriend: 'Core: Extenda Friend',
+    core_digidivider: 'Core: Digi Divider',
+    customdesc1: 'Custom description',
+  };
+
+  const MANUFACTURER_LABELS = {
+    jak: 'Jakobs', bor: 'Ripper', dad: 'Daedalus', mal: 'Maliwan', ord: 'Order',
+    ted: 'Tediore', tor: 'Torgue', vla: 'Vladof', hyp: 'Hyperion',
+    JAK: 'Jakobs', BOR: 'Ripper', DAD: 'Daedalus', MAL: 'Maliwan', ORD: 'Order',
+    TED: 'Tediore', TOR: 'Torgue', VLA: 'Vladof', HYP: 'Hyperion',
+  };
+
+  function humanizeSlotKey(k) {
+    if (!k || typeof k !== 'string') return k;
+    return k.split(/[_\s]+/).map(function(w) { return w.charAt(0).toUpperCase() + w.slice(1).toLowerCase(); }).join(' ');
+  }
+  function labelStat(s) {
+    var k = (s || '').trim();
+    if (STAT_LABELS[k] || STAT_LABELS[k.toLowerCase()]) return STAT_LABELS[k] || STAT_LABELS[k.toLowerCase()];
+    var tail = k.replace(/^Part_Stat_(Weapon|StatusEffect)_/i, '').replace(/^part_stat_(weapon|statuseffect)_/i, '');
+    if (tail) return STAT_LABELS[tail] || STAT_LABELS[tail.toLowerCase()] || humanizeSlotKey(tail);
+    return k;
+  }
+  function labelSlot(s) {
+    var k = (s || '').trim();
+    if (!k) return k;
+    var low = k.toLowerCase();
+    if (SLOT_LABELS[k] || SLOT_LABELS[low]) return SLOT_LABELS[k] || SLOT_LABELS[low];
+    var norm = low.replace(/^part_core_[a-z]+_/, 'core_').replace(/^part_core_/, 'core_');
+    if (SLOT_LABELS[norm]) return SLOT_LABELS[norm];
+    return humanizeSlotKey(k);
+  }
+
+  function stripSpawnHash(k) {
+    if (!k || typeof k !== 'string') return '';
+    return k.trim().replace(/_[0-9a-f]{20,}$/i, '');
+  }
+
+  function labelSpawnToken(s) {
+    var raw = (s || '').trim();
+    if (!raw) return '';
+    var k = stripSpawnHash(raw);
+    if (SLOT_LABELS[k] || SLOT_LABELS[k.toLowerCase()]) return SLOT_LABELS[k] || SLOT_LABELS[k.toLowerCase()];
+    var low = k.toLowerCase();
+    if (SLOT_LABELS[low]) return SLOT_LABELS[low];
+    var mag = low.match(/^(tor|cov|borg|jak|bor|dad|mal|ord|ted|hyp|vla)_mag(?:_(\d+))?$/);
+    if (mag) {
+      var name = MANUFACTURER_LABELS[mag[1]] || humanizeSlotKey(mag[1]);
+      return name + ' magazine' + (mag[2] ? ' (tier ' + mag[2] + ')' : '') + ' — licensed part';
+    }
+    var labeled = labelSlot(k);
+    if (labeled !== humanizeSlotKey(k)) return labeled;
+    if (k !== raw) return humanizeSlotKey(k) + ' (specific licensed variant)';
+    return humanizeSlotKey(k);
+  }
+
+  function labelWeaponFamily(code) {
+    if (!code) return '';
+    var c = String(code).trim();
+    var head = c.split('_')[0];
+    var up = head.toUpperCase();
+    var low = head.toLowerCase();
+    return MANUFACTURER_LABELS[up] || MANUFACTURER_LABELS[low] || head;
+  }
+
+  function isLicensedPartPrefixRow(r) {
+    return (r.table || '').indexOf('LicensedPartPrefix') >= 0;
+  }
+
+  function getVariantKindLabel(r) {
+    if (isLicensedPartPrefixRow(r)) return 'Licensed part combo';
+    var cat = getTypeCategory(r);
+    if (cat === 'legendary') return 'Legendary';
+    if (cat === 'stat') return 'Stats-based';
+    if (cat === 'part-display') return 'Part display name';
+    if (cat === 'part-slot') return 'Part slot combo';
+    return cat;
+  }
+
+  function getWeaponFamily(r) {
+    if (r.table) {
+      const m = r.table.match(/^([A-Z]+)_Weapon/);
+      if (m) return m[1];
+      if (/^Enhancement|^Part_Stat_|StatPrefix/i.test(r.table)) return '';
+      var tbl = r.table.split('_')[0];
+      if (tbl && /^(JAK|BOR|DAD|MAL|ORD|TED|TOR|VLA|HYP)$/i.test(tbl)) return tbl.toUpperCase();
+      return '';
+    }
+    if (r.id) {
+      const m = r.id.match(/^PrefParts_([A-Z]+)_/);
+      return m ? m[1] : '';
+    }
+    if (r.part_id) {
+      const m = r.part_id.match(/_(bor|dad|jak|mal|ord|ted|tor|vla|hyp)_/i);
+      return m ? m[1].toUpperCase() : '';
+    }
+    if (r.type === 'part_slot_mag' && (r.required_parts || r.row_key || r.col_key)) {
+      var s = [r.required_parts, r.row_key, r.col_key].filter(Boolean).join(' ').toLowerCase();
+      var w = s.match(/\b(jak|bor|dad|mal|ord|ted|tor|vla|hyp)_(ar|ps|sg|sm|sr|hw)\b/);
+      return w ? w[1].toUpperCase() + '_' + w[2].toUpperCase() : '';
+    }
+    return '';
+  }
+
+  function getTypeCategory(r) {
+    if (r.type === 'legendary_required') return 'legendary';
+    if (r.type === 'part_display_name') return 'part-display';
+    if (r.type === 'part_slot_mag' && r.table) {
+      var t = (r.table || '');
+      if (t.indexOf('StatPrefix') >= 0 || t.indexOf('StatCombinations') >= 0) return 'stat';
+      if (t.indexOf('CoreCombinations') >= 0) return 'part-slot';
+      return (r.row_key || '').indexOf('Part_Stat_') >= 0 || (r.col_key || '').indexOf('part_stat_') >= 0 ? 'stat' : 'part-slot';
+    }
+    return r.type || '';
+  }
+
+  function getRarity(r) {
+    if (r.type === 'legendary_required') return { label: 'Legendary', cls: 'rarity-legendary' };
+    if (r.type === 'part_display_name') return { label: 'Part', cls: 'rarity-part' };
+    var t = (r.table || '');
+    if (t.indexOf('StatPrefix') >= 0 || t.indexOf('StatCombinations') >= 0) {
+      return { label: 'Stat', cls: 'rarity-stat' };
+    }
+    if (t.indexOf('LicensedPartPrefix') >= 0) return { label: 'Licensed', cls: 'rarity-licensed' };
+    if (/HeavyWeaponNamingBodyPrefix|NamingBodyPrefix/i.test(t)) return { label: 'Body', cls: 'rarity-body' };
+    if (t.indexOf('EnhancementNamingCoreCombinations') >= 0) return { label: 'Enh core', cls: 'rarity-enh-core' };
+    if (getTypeCategory(r) === 'stat') return { label: 'Stat', cls: 'rarity-stat' };
+    return { label: 'Slot', cls: 'rarity-slot' };
+  }
+
+  function getExactPartsRequired(r) {
+    if (r.type === 'legendary_required' && Array.isArray(r.required_parts)) {
+      return 'Exact parts: ' + r.required_parts.join(', ');
+    }
+    if (r.type === 'part_display_name' && r.part_id) {
+      return 'Exact part: ' + r.part_id;
+    }
+    if (r.type === 'part_slot_mag' && r.table) {
+      const isStat = (r.table || '').indexOf('StatPrefix') >= 0 || (r.table || '').indexOf('StatCombinations') >= 0;
+      if (isStat && r.row_key && r.col_key) {
+        const primary = labelStat(r.row_key);
+        const secondary = labelStat(r.col_key);
+        return 'Stats-based: Primary = ' + primary + ', Secondary = ' + secondary + '. Use parts that give these as top stats.';
+      }
+      const slot = labelSpawnToken(r.row_key);
+      const mag = labelSpawnToken(r.col_key);
+      if (isLicensedPartPrefixRow(r)) {
+        const mfr = labelWeaponFamily(getWeaponFamily(r));
+        return (mfr ? mfr + ': ' : '') + slot + ' + ' + mag;
+      }
+      return 'Part slot: ' + slot + ' + ' + mag;
+    }
+    return null;
+  }
+
+  function getVariantSummary(r) {
+    if (r.type === 'legendary_required' && Array.isArray(r.required_parts)) {
+      return 'Requires these exact parts: ' + r.required_parts.join(', ');
+    }
+    if (r.type === 'part_display_name' && r.part_id) {
+      return 'Tied to part: ' + r.part_id;
+    }
+    if (r.type === 'part_slot_mag' && r.table) {
+      const isStat = (r.table || '').indexOf('StatPrefix') >= 0 || (r.table || '').indexOf('StatCombinations') >= 0;
+      if (isStat && r.row_key && r.col_key) {
+        return 'Stats: ' + labelStat(r.row_key) + ' + ' + labelStat(r.col_key);
+      }
+      const slot = labelSpawnToken(r.row_key);
+      const mag = labelSpawnToken(r.col_key);
+      if (isLicensedPartPrefixRow(r)) {
+        const mfr = labelWeaponFamily(getWeaponFamily(r));
+        return (mfr ? mfr + ' licensed prefix — ' : 'Licensed prefix — ')
+          + 'pair ' + slot + ' with ' + mag + ' on the same enhancement core.';
+      }
+      return 'Part slot combo: ' + slot + ' + ' + mag;
+    }
+    return getExactPartsRequired(r) || formatParts(r.required_parts) || '';
+  }
+
+  const LICENSED_SLOT_EDITOR = {
+    jak_barrel_acc: { label: 'Jakobs licensed barrel', search: 'part_barrel_licensed_jak', partSuffix: 'part_barrel_licensed_jak' },
+    hyp_shield: { label: 'Hyperion licensed barrel', search: 'part_barrel_licensed_hyp', partSuffix: 'part_barrel_licensed_hyp' },
+    licensed_ted: { label: 'Tediore licensed barrel', search: 'part_barrel_licensed_ted', partSuffix: 'part_barrel_licensed_ted' },
+    ted_mirv: { label: 'Tediore MIRV barrel', search: 'part_barrel_licensed_ted_mirv', partSuffix: 'part_barrel_licensed_ted_mirv' },
+    ted_shooting: { label: 'Tediore shooting barrel', search: 'part_barrel_licensed_ted_shooting', partSuffix: 'part_barrel_licensed_ted_shooting' },
+    ted_combo: { label: 'Tediore combo barrel', search: 'part_barrel_licensed_ted_combo', partSuffix: 'part_barrel_licensed_ted_combo' },
+    default: { label: 'Default barrel (no extra licensed barrel)', search: 'part_barrel_01', partSuffix: 'part_barrel_01' },
+    NewRow: { label: 'Licensed barrel slot', search: 'part_barrel_licensed', partSuffix: 'part_barrel_licensed' },
+  };
+
+  const LICENSED_MAG_EDITOR = {
+    cov_mag: { label: 'COV licensed magazine', search: 'mag_04_cov', partSuffix: 'part_mag_04_cov' },
+    tor_mag: { label: 'Torgue licensed magazine', search: 'mag_03_tor', partSuffix: 'part_mag_03_tor' },
+    borg_mag: { label: 'Borg licensed magazine', search: 'mag_05_borg', partSuffix: 'part_mag_05_borg' },
+    default: { label: 'Default magazine', search: 'part_mag_01', partSuffix: 'part_mag_01' },
+  };
+
+  function licensedMagBaseKey(colKey) {
+    var k = stripSpawnHash(colKey || '');
+    if (LICENSED_MAG_EDITOR[k]) return k;
+    var m = k.match(/^(cov_mag|tor_mag|borg_mag)/);
+    return m ? m[1] : k.replace(/_\d+.*$/, '').replace(/_([0-9a-f]{8,}).*$/, '');
+  }
+
+  function getLicensedSlotEditorHint(rowKey) {
+    var k = stripSpawnHash(rowKey || '') || 'default';
+    return LICENSED_SLOT_EDITOR[k] || {
+      label: labelSpawnToken(rowKey),
+      search: k.replace(/_/g, ' '),
+      partSuffix: '',
+    };
+  }
+
+  function getLicensedMagEditorHint(colKey) {
+    var base = licensedMagBaseKey(colKey);
+    if (LICENSED_MAG_EDITOR[base]) return LICENSED_MAG_EDITOR[base];
+    return {
+      label: labelSpawnToken(colKey),
+      search: base.replace(/_/g, ' '),
+      partSuffix: '',
+    };
+  }
+
+  const WEAPON_MFR_HEAD_TO_SPAWN = {
+    BOR: 'bor', DAD: 'dad', JAK: 'jak', MAL: 'mal', ORD: 'ord',
+    TED: 'ted', TOR: 'tor', VLA: 'vla',
+  };
+
+  const WEAPON_GUN_SPAWN_PREFIXES = {
+    bor: 1, dad: 1, jak: 1, mal: 1, ord: 1, ted: 1, tor: 1, vla: 1,
+  };
+
+  function normalizeGunSpawnPrefix(hint) {
+    hint = String(hint || '').toLowerCase();
+    if (!/^[a-z]{3}$/.test(hint)) return '';
+    return WEAPON_GUN_SPAWN_PREFIXES[hint] ? hint : '';
+  }
+
+  function spawnMatchesGunPrefix(spawn, gunPrefix) {
+    gunPrefix = normalizeGunSpawnPrefix(gunPrefix);
+    if (!gunPrefix || !spawn) return false;
+    return new RegExp('^' + gunPrefix + '_(?:ar|ps|sg|sm|sr|hw)$', 'i').test(String(spawn));
+  }
+
+  function spawnPrefixForPrefixRow(r) {
+    if (!r) return '';
+    if (isLicensedPartPrefixRow(r)) {
+      var wf = getWeaponFamily(r);
+      var head = (wf || '').split('_')[0].toUpperCase();
+      return WEAPON_MFR_HEAD_TO_SPAWN[head] || '';
+    }
+    if (r.part_id) {
+      var m = String(r.part_id).toLowerCase().match(/^([a-z]{3})_/);
+      if (m) return normalizeGunSpawnPrefix(m[1]);
+    }
+    return '';
+  }
+
+  function partSuffixMatchesRow(part, suffix) {
+    part = String(part || '').toLowerCase();
+    suffix = String(suffix || '').toLowerCase();
+    if (!suffix) return true;
+    return part === suffix;
+  }
+
+  function advSearchQuery(hint) {
+    return String(hint && (hint.partSuffix || hint.search) || '').trim();
+  }
+
+  function advSearchHref(query, r) {
+    var url = new URL('../index.html', window.location.href);
+    url.searchParams.set('advq', query);
+    if (r) {
+      var sp = spawnPrefixForPrefixRow(r);
+      var wf = getWeaponFamily(r);
+      if (sp) {
+        url.searchParams.set('advlikely', sp);
+        url.searchParams.set('advlikelylabel', labelWeaponFamily(wf) || sp.toUpperCase());
+      }
+    }
+    url.hash = 'ccAdvancedPartsSearch';
+    return url.pathname + url.search + url.hash;
+  }
+
+  var weaponSpawnIndexV1 = null;
+
+  function ensureWeaponSpawnIndex() {
+    if (weaponSpawnIndexV1) return weaponSpawnIndexV1;
+    var out = [];
+    var seen = Object.create(null);
+    var stat = window.STAT_PARTS_LOOKUP;
+    if (!stat || !stat.bucket_to_parts) {
+      weaponSpawnIndexV1 = out;
+      return out;
+    }
+    var buckets = stat.bucket_to_parts;
+    for (var bk in buckets) {
+      if (!Object.prototype.hasOwnProperty.call(buckets, bk)) continue;
+      var arr = buckets[bk];
+      if (!Array.isArray(arr)) continue;
+      for (var i = 0; i < arr.length; i++) {
+        var raw = String(arr[i] || '').trim();
+        var m = raw.match(/^([a-z]{3}_(?:ar|ps|sg|sm|sr|hw))\.(part_[\w]+)$/i)
+          || raw.match(/^(enhancement)\.(part_[\w]+)$/i)
+          || raw.match(/^([a-z]{3}_enhancement)\.(part_[\w]+)$/i);
+        if (!m) continue;
+        var spawn = m[1].toLowerCase();
+        var part = m[2].toLowerCase();
+        var path = spawn + '.' + part;
+        if (seen[path]) continue;
+        seen[path] = true;
+        out.push({ spawn: spawn, part: part, path: path });
+      }
+    }
+    weaponSpawnIndexV1 = out;
+    return out;
+  }
+
+  function searchWeaponSpawnPaths(partSuffix, likelySpawn, limit) {
+    partSuffix = String(partSuffix || '').toLowerCase();
+    likelySpawn = normalizeGunSpawnPrefix(likelySpawn);
+    limit = limit || 60;
+    var pool = ensureWeaponSpawnIndex().filter(function(row) {
+      return partSuffixMatchesRow(row.part, partSuffix);
+    });
+    pool.sort(function(a, b) {
+      var al = spawnMatchesGunPrefix(a.spawn, likelySpawn) ? 0 : 1;
+      var bl = spawnMatchesGunPrefix(b.spawn, likelySpawn) ? 0 : 1;
+      if (al !== bl) return al - bl;
+      return a.path.localeCompare(b.path);
+    });
+    return pool.slice(0, limit);
+  }
+
+  var spawnIdIndexV1 = null;
+
+  function normSpawnPathKey(path) {
+    return String(path || '').trim().replace(/^"+|"+$/g, '').toLowerCase();
+  }
+
+  function ensureSpawnIdIndex() {
+    if (spawnIdIndexV1) return spawnIdIndexV1;
+    spawnIdIndexV1 = Object.create(null);
+    var parts = window.STX_DATASET && window.STX_DATASET.ALL_PARTS;
+    if (!Array.isArray(parts)) return spawnIdIndexV1;
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i];
+      if (!p) continue;
+      var code = normSpawnPathKey(p.code || p.spawnCode || p.importCode);
+      if (!code || code.indexOf('.') < 0) continue;
+      var idRaw = String(p.idRaw != null ? p.idRaw : (p.idraw != null ? p.idraw : '')).trim();
+      if (!idRaw && p.family != null && p.id != null) {
+        idRaw = String(p.family) + ':' + String(p.id);
+      }
+      if (!idRaw || spawnIdIndexV1[code]) continue;
+      var typeId = String(p.family != null ? p.family : (idRaw.split(':')[0] || ''));
+      var partId = String(p.id != null ? p.id : (idRaw.split(':')[1] || ''));
+      spawnIdIndexV1[code] = { idRaw: idRaw, typeId: typeId, partId: partId };
+    }
+    return spawnIdIndexV1;
+  }
+
+  var spawnSuffixIdIndexV1 = null;
+
+  function partSuffixFromPath(path) {
+    var k = normSpawnPathKey(path);
+    var dot = k.lastIndexOf('.');
+    return dot >= 0 ? k.slice(dot + 1) : k;
+  }
+
+  function ensureSpawnSuffixIdIndex() {
+    if (spawnSuffixIdIndexV1) return spawnSuffixIdIndexV1;
+    spawnSuffixIdIndexV1 = Object.create(null);
+    ensureSpawnIdIndex();
+    var parts = window.STX_DATASET && window.STX_DATASET.ALL_PARTS;
+    if (!Array.isArray(parts)) return spawnSuffixIdIndexV1;
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i];
+      if (!p) continue;
+      var code = normSpawnPathKey(p.code || p.spawnCode || p.importCode);
+      if (!code) continue;
+      var suf = partSuffixFromPath(code);
+      if (!suf || suf.indexOf('part_') !== 0) continue;
+      var idRaw = String(p.idRaw != null ? p.idRaw : (p.idraw != null ? p.idraw : '')).trim();
+      if (!idRaw && p.family != null && p.id != null) idRaw = String(p.family) + ':' + String(p.id);
+      if (!idRaw) continue;
+      var entry = { idRaw: idRaw, typeId: String(p.family != null ? p.family : (idRaw.split(':')[0] || '')), partId: String(p.id != null ? p.id : (idRaw.split(':')[1] || '')), code: code };
+      if (!spawnSuffixIdIndexV1[suf]) spawnSuffixIdIndexV1[suf] = [];
+      spawnSuffixIdIndexV1[suf].push(entry);
+    }
+    return spawnSuffixIdIndexV1;
+  }
+
+  function lookupSpawnPartRef(path) {
+    var key = normSpawnPathKey(path);
+    if (!key) return null;
+    var hit = ensureSpawnIdIndex()[key];
+    if (hit) return hit;
+    var suf = partSuffixFromPath(key);
+    var list = ensureSpawnSuffixIdIndex()[suf];
+    if (!list || !list.length) return null;
+    var enh = key.indexOf('enhancement.') === 0 || key.indexOf('part_stat') >= 0;
+    if (enh) {
+      for (var j = 0; j < list.length; j++) {
+        if (list[j].code.indexOf('enhancement') >= 0 || /_enhancement\./i.test(list[j].code)) return list[j];
+      }
+    }
+    return list[0];
+  }
+
+  function enrichSpawnRow(row) {
+    var ref = lookupSpawnPartRef(row.path);
+    if (!ref) {
+      return {
+        path: row.path,
+        likely: row.likely,
+        idRaw: '',
+        typeId: '',
+        partId: '',
+        token: '',
+      };
+    }
+    return {
+      path: row.path,
+      likely: row.likely,
+      idRaw: ref.idRaw,
+      typeId: ref.typeId,
+      partId: ref.partId,
+      token: '{' + ref.idRaw + '}',
+    };
+  }
+
+  function renderPrefixFinderList(listEl, metaEl, rows, mfrLabel) {
+    if (!listEl) return;
+    if (!rows.length) {
+      listEl.innerHTML = '<li class="type" style="cursor:default;">No weapon spawn paths found for this part suffix.</li>';
+      if (metaEl) metaEl.textContent = 'Try the full Parts DB search or check that stat lookup data loaded.';
+      return;
+    }
+    var likelyN = 0;
+    var withIds = 0;
+    var stxReady = !!(window.STX_DATASET && window.STX_DATASET.ALL_PARTS && window.STX_DATASET.ALL_PARTS.length);
+    listEl.innerHTML = rows.map(function(row) {
+      if (row.likely) likelyN++;
+      if (row.token) withIds++;
+      var badge = row.likely ? '<span class="pf-badge">Likely</span>' : '';
+      var copyVal = row.token || row.path;
+      var title = row.token
+        ? ('Type ID ' + row.typeId + ', Part ID ' + row.partId + ' — click to copy ' + row.token)
+        : ('Click to copy spawn path');
+      var idHtml = row.token
+        ? '<span class="pf-ids">' + escapeHtml(row.token) + '</span>'
+          + '<span class="pf-type">type ' + escapeHtml(row.typeId) + ' · part ' + escapeHtml(row.partId) + '</span>'
+        : '';
+      return '<li class="' + (row.likely ? 'likely' : '') + '" data-copy="' + escapeHtml(copyVal) + '" title="' + escapeHtml(title) + '">'
+        + badge + idHtml + '<span class="pf-path">' + escapeHtml(row.path) + '</span></li>';
+    }).join('');
+    if (metaEl) {
+      var meta = rows.length + ' path(s)'
+        + (likelyN ? (' · ' + likelyN + ' match this prefix table (' + (mfrLabel || 'weapon') + ' gun type IDs only)') : '')
+        + (withIds ? (' · ' + withIds + ' with numeric IDs') : (stxReady ? ' · no IDs matched in STX' : ' · loading part IDs…'));
+      meta += ' · click a row to copy {type:part} token (or spawn path if ID missing)';
+      metaEl.textContent = meta;
+    }
+  }
+
+  function runPrefixPartFinder(box, target) {
+    if (!box) return;
+    box.setAttribute('data-last-target', target || 'slot');
+    var likely = box.getAttribute('data-likely-spawn') || '';
+    var mfrLabel = box.getAttribute('data-mfr-label') || '';
+    var suffix = target === 'mag'
+      ? box.getAttribute('data-mag-suffix')
+      : box.getAttribute('data-slot-suffix');
+    var listEl = box.querySelector('.prefix-part-finder-list');
+    var metaEl = box.querySelector('.prefix-part-finder-meta');
+    var gunPrefix = normalizeGunSpawnPrefix(likely);
+    var rows = searchWeaponSpawnPaths(suffix, gunPrefix, 80).map(function(row) {
+      return enrichSpawnRow({
+        path: row.path,
+        likely: spawnMatchesGunPrefix(row.spawn, gunPrefix),
+      });
+    });
+    renderPrefixFinderList(listEl, metaEl, rows, mfrLabel);
+  }
+
+  function refreshOpenPrefixPartFinders() {
+    var root = document.getElementById('detailBody');
+    if (!root) return;
+    root.querySelectorAll('.prefix-part-finder:not(.stat-part-finder)').forEach(function(box) {
+      runPrefixPartFinder(box, box.getAttribute('data-last-target') || 'slot');
+    });
+    root.querySelectorAll('.stat-part-finder').forEach(function(box) {
+      runStatPartFinder(box, box.getAttribute('data-last-target') || 'both');
+    });
+  }
+
+  function wirePrefixPartFinders(root) {
+    if (!root) return;
+    root.querySelectorAll('.prefix-part-finder').forEach(function(box) {
+      box.querySelectorAll('.prefix-finder-run').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          runPrefixPartFinder(box, btn.getAttribute('data-target'));
+        });
+      });
+      box.querySelectorAll('.prefix-part-finder-list').forEach(function(list) {
+        list.addEventListener('click', function(ev) {
+          var li = ev.target && ev.target.closest ? ev.target.closest('li[data-copy]') : null;
+          if (!li) return;
+          var t = li.getAttribute('data-copy');
+          if (t) {
+            copyToClipboard(t);
+            li.classList.add('paste-flash');
+            setTimeout(function() { li.classList.remove('paste-flash'); }, 400);
+          }
+        });
+      });
+      runPrefixPartFinder(box, 'slot');
+    });
+  }
+
+  function isStatPrefixRow(r) {
+    return getTypeCategory(r) === 'stat' && r.row_key && r.col_key;
+  }
+
+  function isEnhancementStatPrefixRow(r) {
+    var t = r.table || '';
+    return t.indexOf('EnhancementNamingStatCombinations') >= 0
+      || (r.row_key || '').indexOf('Part_Stat_') >= 0
+      || (r.col_key || '').indexOf('part_stat_') >= 0;
+  }
+
+  function normalizeEnhSpawnPath(key) {
+    var k = String(key || '').trim().toLowerCase();
+    if (!k) return '';
+    if (k.indexOf('enhancement.') === 0) return k;
+    if (k.indexOf('part_stat') === 0) return 'enhancement.' + k;
+    return '';
+  }
+
+  function getStatSlotLabels(r) {
+    var b1 = statKeyToBucket(r.row_key);
+    var b2 = (r.col_key === 'single' || r.col_key === 'default') ? null : statKeyToBucket(r.col_key);
+    return {
+      bucket1: b1,
+      bucket2: b2,
+      primary: labelStat(r.row_key),
+      secondary: b2 ? labelStat(r.col_key) : '',
+      primaryStat: b1 ? (BUCKET_STAT_LABELS[b1] || labelStat(r.row_key)) : labelStat(r.row_key),
+      secondaryStat: b2 ? (BUCKET_STAT_LABELS[b2] || labelStat(r.col_key)) : '',
+    };
+  }
+
+  function pathMatchesGunPrefix(path, gunPrefix) {
+    return spawnMatchesGunPrefix(String(path || '').split('.')[0], gunPrefix);
+  }
+
+  function pathIsEnhancementStatPart(path) {
+    var pl = String(path || '').toLowerCase();
+    return pl.indexOf('enhancement.') === 0 || pl.indexOf('_enhancement.') >= 0 || /\.part_stat/.test(pl);
+  }
+
+  function getStatPartPathsForRow(r, slot) {
+    var lookup = window.STAT_PARTS_LOOKUP;
+    if (!lookup || !lookup.bucket_to_parts) return [];
+    var slots = getStatSlotLabels(r);
+    var isEnh = isEnhancementStatPrefixRow(r);
+    var gunPrefix = spawnPrefixForPrefixRow(r);
+    var limit = 80;
+    var seen = Object.create(null);
+    var out = [];
+
+    function push(path, likely) {
+      path = String(path || '').trim();
+      if (!path || seen[path]) return;
+      seen[path] = 1;
+      out.push({ path: path, likely: !!likely });
+    }
+
+    if (isEnh) {
+      [r.row_key, r.col_key].forEach(function(k) {
+        var p = normalizeEnhSpawnPath(k);
+        if (p && p.indexOf('part_stat') >= 0) push(p, true);
+      });
+      var buckets = [];
+      if (slot === 'primary' || slot === 'both') buckets.push({ b: slots.bucket1, stat: slots.primaryStat });
+      if (slot === 'secondary' || slot === 'both') buckets.push({ b: slots.bucket2, stat: slots.secondaryStat });
+      buckets.forEach(function(x) {
+        if (!x.b) return;
+        (lookup.bucket_to_parts[x.b] || []).forEach(function(p) {
+          var pl = String(p).toLowerCase();
+          if (!pathIsEnhancementStatPart(pl)) return;
+          if (x.stat && getStatsForPart(pl).indexOf(x.stat) === -1) return;
+          push(pl, true);
+        });
+      });
+      return out.slice(0, limit);
+    }
+
+    function wantBucket(b, statLbl) {
+      if (!b) return;
+      (lookup.bucket_to_parts[b] || []).forEach(function(p) {
+        var pl = String(p).toLowerCase();
+        if (pathIsEnhancementStatPart(pl)) return;
+        if (gunPrefix && !pathMatchesGunPrefix(pl, gunPrefix)) return;
+        if (statLbl && getStatsForPart(pl).indexOf(statLbl) === -1) return;
+        push(pl, gunPrefix && pathMatchesGunPrefix(pl, gunPrefix));
+      });
+    }
+    if (slot === 'primary' || slot === 'both') wantBucket(slots.bucket1, slots.primaryStat);
+    if (slot === 'secondary' || slot === 'both') wantBucket(slots.bucket2, slots.secondaryStat);
+    if (slot === 'both' && slots.bucket1 && slots.bucket2 && slots.primaryStat && slots.secondaryStat) {
+      var both = [];
+      var rest = [];
+      out.forEach(function(row) {
+        var stats = getStatsForPart(row.path);
+        var has1 = stats.indexOf(slots.primaryStat) >= 0;
+        var has2 = stats.indexOf(slots.secondaryStat) >= 0;
+        if (has1 && has2) both.push(row);
+        else rest.push(row);
+      });
+      out = both.concat(rest);
+    }
+    return out.slice(0, limit);
+  }
+
+  function renderStatFinderList(listEl, metaEl, rows, hintText) {
+    var enriched = rows.map(function(row) {
+      return enrichSpawnRow({ path: row.path, likely: row.likely });
+    });
+    renderPrefixFinderList(listEl, metaEl, enriched, hintText);
+  }
+
+  function runStatPartFinder(box, target) {
+    if (!box) return;
+    box.setAttribute('data-last-target', target || 'both');
+    var rowJson = box.getAttribute('data-stat-row');
+    if (!rowJson) return;
+    var r;
+    try { r = JSON.parse(rowJson.replace(/&quot;/g, '"').replace(/&amp;/g, '&')); } catch (_) { return; }
+    var listEl = box.querySelector('.prefix-part-finder-list');
+    var metaEl = box.querySelector('.prefix-part-finder-meta');
+    var slots = getStatSlotLabels(r);
+    var hint = labelWeaponFamily(getWeaponFamily(r)) || 'Enhancement';
+    var rows = getStatPartPathsForRow(r, target);
+    var metaHint = target === 'primary' ? slots.primary
+      : (target === 'secondary' ? slots.secondary : (slots.primary + ' + ' + slots.secondary));
+    renderStatFinderList(listEl, metaEl, rows, hint + ' · ' + metaHint);
+  }
+
+  function wireStatPartFinders(root) {
+    if (!root) return;
+    root.querySelectorAll('.stat-part-finder').forEach(function(box) {
+      box.querySelectorAll('.prefix-finder-run').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          runStatPartFinder(box, btn.getAttribute('data-target'));
+        });
+      });
+      box.querySelectorAll('.prefix-part-finder-list').forEach(function(list) {
+        list.addEventListener('click', function(ev) {
+          var li = ev.target && ev.target.closest ? ev.target.closest('li[data-copy]') : null;
+          if (!li) return;
+          var t = li.getAttribute('data-copy');
+          if (t) {
+            copyToClipboard(t);
+            li.classList.add('paste-flash');
+            setTimeout(function() { li.classList.remove('paste-flash'); }, 400);
+          }
+        });
+      });
+      runStatPartFinder(box, 'both');
+    });
+  }
+
+  function renderStatMatchBlock(r) {
+    var slots = getStatSlotLabels(r);
+    var wf = getWeaponFamily(r);
+    var mfrLabel = labelWeaponFamily(wf) || '';
+    var isEnh = isEnhancementStatPrefixRow(r);
+    var gunPrefix = spawnPrefixForPrefixRow(r);
+    var rowSafe = JSON.stringify({
+      table: r.table, row_key: r.row_key, col_key: r.col_key, type: r.type,
+    }).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+    var html = '<div class="stat-match-panel">';
+    html += '<div class="stat-match-hero">';
+    html += '<span class="stat-match-kicker">Stats-based prefix · ' + (isEnh ? 'Enhancement stat parts' : (mfrLabel ? (mfrLabel + ' weapon stats') : 'Weapon stats')) + '</span>';
+    html += '<p class="stat-match-primary">Primary stat: <strong>' + escapeHtml(slots.primary) + '</strong></p>';
+    if (slots.secondary) {
+      html += '<p class="stat-match-secondary">Secondary stat: <strong>' + escapeHtml(slots.secondary) + '</strong></p>';
+    } else {
+      html += '<p class="stat-match-secondary">Secondary: <strong>Single stat only</strong></p>';
+    }
+    html += '<p class="stat-match-note">Build on an <strong>enhancement</strong> with parts that roll these as top stats. '
+      + (isEnh ? 'Use the exact <code>part_stat_*</code> codes below when possible.' : (mfrLabel
+        ? 'For weapon naming tables, listed parts are <strong>' + escapeHtml(mfrLabel) + '</strong> items that actually grant these stats (not every barrel in the bucket).'
+        : 'Pick parts from the lists below that grant these stat buckets.'))
+      + '</p>';
+    html += '</div>';
+
+    var exactPaths = [];
+    if (isEnh) {
+      [r.row_key, r.col_key].forEach(function(k) {
+        var p = normalizeEnhSpawnPath(k);
+        if (p && exactPaths.indexOf(p) === -1) exactPaths.push(p);
+      });
+    }
+    if (exactPaths.length) {
+      html += '<div class="stat-exact-parts"><strong>Exact enhancement codes</strong> (from prefix table)</div>';
+      html += renderChecklist(exactPaths, true);
+    }
+
+    html += '<div class="prefix-part-finder stat-part-finder" data-stat-row="' + rowSafe + '" data-likely-spawn="' + escapeHtml(gunPrefix) + '" data-mfr-label="' + escapeHtml(mfrLabel || 'Enhancement') + '">';
+    html += '<p class="type" style="margin:8px 0 6px;"><strong>Find parts here</strong> — filtered by stat bucket'
+      + (gunPrefix && !isEnh ? (' · <span style="color:#7dffb3;">Likely</span> = ' + escapeHtml(mfrLabel) + ' gun IDs') : '')
+      + ' · shows <code>{type:part}</code> when known.</p>';
+    html += '<div class="prefix-part-finder-btns">';
+    html += '<button type="button" class="btn prefix-finder-run" data-target="both">Both stats</button>';
+    html += '<button type="button" class="btn prefix-finder-run" data-target="primary">Primary: ' + escapeHtml(slots.primary) + '</button>';
+    if (slots.secondary) {
+      html += '<button type="button" class="btn prefix-finder-run" data-target="secondary">Secondary: ' + escapeHtml(slots.secondary) + '</button>';
+    }
+    html += '</div>';
+    html += '<ul class="prefix-part-finder-list" aria-live="polite"></ul>';
+    html += '<p class="prefix-part-finder-meta type"></p>';
+    html += '</div>';
+
+    html += '<details class="stat-raw-keys"><summary>Internal table keys (reference only)</summary>';
+    html += '<p class="type">Row: <code>' + escapeHtml(r.row_key || '') + '</code> · Column: <code>' + escapeHtml(r.col_key || '') + '</code></p>';
+    html += '<p class="type">These keys name the stat combo in game data — not spawn codes to paste.</p>';
+    html += '</details>';
+    html += '</div>';
+    return html;
+  }
+
+  function renderEditorMatchBlock(r) {
+    var wf = getWeaponFamily(r);
+    var mfrLabel = labelWeaponFamily(wf) || 'this manufacturer';
+    var slot = getLicensedSlotEditorHint(r.row_key);
+    var mag = getLicensedMagEditorHint(r.col_key);
+    var spHint = spawnPrefixForPrefixRow(r);
+    var html = '<div class="editor-match">';
+    html += '<p><strong>Weapon parts for this prefix</strong> — licensed <em>gun</em> barrel + mag (not enhancement cores). Build on <strong>' + escapeHtml(mfrLabel) + '</strong> (<code>' + escapeHtml(spHint) + '_ps</code>, <code>' + escapeHtml(spHint) + '_ar</code>, …).</p>';
+    html += '<div class="prefix-part-finder" data-likely-spawn="' + escapeHtml(spHint) + '" data-mfr-label="' + escapeHtml(mfrLabel) + '" data-slot-suffix="' + escapeHtml(slot.partSuffix) + '" data-mag-suffix="' + escapeHtml(mag.partSuffix) + '">';
+    html += '<p class="type" style="margin:0 0 6px;"><strong>Find parts here</strong> — <span style="color:#7dffb3;">Likely</span> = only <strong>' + escapeHtml(mfrLabel) + '</strong> gun type IDs (<code>' + escapeHtml(spHint) + '_ar</code> / <code>_ps</code> / …), not the licensed brand in the part name.</p>';
+    html += '<div class="prefix-part-finder-btns">';
+    html += '<button type="button" class="btn prefix-finder-run" data-target="slot">Show ' + escapeHtml(slot.label) + '</button>';
+    html += '<button type="button" class="btn prefix-finder-run" data-target="mag">Show ' + escapeHtml(mag.label) + '</button>';
+    html += '</div>';
+    html += '<ul class="prefix-part-finder-list" aria-live="polite"></ul>';
+    html += '<p class="prefix-part-finder-meta type"></p>';
+    html += '</div>';
+    html += '<div class="editor-search-btns">';
+    html += '<a href="' + advSearchHref(advSearchQuery(slot), r) + '" class="btn" target="_blank" rel="noopener">Full editor: ' + escapeHtml(slot.label) + ' →</a>';
+    html += '<a href="' + advSearchHref(advSearchQuery(mag), r) + '" class="btn" target="_blank" rel="noopener">Full editor: ' + escapeHtml(mag.label) + ' →</a>';
+    html += '</div>';
+    var tokens = getSpawnTokensForVariant(r);
+    if (tokens.length) {
+      html += '<details class="spawn-tokens" style="margin-top:10px;"><summary>Internal table keys (reference only)</summary><ul class="spawn-token-list">';
+      tokens.forEach(function(t) {
+        html += '<li><code class="part-id-copy raw-parts" data-copy="' + escapeHtml(t.token) + '" title="Click to copy">' + escapeHtml(t.token) + '</code></li>';
+      });
+      html += '</ul></details>';
+    }
+    html += '</div>';
+    return html;
+  }
+
+  function renderPartMatchBlock(r) {
+    if (isStatPrefixRow(r)) return renderStatMatchBlock(r);
+    if (isLicensedPartPrefixRow(r)) return renderEditorMatchBlock(r);
+    if (r.type === 'legendary_required' && Array.isArray(r.required_parts)) {
+      return '<p><strong>Exact parts (click to copy):</strong></p>' + renderChecklist(r.required_parts, true);
+    }
+    if (r.part_id) {
+      return '<p><strong>Part ID (click to copy):</strong> <span class="part-id-copy" data-copy="' + escapeHtml(r.part_id) + '" title="Click to copy">' + escapeHtml(r.part_id) + '</span></p>';
+    }
+    var tokens = getSpawnTokensForVariant(r);
+    if (!tokens.length) return '';
+    var html = '<details class="spawn-tokens"><summary>Spawn / part tokens</summary><ul class="spawn-token-list">';
+    tokens.forEach(function(t) {
+      html += '<li><span class="spawn-token-label">' + escapeHtml(t.label) + '</span> '
+        + '<code class="part-id-copy raw-parts" data-copy="' + escapeHtml(t.token) + '" title="Click to copy">' + escapeHtml(t.token) + '</code></li>';
+    });
+    html += '</ul></details>';
+    return html;
+  }
+
+  function getSpawnTokensForVariant(r) {
+    var out = [];
+    var seen = Object.create(null);
+    function add(token, role) {
+      token = (token || '').trim();
+      if (!token || seen[token]) return;
+      seen[token] = 1;
+      out.push({ token: token, label: (role ? role + ': ' : '') + labelSpawnToken(token) });
+    }
+    if (r.type === 'legendary_required' && Array.isArray(r.required_parts)) {
+      r.required_parts.forEach(function(p) { add(p, 'Part'); });
+      return out;
+    }
+    if (r.part_id) { add(r.part_id, 'Part'); return out; }
+    if (r.row_key) add(r.row_key, 'Part slot');
+    if (r.col_key && r.col_key !== r.row_key) add(r.col_key, 'Mag / second slot');
+    if (r.required_parts && typeof r.required_parts === 'string') {
+      r.required_parts.split(/\s*\+\s*/).forEach(function(t) { add(t.trim(), 'Build token'); });
+    }
+    return out;
+  }
+
+  function formatParts(rp) {
+    if (Array.isArray(rp)) return rp.join('; ');
+    return String(rp || '');
+  }
+
+  function getPartIdsForBuild(r) {
+    if (!r) return [];
+    if (r.type === 'legendary_required' && Array.isArray(r.required_parts)) return r.required_parts.filter(Boolean);
+    if (r.type === 'part_display_name' && r.part_id) return [r.part_id];
+    if (isLicensedPartPrefixRow(r)) return [];
+    if (getTypeCategory(r) === 'part-slot' && r.required_parts) {
+      var s = Array.isArray(r.required_parts) ? r.required_parts.join(' ') : String(r.required_parts);
+      return s.split(/[\s;+]+/).map(function(x) { return x.trim(); }).filter(function(x) {
+        return x && !/^[a-z]+_(barrel_acc|shield|mag)/i.test(x) && x.indexOf('licensed_') !== 0;
+      });
+    }
+    return [];
+  }
+
+  function escapeHtml(s) {
+    const d = document.createElement('div');
+    d.textContent = s;
+    return d.innerHTML;
+  }
+
+  function applyFiltersAndSort(rows) {
+    const q = (searchEl.value || '').trim().toLowerCase();
+    const fl = document.getElementById('filter-legendary').checked;
+    const fp = document.getElementById('filter-part-display').checked;
+    const fpSlot = document.getElementById('filter-part-slot').checked;
+    const fStat = document.getElementById('filter-stat').checked;
+    const fFav = document.getElementById('filter-favorites').checked;
+    const weaponFilter = (document.getElementById('weaponFilter') || {}).value || '';
+
+    let out = rows.filter(function(r) {
+      const cat = getTypeCategory(r);
+      if (cat === 'legendary' && !fl) return false;
+      if (cat === 'part-display' && !fp) return false;
+      if (cat === 'part-slot' && !fpSlot) return false;
+      if (cat === 'stat' && !fStat) return false;
+      if (fFav) {
+        const favs = getFavorites();
+        const prefix = (r.prefix || '').trim();
+        if (!favs.includes(prefix)) return false;
+      }
+      if (weaponFilter) {
+        const w = getWeaponFamily(r);
+        if (w !== weaponFilter) return false;
+      }
+      if (q) {
+        const parts = formatParts(r.required_parts).toLowerCase();
+        const summary = (getVariantSummary(r) || '').toLowerCase();
+        const wf = getWeaponFamily(r);
+        const weapon = (wf + ' ' + labelWeaponFamily(wf)).toLowerCase();
+        const match = (r.prefix || '').toLowerCase().replace(/\s+/g,' ').includes(q) ||
+          parts.includes(q) || summary.includes(q) || weapon.includes(q) ||
+          (r.row_key || '').toLowerCase().includes(q) || (r.col_key || '').toLowerCase().includes(q) ||
+          (r.part_id || '').toLowerCase().includes(q);
+        if (!match) return false;
+      }
+      return true;
+    });
+
+    const sortVal = document.getElementById('sort').value;
+    out.sort(function(a, b) {
+      if (sortVal === 'prefix') return (a.prefix || '').localeCompare(b.prefix || '');
+      if (sortVal === 'prefix-desc') return (b.prefix || '').localeCompare(a.prefix || '');
+      if (sortVal === 'type') return (getTypeCategory(a) || '').localeCompare(getTypeCategory(b) || '');
+      if (sortVal === 'weapon') return (getWeaponFamily(a) || '').localeCompare(getWeaponFamily(b) || '');
+      if (sortVal === 'source') return (a.source || '').localeCompare(b.source || '');
+      return 0;
+    });
+
+    return out;
+  }
+
+  const BUCKET_STAT_LABELS = { ammo_mag:'Ammo', damage:'Damage', elemental:'Elemental', ads:'ADS', accuracy:'Accuracy', firerate:'Fire Rate', projectiles:'Projectiles', misc:'Misc', reload_time:'Reload', crit:'Crit' };
+  var _partToStatsCache = null;
+  function getPartToStatsMap() {
+    if (_partToStatsCache) return _partToStatsCache;
+    try {
+      var sl = window.STAT_PARTS_LOOKUP;
+      if (!sl || !sl.bucket_to_parts) return null;
+      var out = Object.create(null);
+      var buckets = sl.bucket_to_parts;
+      for (var bucket in buckets) {
+        var arr = buckets[bucket];
+        if (!Array.isArray(arr)) continue;
+        for (var i = 0; i < arr.length; i++) {
+          var code = (arr[i] || '').toLowerCase().trim();
+          if (!code) continue;
+          if (!out[code]) out[code] = [];
+          var lbl = BUCKET_STAT_LABELS[bucket] || bucket;
+          if (out[code].indexOf(lbl) === -1) out[code].push(lbl);
+        }
+      }
+      _partToStatsCache = out;
+      return out;
+    } catch (_) {}
+    return null;
+  }
+  function getStatsForPart(partCode) {
+    const map = getPartToStatsMap();
+    if (!map) return [];
+    const key = (partCode || '').toLowerCase().trim();
+    return map[key] || [];
+  }
+
+  function renderChecklist(parts, withCopy) {
+    if (!Array.isArray(parts)) return '';
+    return '<ul class="checklist">' + parts.map(function(p) {
+      const safe = escapeHtml(p);
+      let title = '';
+      if (withCopy) {
+        const stats = getStatsForPart(p);
+        if (stats.length) {
+          title = 'Stats: ' + stats.join(', ') + ' — Click to copy';
+        } else {
+          title = 'Click to copy';
+        }
+      }
+      return withCopy ? '<li data-copy="' + safe + '" title="' + escapeHtml(title) + '">' + safe + '</li>' : '<li>' + safe + '</li>';
+    }).join('') + '</ul>';
+  }
+
+  function copyToClipboard(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text);
+    }
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (_) {}
+    document.body.removeChild(ta);
+  }
+
+  function statKeyToBucket(k) {
+    if (!k) return null;
+    var lookup = window.STAT_PARTS_LOOKUP;
+    if (!lookup || !lookup.stat_to_bucket) return null;
+    var b = lookup.stat_to_bucket[k] || lookup.stat_to_bucket[k.toLowerCase()];
+    if (b) return b;
+    var tail = (k || '').replace(/^Part_Stat_(Weapon|StatusEffect)_/i, '').replace(/^part_stat_(weapon|statuseffect)_/i, '');
+    return tail ? (lookup.stat_to_bucket[tail] || lookup.stat_to_bucket[tail.toLowerCase()]) : null;
+  }
+  function getEstimatedPartsForStat(rowKey, colKey, weaponFamily, maxPerStat) {
+    const lookup = window.STAT_PARTS_LOOKUP;
+    if (!lookup || !lookup.bucket_to_parts || !lookup.stat_to_bucket) return [];
+    const bucket1 = statKeyToBucket(rowKey);
+    const bucket2 = (colKey === 'single' || colKey === 'default') ? null : statKeyToBucket(colKey);
+    const limit = maxPerStat || 30;
+    const w = (weaponFamily || '').toLowerCase();
+    function getFilteredFromBucket(b, useWeaponFilter) {
+      const arr = lookup.bucket_to_parts[b] || [];
+      let filtered = arr;
+      if (useWeaponFilter && w) {
+        filtered = arr.filter(function(p) { const pl = p.toLowerCase(); return pl.startsWith(w + '_') || pl.startsWith(w + '.'); });
+        if (filtered.length === 0) filtered = arr;
+      }
+      return filtered.slice(0, limit);
+    }
+    var arr1 = bucket1 ? getFilteredFromBucket(bucket1, true) : [];
+    var arr2 = (bucket2 && bucket2 !== bucket1) ? getFilteredFromBucket(bucket2, true) : [];
+    const seen = {};
+    const result = [];
+    const maxLen = Math.max(arr1.length, arr2.length);
+    for (var i = 0; i < maxLen; i++) {
+      if (i < arr1.length && !seen[arr1[i]]) { seen[arr1[i]] = 1; result.push(arr1[i]); }
+      if (i < arr2.length && !seen[arr2[i]]) { seen[arr2[i]] = 1; result.push(arr2[i]); }
+    }
+    return result;
+  }
+
+  function getBuildGuide(r) {
+    if (r.type === 'legendary_required' && Array.isArray(r.required_parts)) {
+      return '<div class="build-guide"><strong>Prefixes apply to Enhancements only</strong><p>They come from a matched pair of <em>core</em> parts on an enhancement item — not from weapon barrel/mag parts. You cannot paste a prefix onto a gun serial and expect the same name roll.</p><strong>Build this prefix on an enhancement:</strong><ol><li>Open <a href="../index.html#rebuildPasteCodeSection" class="part-link" target="_blank">Parts DB</a> → item type <strong>Enhancement</strong> (manufacturer matches the core family, e.g. Atlas → ATL enhancement).</li><li>Add every core part listed in the checklist above (both cores in the pair).</li><li>Fill body / firmware / stat slots as needed, then validate in <a href="../legacy/legit-builder.html" class="part-link" target="_blank">Legit Builder</a>.</li><li>To mimic a god-roll <em>weapon</em>, use Advanced Part Search for stat parts in the same buckets — not the enhancement prefix row.</li></ol></div>';
+    }
+    if (r.type === 'part_display_name' && r.part_id) {
+      return '<div class="build-guide"><strong>How to build in STX:</strong><ol><li>Open <a href="../index.html#rebuildPasteCodeSection" class="part-link" target="_blank">Parts DB</a></li><li>Select the matching item type (e.g. Shield for shield parts)</li><li>Search for part ID: <code>' + escapeHtml(r.part_id) + '</code></li></ol></div>';
+    }
+    if (getTypeCategory(r) === 'stat') {
+      return '<div class="build-guide"><strong>How to build in STX:</strong><ol>'
+        + '<li>Open <a href="../index.html#rebuildPasteCodeSection" class="part-link" target="_blank">Parts DB</a> → <strong>Enhancement</strong> (manufacturer matches your cores).</li>'
+        + '<li>Add stat parts from the panel above (prefer exact <code>part_stat_*</code> rows when listed).</li>'
+        + '<li>Validate in <a href="../legacy/legit-builder.html" class="part-link" target="_blank">Legit Builder</a>.</li></ol></div>';
+    }
+    if (getTypeCategory(r) === 'part-slot') {
+      return '<div class="build-guide"><strong>How to build in STX:</strong><ol><li>Open <a href="../index.html#rebuildPasteCodeSection" class="part-link" target="_blank">Parts DB</a></li><li>Select Manufacturer + Item Type</li><li>Choose parts that give the stats/slots shown above</li><li>Use Advanced Search to filter by stat or part slot</li></ol></div>';
+    }
+    return '';
+  }
+
+  function render(rows) {
+    filteredData = rows;
+    const favs = getFavorites();
+    tbody.innerHTML = rows.map(function(r) {
+      const summary = getVariantSummary(r) || getExactPartsRequired(r) || formatParts(r.required_parts);
+      const partsCell = summary
+        ? '<span class="exact-parts">' + escapeHtml(summary) + '</span>'
+        : '';
+      const weapon = getWeaponFamily(r);
+      const prefix = (r.prefix || '').trim();
+      const isFav = favs.includes(prefix);
+      const rarity = getRarity(r);
+      const prefixCell = '<span class="prefix" data-prefix="' + escapeHtml(prefix) + '">' + escapeHtml(prefix) + '</span>';
+      const favCell = '<button type="button" class="fav-btn' + (isFav ? ' faved' : '') + '" data-prefix="' + escapeHtml(prefix) + '" title="' + (isFav ? 'Remove from favorites' : 'Add to favorites') + '">' + (isFav ? '★' : '☆') + '</button>';
+      const typeCell = '<span class="rarity-badge ' + rarity.cls + '">' + escapeHtml(rarity.label) + '</span> ' + escapeHtml(getTypeCategory(r));
+      return '<tr><td>' + favCell + '</td><td>' + prefixCell + '</td><td class="type">' + typeCell + '</td><td class="type">' + escapeHtml(weapon) + '</td><td class="parts">' + partsCell + '</td><td class="type">' + escapeHtml(r.source || '') + '</td></tr>';
+    }).join('');
+
+    tbody.querySelectorAll('.fav-btn').forEach(function(el) {
+      el.addEventListener('click', function(e) {
+        e.stopPropagation();
+        const p = el.getAttribute('data-prefix');
+        let favs = getFavorites();
+        const i = favs.indexOf(p);
+        if (i >= 0) favs.splice(i, 1);
+        else favs.push(p);
+        setFavorites(favs);
+        filter();
+      });
+    });
+    tbody.querySelectorAll('.prefix').forEach(function(el) {
+      el.addEventListener('click', function() {
+        const prefix = el.getAttribute('data-prefix');
+        var q = (searchEl.value || '').trim();
+        if (q) addSearchHistory(q);
+        showPrefixDetail(prefix);
+      });
+    });
+    tbody.querySelectorAll('.parts [data-copy]').forEach(function(el) {
+      el.addEventListener('click', function(e) {
+        e.stopPropagation();
+        const t = el.getAttribute('data-copy');
+        if (t) { copyToClipboard(t); el.classList.add('paste-flash'); setTimeout(function() { el.classList.remove('paste-flash'); }, 400); }
+      });
+    });
+  }
+
+  function showPrefixDetail(prefix) {
+    lastFocusBeforeModal = document.activeElement;
+    const matches = data.filter(function(r) { return (r.prefix || '').trim() === prefix; });
+    if (matches.length === 0) return;
+    const favs = getFavorites();
+    const isFav = favs.includes(prefix);
+    detailTitle.innerHTML = 'Prefix: ' + escapeHtml(prefix) + ' <button type="button" class="fav-btn' + (isFav ? ' faved' : '') + '" id="detailFavBtn" data-prefix="' + escapeHtml(prefix) + '">' + (isFav ? '★ Favorited' : '☆ Add to favorites') + '</button>';
+    const noteEl = document.getElementById('detailNote');
+    const noteWrap = document.getElementById('detailNoteWrap');
+    if (noteWrap) noteWrap.style.display = 'block';
+    if (noteEl) {
+      noteEl.value = getNotes()[prefix] || '';
+      noteEl.oninput = function() { setNote(prefix, noteEl.value.trim() || null); };
+    }
+    document.getElementById('detailFavBtn').addEventListener('click', function() {
+      let f = getFavorites();
+      const i = f.indexOf(prefix);
+      if (i >= 0) f.splice(i, 1);
+      else f.push(prefix);
+      setFavorites(f);
+      this.textContent = f.includes(prefix) ? '★ Favorited' : '☆ Add to favorites';
+      this.classList.toggle('faved', f.includes(prefix));
+      filter();
+    });
+    let html = '<p>' + matches.length + ' variant(s) for this prefix.</p>';
+    matches.forEach(function(r, i) {
+      const partIds = Array.isArray(r.required_parts) ? r.required_parts : (r.part_id ? [r.part_id] : getSpawnTokensForVariant(r).map(function(t) { return t.token; }));
+      const partsText = partIds.join('\n');
+      const wf = getWeaponFamily(r);
+      html += '<div class="detail-panel">';
+      html += '<h4>#' + (i + 1) + ' – ' + escapeHtml(getVariantKindLabel(r)) + (wf ? ' (' + escapeHtml(labelWeaponFamily(wf)) + ')' : '') + '</h4>';
+      html += '<p class="variant-summary' + (isStatPrefixRow(r) ? ' stat-variant-muted' : '') + '">' + escapeHtml(getVariantSummary(r)) + '</p>';
+      html += renderPartMatchBlock(r);
+      html += '<div class="build-actions">';
+      if (isLicensedPartPrefixRow(r)) {
+        var slotHint = getLicensedSlotEditorHint(r.row_key);
+        var magHint = getLicensedMagEditorHint(r.col_key);
+        html += '<a href="' + advSearchHref(advSearchQuery(slotHint), r) + '" class="btn" target="_blank" rel="noopener">Full editor: ' + escapeHtml(slotHint.label) + ' →</a>';
+        html += '<a href="' + advSearchHref(advSearchQuery(magHint), r) + '" class="btn" target="_blank" rel="noopener">Full editor: ' + escapeHtml(magHint.label) + ' →</a>';
+      } else if (getTypeCategory(r) === 'part-slot' || getTypeCategory(r) === 'legendary') {
+        var buildPartIds = getPartIdsForBuild(r);
+        var buildHref = '../index.html';
+        if (buildPartIds.length) buildHref += '?parts=' + encodeURIComponent(buildPartIds.join(','));
+        buildHref += '#ccAdvancedPartsSearch';
+        html += '<a href="' + buildHref + '" class="btn" target="_blank" rel="noopener">Open Advanced Part Search →</a>';
+      }
+      if (partsText && !isStatPrefixRow(r)) {
+        const safe = partsText.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+        html += '<button type="button" class="btn copy-parts-btn" data-parts="' + safe + '">Copy part IDs</button>';
+      }
+      html += '</div>';
+      html += getBuildGuide(r);
+      html += '</div>';
+    });
+    detailBody.innerHTML = html;
+    detailModal.style.display = 'flex';
+    wirePrefixPartFinders(detailBody);
+    wireStatPartFinders(detailBody);
+    var closeBtn = document.getElementById('detailClose');
+    if (closeBtn) { closeBtn.focus(); }
+    detailBody.querySelectorAll('[data-copy]').forEach(function(el) {
+      el.addEventListener('click', function() {
+        const t = el.getAttribute('data-copy');
+        if (t) { copyToClipboard(t); el.classList.add('paste-flash'); setTimeout(function() { el.classList.remove('paste-flash'); }, 400); }
+      });
+    });
+    detailBody.querySelectorAll('.copy-parts-btn').forEach(function(el) {
+      el.addEventListener('click', function() {
+        const t = (el.getAttribute('data-parts') || '').replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&lt;/g, '<');
+        if (t) {
+          copyToClipboard(t);
+          const orig = el.textContent;
+          el.textContent = 'Copied!';
+          setTimeout(function() { el.textContent = orig; }, 1200);
+        }
+      });
+    });
+  }
+
+  function buildStatIndex() {
+    const byStat = {};
+    data.forEach(function(r) {
+      if (getTypeCategory(r) === 'stat' && r.row_key) {
+        const k = (r.row_key || '').toLowerCase();
+        if (!byStat[k]) byStat[k] = new Set();
+        byStat[k].add((r.prefix || '').trim());
+      }
+    });
+    const el = document.getElementById('statIndex');
+    if (!el) return;
+    const keys = Object.keys(byStat).sort();
+    el.innerHTML = keys.map(function(k) {
+      const prefs = [...byStat[k]].sort();
+      const label = labelStat(k) || k;
+      return '<div class="index-item"><strong>' + escapeHtml(label) + '</strong><br>' + prefs.slice(0, 5).map(function(p) {
+        return '<a href="#" data-prefix="' + escapeHtml(p) + '">' + escapeHtml(p) + '</a>';
+      }).join(', ') + (prefs.length > 5 ? ' +' + (prefs.length - 5) + ' more' : '') + '</div>';
+    }).join('');
+    el.querySelectorAll('a').forEach(function(a) {
+      a.addEventListener('click', function(e) {
+        e.preventDefault();
+        applySearchQuery(a.getAttribute('data-prefix'), { showDetail: true });
+      });
+    });
+  }
+
+  function buildSlotIndex() {
+    const bySlot = {};
+    data.forEach(function(r) {
+      if (getTypeCategory(r) === 'part-slot' && r.row_key) {
+        const k = (r.row_key || '').toLowerCase();
+        if (!bySlot[k]) bySlot[k] = new Set();
+        bySlot[k].add((r.prefix || '').trim());
+      }
+    });
+    const el = document.getElementById('slotIndex');
+    if (!el) return;
+    const keys = Object.keys(bySlot).sort();
+    el.innerHTML = keys.map(function(k) {
+      const prefs = [...bySlot[k]].sort();
+      const label = labelSlot(k) || k;
+      return '<div class="index-item"><strong>' + escapeHtml(label) + '</strong><br>' + prefs.slice(0, 5).map(function(p) {
+        return '<a href="#" data-prefix="' + escapeHtml(p) + '">' + escapeHtml(p) + '</a>';
+      }).join(', ') + (prefs.length > 5 ? ' +' + (prefs.length - 5) + ' more' : '') + '</div>';
+    }).join('');
+    el.querySelectorAll('a').forEach(function(a) {
+      a.addEventListener('click', function(e) {
+        e.preventDefault();
+        applySearchQuery(a.getAttribute('data-prefix'), { showDetail: true });
+      });
+    });
+  }
+
+  function renderSearchHistory() {
+    const el = document.getElementById('searchHistory');
+    if (!el) return;
+    const h = getSearchHistory();
+    if (h.length === 0) { el.innerHTML = ''; el.style.display = 'none'; return; }
+    el.style.display = 'block';
+    el.innerHTML = 'Recent: ' + h.map(function(q) {
+      return '<span data-q="' + escapeHtml(q) + '">' + escapeHtml(q) + '</span>';
+    }).join('');
+    el.querySelectorAll('span').forEach(function(s) {
+      s.addEventListener('click', function() {
+        applySearchQuery(s.getAttribute('data-q'), { openTesting: true });
+        var rows = applyFiltersAndSort(data);
+        if (rows.length === 1) showPrefixDetail((rows[0].prefix || '').trim());
+      });
+    });
+  }
+
+  function syncExtendedSearchFromMain() {
+    if (searchEl && mainSearchEl) searchEl.value = mainSearchEl.value;
+  }
+
+  function applySearchQuery(q, opts) {
+    opts = opts || {};
+    if (mainSearchEl) mainSearchEl.value = q;
+    if (searchEl) searchEl.value = q;
+    if (q) addSearchHistory(q);
+    onMainSearchInput(true);
+    if (opts.openTesting && testingPanel) testingPanel.open = true;
+    if (testingPanel && testingPanel.open) filter();
+    if (opts.showDetail) showPrefixDetail(q);
+  }
+
+  function getMainQuery() {
+    return (mainSearchEl && mainSearchEl.value || searchEl && searchEl.value || '').trim();
+  }
+
+  function filter() {
+    syncExtendedSearchFromMain();
+    const q = (searchEl.value || '').trim();
+    const rows = applyFiltersAndSort(data);
+    render(rows);
+    if (statusEl) statusEl.textContent = 'Showing ' + rows.length + ' of ' + data.length + ' entries.';
+    updateUrl();
+    renderSearchHistory();
+    renderSimplePrefixList();
+  }
+
+  function onMainSearchInputNow() {
+    syncExtendedSearchFromMain();
+    renderSimplePrefixList();
+    if (testingPanel && testingPanel.open) filter();
+    else {
+      updateUrl();
+      renderSearchHistory();
+    }
+  }
+
+  function onMainSearchInput(immediate) {
+    clearTimeout(mainSearchDebounceTimer);
+    if (immediate) {
+      onMainSearchInputNow();
+      return;
+    }
+    mainSearchDebounceTimer = setTimeout(onMainSearchInputNow, MAIN_SEARCH_DEBOUNCE_MS);
+  }
+
+  function updateUrl() {
+    const q = getMainQuery();
+    const url = new URL(window.location.href);
+    if (q) url.searchParams.set('q', q);
+    else url.searchParams.delete('q');
+    if (testingPanel && testingPanel.open) url.searchParams.set('view', 'extended');
+    else url.searchParams.delete('view');
+    window.history.replaceState({}, '', url);
+  }
+
+  function variantLinesForPrefix(prefix) {
+    const matches = data.filter(function(r) { return (r.prefix || '').trim() === prefix; });
+    const out = [];
+    const seen = Object.create(null);
+    matches.forEach(function(r) {
+      const display = getVariantSummary(r) || '(no parsed requirement)';
+      const w = getWeaponFamily(r);
+      const key = display + '\0' + (w || '');
+      if (seen[key]) return;
+      seen[key] = 1;
+      out.push({ main: display, weapon: w });
+    });
+    return out;
+  }
+
+  function buildPrefixListCache() {
+    const byPref = Object.create(null);
+    data.forEach(function(r) {
+      const pref = (r.prefix || '').trim();
+      if (!pref) return;
+      if (!byPref[pref]) byPref[pref] = { lines: [], seen: Object.create(null) };
+      const display = getVariantSummary(r) || '(no parsed requirement)';
+      const w = getWeaponFamily(r);
+      const key = display + '\0' + (w || '');
+      if (byPref[pref].seen[key]) return;
+      byPref[pref].seen[key] = 1;
+      byPref[pref].lines.push({ main: display, weapon: w });
+    });
+    prefixListCache = Object.keys(byPref).sort(function(a, b) { return a.localeCompare(b); }).map(function(pref) {
+      const lines = byPref[pref].lines;
+      const hay = (pref.toLowerCase() + ' ' + lines.map(function(L) { return (L.main + ' ' + (L.weapon || '')).toLowerCase(); }).join(' ')).replace(/\s+/g, ' ');
+      return { pref: pref, lines: lines, hay: hay };
+    });
+  }
+
+  function renderSimplePrefixList() {
+    const body = document.getElementById('simpleListBody');
+    const st = document.getElementById('simpleListStatus');
+    const inp = mainSearchEl;
+    if (!body) return;
+    if (!data.length) {
+      body.innerHTML = '<p class="type">No data loaded.</p>';
+      if (st) st.textContent = '';
+      return;
+    }
+    const q = (inp && inp.value || '').trim().toLowerCase();
+    if (!prefixListCache) buildPrefixListCache();
+    let lineCount = 0;
+    const blocks = [];
+    prefixListCache.forEach(function(entry) {
+      if (q && entry.hay.indexOf(q) === -1) return;
+      lineCount += entry.lines.length;
+      const liHtml = entry.lines.map(function(L) {
+        return '<li>' + escapeHtml(L.main) + (L.weapon ? ' <span class="simple-prefix-weapon">(' + escapeHtml(L.weapon) + ')</span>' : '') + '</li>';
+      }).join('');
+      blocks.push('<div class="simple-prefix-block"><div class="simple-prefix-name" data-prefix="' + escapeHtml(entry.pref) + '" role="button" tabindex="0">' + escapeHtml(entry.pref) + '</div><ul>' + liHtml + '</ul></div>');
+    });
+    body.innerHTML = blocks.length ? blocks.join('') : '<p class="type">No prefixes match this filter.</p>';
+    if (st) {
+      const nPref = blocks.length;
+      if (q) {
+        st.textContent = nPref + ' prefix' + (nPref === 1 ? '' : 'es') + ' · ' + lineCount + ' requirement line' + (lineCount === 1 ? '' : 's') + ' (filtered)';
+      } else {
+        st.textContent = nPref + ' prefixes · ' + lineCount + ' requirement lines (all variants)';
+      }
+    }
+    body.querySelectorAll('.simple-prefix-name').forEach(function(el) {
+      el.addEventListener('click', function() {
+        const p = el.getAttribute('data-prefix');
+        if (p) showPrefixDetail(p);
+      });
+      el.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          const p = el.getAttribute('data-prefix');
+          if (p) showPrefixDetail(p);
+        }
+      });
+    });
+  }
+
+  function escapeCsv(s) {
+    const t = String(s || '').replace(/"/g, '""');
+    return t.indexOf(',') >= 0 || t.indexOf('"') >= 0 || t.indexOf('\n') >= 0 ? '"' + t + '"' : t;
+  }
+
+  function exportCsv() {
+    syncExtendedSearchFromMain();
+    const q = (searchEl.value || '').trim().toLowerCase();
+    const rows = applyFiltersAndSort(data);
+    const headers = ['Prefix','Type','Weapon','Exact Parts Required','Raw','Source'];
+    const lines = [headers.map(escapeCsv).join(',')];
+    rows.forEach(function(r) {
+      const exact = getVariantSummary(r) || getExactPartsRequired(r) || '';
+      const raw = formatParts(r.required_parts);
+      lines.push([r.prefix, getTypeCategory(r), getWeaponFamily(r), exact, raw, r.source].map(escapeCsv).join(','));
+    });
+    const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'prefix_parts_' + (q ? q.replace(/\s+/g, '_') + '_' : '') + new Date().toISOString().slice(0,10) + '.csv';
+    a.click();
+    setTimeout(function() { URL.revokeObjectURL(a.href); }, 100);
+  }
+
+  function exportTsv() {
+    syncExtendedSearchFromMain();
+    const q = (searchEl.value || '').trim().toLowerCase();
+    const rows = applyFiltersAndSort(data);
+    const headers = ['Prefix','Type','Weapon','Exact Parts Required','Raw','Source'];
+    const lines = [headers.join('\t')];
+    rows.forEach(function(r) {
+      const exact = getVariantSummary(r) || getExactPartsRequired(r) || '';
+      const raw = formatParts(r.required_parts);
+      lines.push([r.prefix, getTypeCategory(r), getWeaponFamily(r), exact, raw, r.source].join('\t'));
+    });
+    const blob = new Blob([lines.join('\n')], { type: 'text/tab-separated-values;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'prefix_parts_' + (q ? q.replace(/\s+/g, '_') + '_' : '') + new Date().toISOString().slice(0,10) + '.tsv';
+    a.click();
+    setTimeout(function() { URL.revokeObjectURL(a.href); }, 100);
+  }
+
+  if (searchEl) {
+    searchEl.addEventListener('input', filter);
+    searchEl.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        if (mainSearchEl) mainSearchEl.value = '';
+        searchEl.value = '';
+        onMainSearchInput(true);
+      } else if (e.key === 'Enter') {
+        var q = (searchEl.value || '').trim();
+        if (q) addSearchHistory(q);
+        filter();
+      }
+    });
+  }
+  if (mainSearchEl) {
+    mainSearchEl.addEventListener('input', function() { onMainSearchInput(false); });
+    mainSearchEl.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        mainSearchEl.value = '';
+        if (searchEl) searchEl.value = '';
+        onMainSearchInput(true);
+      } else if (e.key === 'Enter') {
+        var q = (mainSearchEl.value || '').trim();
+        if (q) addSearchHistory(q);
+        onMainSearchInput(true);
+        if (testingPanel && !testingPanel.open) testingPanel.open = true;
+        if (testingPanel && testingPanel.open) filter();
+      }
+    });
+  }
+  if (testingPanel) {
+    testingPanel.addEventListener('toggle', function() {
+      if (!testingPanel.open) return;
+      syncExtendedSearchFromMain();
+      filter();
+    });
+  }
+
+  ['filter-legendary','filter-part-display','filter-part-slot','filter-stat','filter-favorites'].forEach(function(id) {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener('change', filter);
+  });
+  const weaponFilterEl = document.getElementById('weaponFilter');
+  if (weaponFilterEl) weaponFilterEl.addEventListener('change', filter);
+  document.getElementById('sort').addEventListener('change', filter);
+  exportCsvBtn.addEventListener('click', exportCsv);
+  exportTsvBtn.addEventListener('click', exportTsv);
+
+  var lastFocusBeforeModal = null;
+  function closeDetailModal() {
+    detailModal.style.display = 'none';
+    if (lastFocusBeforeModal && lastFocusBeforeModal.focus) try { lastFocusBeforeModal.focus(); } catch(_) {}
+  }
+  detailClose.addEventListener('click', closeDetailModal);
+  detailModal.addEventListener('click', function(e) {
+    if (e.target === detailModal) closeDetailModal();
+  });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+      if (detailModal.style.display === 'flex') closeDetailModal();
+      else if (document.getElementById('compareModal').style.display === 'flex') document.getElementById('compareModal').style.display = 'none';
+    }
+  });
+
+  function formatDatasetDate(iso) {
+    if (!iso) return '';
+    try {
+      return new Date(iso).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' });
+    } catch (e) {
+      return String(iso);
+    }
+  }
+
+  function updateDatasetMeta(prefixJson, statJson) {
+    var meta = document.getElementById('datasetMeta');
+    if (!meta) return;
+    var parts = [];
+    if (prefixJson && prefixJson.generated) {
+      parts.push('Prefix table generated: ' + formatDatasetDate(prefixJson.generated));
+    }
+    if (statJson && statJson.generated) {
+      parts.push('Stat part index: ' + formatDatasetDate(statJson.generated));
+    }
+    meta.textContent = parts.join(' · ');
+  }
+
+  function loadData(json) {
+    try {
+      if (!json || typeof json !== 'object') {
+        throw new Error('Invalid data: expected object');
+      }
+      data = json.flat || [];
+      const byPrefix = json.by_prefix || {};
+      if (data.length === 0 && Object.keys(byPrefix).length) {
+        data = [];
+        for (const prefix in byPrefix) {
+          (byPrefix[prefix] || []).forEach(function(r) { data.push(r); });
+        }
+      }
+    const weapons = [...new Set(data.map(getWeaponFamily).filter(Boolean))].sort();
+    const wEl = document.getElementById('weaponFilter');
+    if (wEl) {
+      wEl.innerHTML = '<option value="">All</option>' + weapons.map(function(w) {
+        return '<option value="' + escapeHtml(w) + '">' + escapeHtml(w) + '</option>';
+      }).join('');
+    }
+    buildStatIndex();
+    buildSlotIndex();
+    prefixListCache = null;
+    buildPrefixListCache();
+    var hint = document.getElementById('totalCountHint');
+    if (hint) {
+      var total = json.total_entries != null ? json.total_entries : data.length;
+      var unique = [...new Set(data.map(function(r) { return (r.prefix || '').trim(); }).filter(Boolean))].length;
+      hint.textContent = total + ' entries (' + unique + ' unique prefixes).';
+    }
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get('q');
+    if (q) {
+      if (mainSearchEl) mainSearchEl.value = q;
+      if (searchEl) searchEl.value = q;
+    }
+    if (params.get('view') === 'extended' && testingPanel) testingPanel.open = true;
+    renderSimplePrefixList();
+    if (testingPanel && testingPanel.open) filter();
+    else if (statusEl) statusEl.textContent = 'Expand Extended tools for the full table.';
+    } catch (e) {
+      if (statusEl) statusEl.textContent = 'Error loading data: ' + (e && e.message ? e.message : String(e));
+      console.error('loadData error:', e);
+    }
+  }
+
+  let compareInitialized = false;
+  function showCompareModal() {
+    const panel = document.getElementById('comparePanel');
+    if (!compareInitialized && panel) {
+      compareInitialized = true;
+      const prefs = [...new Set(data.map(function(r) { return (r.prefix || '').trim(); }).filter(Boolean))].sort();
+      const optsA = prefs.map(function(p) { return '<option value="' + escapeHtml(p) + '">' + escapeHtml(p) + '</option>'; }).join('');
+      const defaultB = prefs.length > 1 ? prefs[1] : prefs[0];
+      const optsB = prefs.map(function(p) { return '<option value="' + escapeHtml(p) + '"' + (p === defaultB ? ' selected' : '') + '>' + escapeHtml(p) + '</option>'; }).join('');
+      panel.innerHTML = '<div class="compare-col"><label>Prefix A:</label><select id="compareSelectA">' + optsA + '</select><div id="compareContentA" style="margin-top:8px;"></div></div><div class="compare-col"><label>Prefix B:</label><select id="compareSelectB">' + optsB + '</select><div id="compareContentB" style="margin-top:8px;"></div></div>';
+      const sA = document.getElementById('compareSelectA');
+      const sB = document.getElementById('compareSelectB');
+      function updateCompare() {
+        const a = data.filter(function(r) { return (r.prefix || '').trim() === sA.value; });
+        const b = data.filter(function(r) { return (r.prefix || '').trim() === sB.value; });
+        const cA = document.getElementById('compareContentA');
+        const cB = document.getElementById('compareContentB');
+        if (cA) cA.innerHTML = a.map(function(r) { return '<p>' + escapeHtml(getVariantSummary(r)) + '</p>' + renderPartMatchBlock(r); }).join('') || '<p class="type">No data</p>';
+        if (cB) cB.innerHTML = b.map(function(r) { return '<p>' + escapeHtml(getVariantSummary(r)) + '</p>' + renderPartMatchBlock(r); }).join('') || '<p class="type">No data</p>';
+      }
+      sA.addEventListener('change', updateCompare);
+      sB.addEventListener('change', updateCompare);
+      updateCompare();
+      panel.addEventListener('click', function(ev) {
+        var t = ev.target && ev.target.closest ? ev.target.closest('[data-copy]') : null;
+        if (t) { var v = t.getAttribute('data-copy'); if (v) { copyToClipboard(v); t.classList.add('paste-flash'); setTimeout(function() { t.classList.remove('paste-flash'); }, 400); } }
+      });
+    }
+    document.getElementById('compareModal').style.display = 'flex';
+  }
+
+  var compareBtn = document.getElementById('compareBtn');
+  if (compareBtn) compareBtn.addEventListener('click', showCompareModal);
+  var compareClose = document.getElementById('compareClose');
+  if (compareClose) compareClose.addEventListener('click', function() {
+    document.getElementById('compareModal').style.display = 'none';
+  });
+  var compareModal = document.getElementById('compareModal');
+  if (compareModal) compareModal.addEventListener('click', function(e) {
+    if (e.target.id === 'compareModal') document.getElementById('compareModal').style.display = 'none';
+  });
+
+  var PREFIX_DATA_URL = '../assets/data/prefix_parts_table.json';
+  var STAT_DATA_URL = '../assets/data/stat_parts_lookup.json';
+
+  function finishLoad(prefixJson, statJson) {
+    if (!statJson || typeof statJson !== 'object') {
+      if (statusEl) statusEl.textContent = 'Invalid stat lookup data.';
+      return;
+    }
+    window.STAT_PARTS_LOOKUP = statJson;
+    updateDatasetMeta(prefixJson, statJson);
+    loadData(prefixJson);
+  }
+
+  var simpleListStatusEl = document.getElementById('simpleListStatus');
+  if (simpleListStatusEl) simpleListStatusEl.textContent = 'Loading…';
+  if (statusEl) statusEl.textContent = 'Loading…';
+  try {
+    if (window.PREFIX_PARTS_TABLE && window.STAT_PARTS_LOOKUP) {
+      finishLoad(window.PREFIX_PARTS_TABLE, window.STAT_PARTS_LOOKUP);
+    } else if (typeof location !== 'undefined' && location.protocol !== 'file:') {
+      Promise.all([
+        fetch(PREFIX_DATA_URL).then(function(res) { return res.ok ? res.json() : Promise.reject('prefix ' + res.status); }),
+        fetch(STAT_DATA_URL).then(function(res) { return res.ok ? res.json() : Promise.reject('stat ' + res.status); })
+      ]).then(function(pair) { finishLoad(pair[0], pair[1]); })
+        .catch(function(err) {
+          var msg = 'Failed to load data (' + err + '). Run: python tools/generate_prefix_lookup_data_js.py';
+          if (simpleListStatusEl) simpleListStatusEl.textContent = msg;
+          if (statusEl) statusEl.textContent = msg;
+        });
+    } else {
+      var miss = 'Prefix data scripts missing. From the repo root run: python tools/generate_prefix_lookup_data_js.py';
+      if (simpleListStatusEl) simpleListStatusEl.textContent = miss;
+      if (statusEl) statusEl.textContent = miss;
+      var metaEl = document.getElementById('datasetMeta');
+      if (metaEl) metaEl.textContent = '';
+    }
+  } catch (e) {
+    var errMsg = 'Error: ' + (e && e.message ? e.message : String(e));
+    if (simpleListStatusEl) simpleListStatusEl.textContent = errMsg;
+    if (statusEl) statusEl.textContent = errMsg;
+    console.error('Prefix lookup init error:', e);
+  }
+
+  var stxDsScript = document.getElementById('stxDatasetForPrefixLookup');
+  if (stxDsScript) {
+    stxDsScript.addEventListener('load', function() {
+      spawnIdIndexV1 = null;
+      spawnSuffixIdIndexV1 = null;
+      refreshOpenPrefixPartFinders();
+    });
+  }
+
+  (function wireFullEditorPrefetch() {
+    var prefetched = false;
+    function prefetchEditorAssets() {
+      if (prefetched) return;
+      prefetched = true;
+      var urls = [
+        '../index.html',
+        '../assets/data/stx_dataset.js',
+        '../assets/js/cc-adv-search-stable.js',
+        '../assets/js/cc-lazy-bundles-rebuild.js',
+      ];
+      for (var i = 0; i < urls.length; i++) {
+        try {
+          var link = document.createElement('link');
+          link.rel = 'prefetch';
+          link.href = urls[i];
+          document.head.appendChild(link);
+        } catch (_) {}
+      }
+    }
+    function maybePrefetch(ev) {
+      var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="index.html"]') : null;
+      if (!a) return;
+      var href = String(a.getAttribute('href') || '');
+      if (href.indexOf('advq=') >= 0 || href.indexOf('ccAdvancedPartsSearch') >= 0 || a.classList.contains('btn')) {
+        prefetchEditorAssets();
+      }
+    }
+    document.addEventListener('mouseover', maybePrefetch, true);
+    document.addEventListener('focusin', maybePrefetch, true);
+  })();
+})();
+</script>
+<script src="../assets/js/cc-toolbox-analytics.js"></script>
+<script src="../assets/js/cc-toolbox-items-made.js"></script>
+<script src="../assets/js/cc-toolbox-public-counter.js"></script>
+<script src="../assets/js/stx-i18n.js?v=78s" defer></script>
+</body>
+</html>
+
+
+
+

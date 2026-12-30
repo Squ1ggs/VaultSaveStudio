@@ -1,0 +1,5557 @@
+{
+  "source": "Borderlands 4 skill graph names that match character saves",
+  "graphs": [
+    {
+      "name": "Progress_Corpohacker_ActionSkill_Modifiers",
+      "group": "Action skill augments",
+      "group_def_name": "ProgressGroup_Corpohacker",
+      "classes": [
+        "Char_CorpoHacker"
+      ],
+      "nodes": [
+        {
+          "name": "Augment_1",
+          "label": "Augment 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_2",
+          "label": "Augment 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_3",
+          "label": "Augment 3",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_4",
+          "label": "Augment 4",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_5",
+          "label": "Augment 5",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_1",
+          "label": "Capstone 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_2",
+          "label": "Capstone 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_3",
+          "label": "Capstone 3",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Corpohacker_ActionSkill_Modifiers_Contagion",
+      "group": "Contagion augments",
+      "group_def_name": "ProgressGroup_Corpohacker",
+      "classes": [
+        "Char_CorpoHacker"
+      ],
+      "nodes": [
+        {
+          "name": "Recursion",
+          "label": "Recursion",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_2",
+          "label": "Augment 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_3",
+          "label": "Augment 3",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_4",
+          "label": "Augment 4",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_5",
+          "label": "Augment 5",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_1",
+          "label": "Capstone 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_2",
+          "label": "Capstone 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_3",
+          "label": "Capstone 3",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Corpohacker_ActionSkill_Modifiers_Manifestation",
+      "group": "Manifestation augments",
+      "group_def_name": "ProgressGroup_Corpohacker",
+      "classes": [
+        "Char_CorpoHacker"
+      ],
+      "nodes": [
+        {
+          "name": "Recursion",
+          "label": "Recursion",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_2",
+          "label": "Augment 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_3",
+          "label": "Augment 3",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_4",
+          "label": "Augment 4",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_5",
+          "label": "Augment 5",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_1",
+          "label": "Capstone 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_2",
+          "label": "Capstone 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_3",
+          "label": "Capstone 3",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Corpohacker_ActionSkill_Modifiers_VPN",
+      "group": "VPN augments",
+      "group_def_name": "ProgressGroup_Corpohacker",
+      "classes": [
+        "Char_CorpoHacker"
+      ],
+      "nodes": [
+        {
+          "name": "Augment_1",
+          "label": "Augment 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_2",
+          "label": "Augment 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_3",
+          "label": "Augment 3",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_4",
+          "label": "Augment 4",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_5",
+          "label": "Augment 5",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_1",
+          "label": "Capstone 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_2",
+          "label": "Capstone 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_3",
+          "label": "Capstone 3",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Corpohacker_ActionSkills",
+      "group": "Action skills",
+      "group_def_name": "ProgressGroup_Corpohacker",
+      "classes": [
+        "Char_CorpoHacker"
+      ],
+      "nodes": [
+        {
+          "name": "Contagion",
+          "label": "Contagion",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "VPN",
+          "label": "VPN",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Manifestation",
+          "label": "Manifestation",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Corpohacker Trait",
+          "label": "Corpohacker Trait",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Shared Vault Hunter Skill",
+          "label": "Shared Vault Hunter Skill",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "progress_corpohacker_branch_Assimilation_01",
+      "group": "Manifestation branch",
+      "group_def_name": "ProgressGroup_Corpohacker",
+      "classes": [
+        "Char_CorpoHacker"
+      ],
+      "nodes": [
+        {
+          "name": "Storage Upgrade",
+          "label": "Storage Upgrade",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "No Time to Think",
+          "label": "No Time to Think",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Power Overwhelming",
+          "label": "Power Overwhelming",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Manipulating RNG",
+          "label": "Manipulating RNG",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Everchanging",
+          "label": "Everchanging",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "progress_corpohacker_branch_Assimilation_02",
+      "group": "Manifestation branch",
+      "group_def_name": "ProgressGroup_Corpohacker",
+      "classes": [
+        "Char_CorpoHacker"
+      ],
+      "nodes": [
+        {
+          "name": "Deeper Connexion",
+          "label": "Deeper Connexion",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Empowered Wyrm",
+          "label": "Empowered Wyrm",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "In Memoriam",
+          "label": "In Memoriam",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "InsultToInjury",
+          "label": "InsultToInjury",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Symbiosis Overflow",
+          "label": "Symbiosis Overflow",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "FNX.bat",
+          "label": "FNX.bat",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "progress_corpohacker_branch_Assimilation_03",
+      "group": "Manifestation branch",
+      "group_def_name": "ProgressGroup_Corpohacker",
+      "classes": [
+        "Char_CorpoHacker"
+      ],
+      "nodes": [
+        {
+          "name": "What's your Status?",
+          "label": "What's your Status?",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Explosive Mindset",
+          "label": "Explosive Mindset",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "IHATEYOU",
+          "label": "IHATEYOU",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Irradiate'emAll",
+          "label": "Irradiate'emAll",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Second Impact",
+          "label": "Second Impact",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_Corpohacker_Branch_HackAndSlash_01",
+      "group": "Hack / Slash branch",
+      "group_def_name": "ProgressGroup_Corpohacker",
+      "classes": [
+        "Char_CorpoHacker"
+      ],
+      "nodes": [
+        {
+          "name": "Methodical",
+          "label": "Methodical",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Marathon",
+          "label": "Marathon",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Retribution",
+          "label": "Retribution",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Infinite Murder Hack",
+          "label": "Infinite Murder Hack",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Killing Machine",
+          "label": "Killing Machine",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Refactored Damage Formula",
+          "label": "Refactored Damage Formula",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Corpohacker_Branch_HackAndSlash_02",
+      "group": "Hack / Slash branch",
+      "group_def_name": "ProgressGroup_Corpohacker",
+      "classes": [
+        "Char_CorpoHacker"
+      ],
+      "nodes": [
+        {
+          "name": "Third Party",
+          "label": "Third Party",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "The Sweet Science",
+          "label": "The Sweet Science",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Chip Surplus",
+          "label": "Chip Surplus",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "The Gang's All Here",
+          "label": "The Gang's All Here",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Overclocked",
+          "label": "Overclocked",
+          "kind": "rank",
+          "max": 3
+        }
+      ]
+    },
+    {
+      "name": "Progress_Corpohacker_Branch_HackAndSlash_03",
+      "group": "Hack / Slash branch",
+      "group_def_name": "ProgressGroup_Corpohacker",
+      "classes": [
+        "Char_CorpoHacker"
+      ],
+      "nodes": [
+        {
+          "name": "Flow State",
+          "label": "Flow State",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Violent Outburst",
+          "label": "Violent Outburst",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Watch Your Step",
+          "label": "Watch Your Step",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Assault Vest",
+          "label": "Assault Vest",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Upload",
+          "label": "Upload",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Corpohacker_Branch_Virology_01",
+      "group": "Virology branch",
+      "group_def_name": "ProgressGroup_Corpohacker",
+      "classes": [
+        "Char_CorpoHacker"
+      ],
+      "nodes": [
+        {
+          "name": "Genetic Immunity",
+          "label": "Genetic Immunity",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Irrational Irradiation",
+          "label": "Irrational Irradiation",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Conservation of Life",
+          "label": "Conservation of Life",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Turbo Button",
+          "label": "Turbo Button",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Circular Logic",
+          "label": "Circular Logic",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Overflow",
+          "label": "Overflow",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Corpohacker_Branch_Virology_02",
+      "group": "Virology branch",
+      "group_def_name": "ProgressGroup_Corpohacker",
+      "classes": [
+        "Char_CorpoHacker"
+      ],
+      "nodes": [
+        {
+          "name": "System Restore",
+          "label": "System Restore",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Wide Net",
+          "label": "Wide Net",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Dirty Bomb",
+          "label": "Dirty Bomb",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Data Leakage",
+          "label": "Data Leakage",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Conservation of Volatility",
+          "label": "Conservation of Volatility",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Compounding Detonation",
+          "label": "Compounding Detonation",
+          "kind": "rank",
+          "max": 3
+        }
+      ]
+    },
+    {
+      "name": "Progress_Corpohacker_Branch_Virology_03",
+      "group": "Virology branch",
+      "group_def_name": "ProgressGroup_Corpohacker",
+      "classes": [
+        "Char_CorpoHacker"
+      ],
+      "nodes": [
+        {
+          "name": "Status Critical",
+          "label": "Status Critical",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Conservation of Malice",
+          "label": "Conservation of Malice",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "When it Rains",
+          "label": "When it Rains",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Data Thief",
+          "label": "Data Thief",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "It Pours",
+          "label": "It Pours",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "Dead Horse",
+          "label": "Dead Horse",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Corpohacker_Trunk_Assimilation",
+      "group": "Manifestation trunk",
+      "group_def_name": "ProgressGroup_Corpohacker",
+      "classes": [
+        "Char_CorpoHacker"
+      ],
+      "nodes": [
+        {
+          "name": "Sharing Tactics",
+          "label": "Sharing Tactics",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Irradiated",
+          "label": "Irradiated",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Antivirus",
+          "label": "Antivirus",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Hiding the Pain",
+          "label": "Hiding the Pain",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Overclocking",
+          "label": "Overclocking",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "PeakPerformance",
+          "label": "PeakPerformance",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Sharing the Pain",
+          "label": "Sharing the Pain",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Pure Fusion",
+          "label": "Pure Fusion",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Optimization",
+          "label": "Optimization",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Critically Acclaimed",
+          "label": "Critically Acclaimed",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_Corpohacker_Trunk_HackAndSlash",
+      "group": "Hack / Slash trunk",
+      "group_def_name": "ProgressGroup_Corpohacker",
+      "classes": [
+        "Char_CorpoHacker"
+      ],
+      "nodes": [
+        {
+          "name": "Contempt",
+          "label": "Contempt",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Flurry",
+          "label": "Flurry",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Plugged In",
+          "label": "Plugged In",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Ratio Technique",
+          "label": "Ratio Technique",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Odium",
+          "label": "Odium",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Death Begets Death",
+          "label": "Death Begets Death",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Going Ghost",
+          "label": "Going Ghost",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Initialilze",
+          "label": "Initialilze",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Neutral Special",
+          "label": "Neutral Special",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "Footwork",
+          "label": "Footwork",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Target Practice",
+          "label": "Target Practice",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Corpohacker_Trunk_Virology",
+      "group": "Virology trunk",
+      "group_def_name": "ProgressGroup_Corpohacker",
+      "classes": [
+        "Char_CorpoHacker"
+      ],
+      "nodes": [
+        {
+          "name": "Capacitor",
+          "label": "Capacitor",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Established Gameplay Loop",
+          "label": "Established Gameplay Loop",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Misery Loves Company",
+          "label": "Misery Loves Company",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Toxic Mentality",
+          "label": "Toxic Mentality",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Loveless' Secret Stuff",
+          "label": "Loveless' Secret Stuff",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Contaminant",
+          "label": "Contaminant",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Luckless",
+          "label": "Luckless",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Category 5",
+          "label": "Category 5",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Potential Transference",
+          "label": "Potential Transference",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Kaleidoscontaminant",
+          "label": "Kaleidoscontaminant",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Communicable Combustibles",
+          "label": "Communicable Combustibles",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_DarkSiren_ActionSkill_Modifiers_PhaseAvatar",
+      "group": "PhaseAvatar augments",
+      "group_def_name": "ProgressGroup_DarkSiren",
+      "classes": [
+        "Char_DarkSiren"
+      ],
+      "nodes": [
+        {
+          "name": "Witchy Trigger Finger",
+          "label": "Witchy Trigger Finger",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Geistwave",
+          "label": "Geistwave",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Iron Maiden",
+          "label": "Iron Maiden",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Phase Reap",
+          "label": "Phase Reap",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Energy Vampire",
+          "label": "Energy Vampire",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Desecration",
+          "label": "Desecration",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Vibe Check",
+          "label": "Vibe Check",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Heartpiercer",
+          "label": "Heartpiercer",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_DarkSiren_ActionSkill_Modifiers_PhaseFamiliar",
+      "group": "PhaseFamiliar augments",
+      "group_def_name": "ProgressGroup_DarkSiren",
+      "classes": [
+        "Char_DarkSiren"
+      ],
+      "nodes": [
+        {
+          "name": "Outburst",
+          "label": "Outburst",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Blinkstrike",
+          "label": "Blinkstrike",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Charge Mode",
+          "label": "Charge Mode",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Critical Mode",
+          "label": "Critical Mode",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Beast Mode",
+          "label": "Beast Mode",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Armored Beast",
+          "label": "Armored Beast",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Double Trouble",
+          "label": "Double Trouble",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Apex Beast",
+          "label": "Apex Beast",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_DarkSiren_ActionSkill_Modifiers_PhaseShard",
+      "group": "PhaseShard augments",
+      "group_def_name": "ProgressGroup_DarkSiren",
+      "classes": [
+        "Char_DarkSiren"
+      ],
+      "nodes": [
+        {
+          "name": "Ghastblaster",
+          "label": "Ghastblaster",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Medium Armor",
+          "label": "Medium Armor",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Wither",
+          "label": "Wither",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Hellish Harvest",
+          "label": "Hellish Harvest",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Banshee Wail",
+          "label": "Banshee Wail",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Heirloom",
+          "label": "Heirloom",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Grim Reaper",
+          "label": "Grim Reaper",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Wake the Dead",
+          "label": "Wake the Dead",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_DarkSiren_ActionSkills",
+      "group": "Action skills",
+      "group_def_name": "ProgressGroup_DarkSiren",
+      "classes": [
+        "Char_DarkSiren"
+      ],
+      "nodes": [
+        {
+          "name": "Phase Familiar",
+          "label": "Phase Familiar",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Phase Avatar",
+          "label": "Phase Avatar",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Phase Echo",
+          "label": "Phase Echo",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Phase Covenant",
+          "label": "Phase Covenant",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Shared Vault Hunter Skill",
+          "label": "Shared Vault Hunter Skill",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_DarkSiren_ActionSkills_Modifiers",
+      "group": "Action skill augments",
+      "group_def_name": "ProgressGroup_DarkSiren",
+      "classes": [
+        "Char_DarkSiren"
+      ],
+      "nodes": [
+        {
+          "name": "Augment_1",
+          "label": "Augment 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_2",
+          "label": "Augment 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_3",
+          "label": "Augment 3",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_4",
+          "label": "Augment 4",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_5",
+          "label": "Augment 5",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_1",
+          "label": "Capstone 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_2",
+          "label": "Capstone 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_3",
+          "label": "Capstone 3",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_DS_Branch_Death_01",
+      "group": "Vexcalation branch",
+      "group_def_name": "ProgressGroup_DarkSiren",
+      "classes": [
+        "Char_DarkSiren"
+      ],
+      "nodes": [
+        {
+          "name": "Radiating Attunement",
+          "label": "Radiating Attunement",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Vorpal Spirits",
+          "label": "Vorpal Spirits",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Radioactive Resonance",
+          "label": "Radioactive Resonance",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Refreshing Waters",
+          "label": "Refreshing Waters",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Spirit Cooling",
+          "label": "Spirit Cooling",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Radiating Influence",
+          "label": "Radiating Influence",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_DS_Branch_Death_02",
+      "group": "Vexcalation branch",
+      "group_def_name": "ProgressGroup_DarkSiren",
+      "classes": [
+        "Char_DarkSiren"
+      ],
+      "nodes": [
+        {
+          "name": "Wombo Combo",
+          "label": "Wombo Combo",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Vorpal Mind",
+          "label": "Vorpal Mind",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Phase Pocket",
+          "label": "Phase Pocket",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Extra",
+          "label": "Extra",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Grave Elements",
+          "label": "Grave Elements",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Spirited Away",
+          "label": "Spirited Away",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_DS_Branch_Death_03",
+      "group": "Vexcalation branch",
+      "group_def_name": "ProgressGroup_DarkSiren",
+      "classes": [
+        "Char_DarkSiren"
+      ],
+      "nodes": [
+        {
+          "name": "Grave Vitality",
+          "label": "Grave Vitality",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Enlightenment",
+          "label": "Enlightenment",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Grave Extension",
+          "label": "Grave Extension",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Bloodshot",
+          "label": "Bloodshot",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Draining Essence",
+          "label": "Draining Essence",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Blood Is Power",
+          "label": "Blood Is Power",
+          "kind": "rank",
+          "max": 3
+        }
+      ]
+    },
+    {
+      "name": "Progress_DS_Branch_Domination_01",
+      "group": "Here Comes Trouble branch",
+      "group_def_name": "ProgressGroup_DarkSiren",
+      "classes": [
+        "Char_DarkSiren"
+      ],
+      "nodes": [
+        {
+          "name": "Cryonic Attunement",
+          "label": "Cryonic Attunement",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Primed and Ready",
+          "label": "Primed and Ready",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Overspirited",
+          "label": "Overspirited",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Explosive Fiends",
+          "label": "Explosive Fiends",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Hardened Spirit",
+          "label": "Hardened Spirit",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Cryonic Influence",
+          "label": "Cryonic Influence",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_DS_Branch_Domination_02",
+      "group": "Here Comes Trouble branch",
+      "group_def_name": "ProgressGroup_DarkSiren",
+      "classes": [
+        "Char_DarkSiren"
+      ],
+      "nodes": [
+        {
+          "name": "Elemental Essence",
+          "label": "Elemental Essence",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Keen Fiends",
+          "label": "Keen Fiends",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "The Reaping",
+          "label": "The Reaping",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Grave Sacrifice",
+          "label": "Grave Sacrifice",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Keen Preservation",
+          "label": "Keen Preservation",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Tail Whip",
+          "label": "Tail Whip",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_DS_Branch_Domination_03",
+      "group": "Here Comes Trouble branch",
+      "group_def_name": "ProgressGroup_DarkSiren",
+      "classes": [
+        "Char_DarkSiren"
+      ],
+      "nodes": [
+        {
+          "name": "Shocking Attunement",
+          "label": "Shocking Attunement",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Grave Shock",
+          "label": "Grave Shock",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Undead Wire",
+          "label": "Undead Wire",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Gravy Drain",
+          "label": "Gravy Drain",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Runic Mediicine",
+          "label": "Runic Mediicine",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Shocking Influence",
+          "label": "Shocking Influence",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_DS_Branch_Duplicate_01",
+      "group": "The Fourth Seal branch",
+      "group_def_name": "ProgressGroup_DarkSiren",
+      "classes": [
+        "Char_DarkSiren"
+      ],
+      "nodes": [
+        {
+          "name": "Corroding Attunement",
+          "label": "Corroding Attunement",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Prismatic Poisons",
+          "label": "Prismatic Poisons",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Critical Suffering",
+          "label": "Critical Suffering",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Assassin",
+          "label": "Assassin",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Hot Swap",
+          "label": "Hot Swap",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Corroding Influence",
+          "label": "Corroding Influence",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_DS_Branch_Duplicate_02",
+      "group": "The Fourth Seal branch",
+      "group_def_name": "ProgressGroup_DarkSiren",
+      "classes": [
+        "Char_DarkSiren"
+      ],
+      "nodes": [
+        {
+          "name": "Fiery Attunement",
+          "label": "Fiery Attunement",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Tameshigiri",
+          "label": "Tameshigiri",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Reverberations",
+          "label": "Reverberations",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Deathstraction",
+          "label": "Deathstraction",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Phase Dagger",
+          "label": "Phase Dagger",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Fiery Influence",
+          "label": "Fiery Influence",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Volley",
+          "label": "Volley",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_DS_Branch_Duplicate_03",
+      "group": "The Fourth Seal branch",
+      "group_def_name": "ProgressGroup_DarkSiren",
+      "classes": [
+        "Char_DarkSiren"
+      ],
+      "nodes": [
+        {
+          "name": "Corroding Armaments",
+          "label": "Corroding Armaments",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Commanding Attunement",
+          "label": "Commanding Attunement",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Spirit Bomb",
+          "label": "Spirit Bomb",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Ancient Rites",
+          "label": "Ancient Rites",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Deathstraction",
+          "label": "Deathstraction",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Resounding Echos",
+          "label": "Resounding Echos",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_DS_Trunk_Death",
+      "group": "Vexcalation trunk",
+      "group_def_name": "ProgressGroup_DarkSiren",
+      "classes": [
+        "Char_DarkSiren"
+      ],
+      "nodes": [
+        {
+          "name": "Guns and Needles",
+          "label": "Guns and Needles",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "VolatileEssence",
+          "label": "VolatileEssence",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Draining Attunement",
+          "label": "Draining Attunement",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Grave Sights",
+          "label": "Grave Sights",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Stimpack",
+          "label": "Stimpack",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Bleed",
+          "label": "Bleed",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Infused Bullets",
+          "label": "Infused Bullets",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Phase Sync",
+          "label": "Phase Sync",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Kinetic Influence",
+          "label": "Kinetic Influence",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Grave Power",
+          "label": "Grave Power",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Target Prescience",
+          "label": "Target Prescience",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_DS_Trunk_Domination",
+      "group": "Here Comes Trouble trunk",
+      "group_def_name": "ProgressGroup_DarkSiren",
+      "classes": [
+        "Char_DarkSiren"
+      ],
+      "nodes": [
+        {
+          "name": "Grave Sustain",
+          "label": "Grave Sustain",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Phase Bullets",
+          "label": "Phase Bullets",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Overpowered",
+          "label": "Overpowered",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Phase Plating",
+          "label": "Phase Plating",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Grave Command",
+          "label": "Grave Command",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Overprotective",
+          "label": "Overprotective",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Summoner",
+          "label": "Summoner",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Phase Harvest",
+          "label": "Phase Harvest",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Claw and Bang",
+          "label": "Claw and Bang",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Overseer",
+          "label": "Overseer",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Vorpal Fiends",
+          "label": "Vorpal Fiends",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_DS_Trunk_Duplicate",
+      "group": "The Fourth Seal trunk",
+      "group_def_name": "ProgressGroup_DarkSiren",
+      "classes": [
+        "Char_DarkSiren"
+      ],
+      "nodes": [
+        {
+          "name": "Sanguine Brood",
+          "label": "Sanguine Brood",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Undead Hands",
+          "label": "Undead Hands",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Spectral Weapons",
+          "label": "Spectral Weapons",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Trunk - Row 1 - 4",
+          "label": "Trunk - Row 1 - 4",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Demonic Inscriptions",
+          "label": "Demonic Inscriptions",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Baneful Weaponry",
+          "label": "Baneful Weaponry",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Grim Suffering",
+          "label": "Grim Suffering",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Cursed Blade",
+          "label": "Cursed Blade",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Blood Sacrifice",
+          "label": "Blood Sacrifice",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "Grave Fiends",
+          "label": "Grave Fiends",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Grave Quickening",
+          "label": "Grave Quickening",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Extra Cursed",
+          "label": "Extra Cursed",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_EXO_Branch_Gimmick_01",
+      "group": "This Year's Gimmick branch",
+      "group_def_name": "progress_group_exo",
+      "classes": [
+        "Char_ExoSoldier"
+      ],
+      "nodes": [
+        {
+          "name": "Blowout",
+          "label": "Blowout",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "El Paraguas",
+          "label": "El Paraguas",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Protector Pulse",
+          "label": "Protector Pulse",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Shock Market",
+          "label": "Shock Market",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Liquidation",
+          "label": "Liquidation",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_EXO_Branch_Gimmick_02",
+      "group": "This Year's Gimmick branch",
+      "group_def_name": "progress_group_exo",
+      "classes": [
+        "Char_ExoSoldier"
+      ],
+      "nodes": [
+        {
+          "name": "Artilleria",
+          "label": "Artilleria",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Collabrate Ignition",
+          "label": "Collabrate Ignition",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Booming Business",
+          "label": "Booming Business",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Sinergia",
+          "label": "Sinergia",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Hemolitions",
+          "label": "Hemolitions",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "El Diabilito",
+          "label": "El Diabilito",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_EXO_Branch_Gimmick_03",
+      "group": "This Year's Gimmick branch",
+      "group_def_name": "progress_group_exo",
+      "classes": [
+        "Char_ExoSoldier"
+      ],
+      "nodes": [
+        {
+          "name": "El Borracho",
+          "label": "El Borracho",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Empuje",
+          "label": "Empuje",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Sustainable Energy",
+          "label": "Sustainable Energy",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Motivar",
+          "label": "Motivar",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Cruel Accrual",
+          "label": "Cruel Accrual",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_EXO_Branch_PeoplePerson_01",
+      "group": "People Person branch",
+      "group_def_name": "progress_group_exo",
+      "classes": [
+        "Char_ExoSoldier"
+      ],
+      "nodes": [
+        {
+          "name": "Brain Dump",
+          "label": "Brain Dump",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Conductivo",
+          "label": "Conductivo",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "El Catrin",
+          "label": "El Catrin",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Awe",
+          "label": "Awe",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "Fiesta",
+          "label": "Fiesta",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_EXO_Branch_PeoplePerson_02",
+      "group": "People Person branch",
+      "group_def_name": "progress_group_exo",
+      "classes": [
+        "Char_ExoSoldier"
+      ],
+      "nodes": [
+        {
+          "name": "Drone Defense",
+          "label": "Drone Defense",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "El Soldado",
+          "label": "El Soldado",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "The Right Tools",
+          "label": "The Right Tools",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Debtonation",
+          "label": "Debtonation",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Drone Assault",
+          "label": "Drone Assault",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_EXO_Branch_PeoplePerson_03",
+      "group": "People Person branch",
+      "group_def_name": "progress_group_exo",
+      "classes": [
+        "Char_ExoSoldier"
+      ],
+      "nodes": [
+        {
+          "name": "Jaque",
+          "label": "Jaque",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "La Garza",
+          "label": "La Garza",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "MAte",
+          "label": "Mate",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Deadline",
+          "label": "Deadline",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Per My Last",
+          "label": "Per My Last",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_EXO_Branch_RemoteAgent_01",
+      "group": "Remote Agent branch",
+      "group_def_name": "progress_group_exo",
+      "classes": [
+        "Char_ExoSoldier"
+      ],
+      "nodes": [
+        {
+          "name": "Assymetric Warfare",
+          "label": "Assymetric Warfare",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Errant Spark",
+          "label": "Errant Spark",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Hostile Acquisition",
+          "label": "Hostile Acquisition",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Rolling Stone",
+          "label": "Rolling Stone",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Propietary Incendiary",
+          "label": "Propietary Incendiary",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "Lateral Plinking",
+          "label": "Lateral Plinking",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_EXO_Branch_RemoteAgent_02",
+      "group": "Remote Agent branch",
+      "group_def_name": "progress_group_exo",
+      "classes": [
+        "Char_ExoSoldier"
+      ],
+      "nodes": [
+        {
+          "name": "Confeti",
+          "label": "Confeti",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Vitriol",
+          "label": "Vitriol",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Pain Reaction",
+          "label": "Pain Reaction",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Lightning Rod",
+          "label": "Lightning Rod",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "El Alacrin",
+          "label": "El Alacrin",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "Inspirado",
+          "label": "Inspirado",
+          "kind": "rank",
+          "max": 3
+        }
+      ]
+    },
+    {
+      "name": "Progress_EXO_Branch_RemoteAgent_03",
+      "group": "Remote Agent branch",
+      "group_def_name": "progress_group_exo",
+      "classes": [
+        "Char_ExoSoldier"
+      ],
+      "nodes": [
+        {
+          "name": "Barrage",
+          "label": "Barrage",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Everdrive",
+          "label": "Everdrive",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Devil May Care",
+          "label": "Devil May Care",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Temerario",
+          "label": "Temerario",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Soltado",
+          "label": "Soltado",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_EXO_Trunk_Gimmick",
+      "group": "This Year's Gimmick trunk",
+      "group_def_name": "progress_group_exo",
+      "classes": [
+        "Char_ExoSoldier"
+      ],
+      "nodes": [
+        {
+          "name": "Handshake Deal",
+          "label": "Handshake Deal",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Midnight Oil",
+          "label": "Midnight Oil",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Expedite",
+          "label": "Expedite",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Dial In",
+          "label": "Dial In",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "El Corazon",
+          "label": "El Corazon",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Diamond Hands",
+          "label": "Diamond Hands",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Saldar",
+          "label": "Saldar",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "In the Zone",
+          "label": "In the Zone",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "To the Last",
+          "label": "To the Last",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Hard Sell",
+          "label": "Hard Sell",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_EXO_Trunk_PeoplePerson",
+      "group": "People Person trunk",
+      "group_def_name": "progress_group_exo",
+      "classes": [
+        "Char_ExoSoldier"
+      ],
+      "nodes": [
+        {
+          "name": "Rinse",
+          "label": "Rinse",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Las Jaras",
+          "label": "Las Jaras",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "The Thrill",
+          "label": "The Thrill",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Preparado",
+          "label": "Preparado",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Pa Dentro",
+          "label": "Pa Dentro",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Arriba",
+          "label": "Arriba",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "First Impression",
+          "label": "First Impression",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Al Centro",
+          "label": "Al Centro",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Metal Management",
+          "label": "Metal Management",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "Abajo",
+          "label": "Abajo",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_EXO_Trunk_RemoteAgent",
+      "group": "Remote Agent trunk",
+      "group_def_name": "progress_group_exo",
+      "classes": [
+        "Char_ExoSoldier"
+      ],
+      "nodes": [
+        {
+          "name": "Sitiar",
+          "label": "Sitiar",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Deft Hands",
+          "label": "Deft Hands",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Shield Barriest",
+          "label": "Shield Barriest",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Juerga",
+          "label": "Juerga",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Field Repairs",
+          "label": "Field Repairs",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "CYA",
+          "label": "CYA",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Resiliencia",
+          "label": "Resiliencia",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Maestro",
+          "label": "Maestro",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Venganza",
+          "label": "Venganza",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "El Valiente",
+          "label": "El Valiente",
+          "kind": "rank",
+          "max": 3
+        }
+      ]
+    },
+    {
+      "name": "progress_graph_exo_action_skills",
+      "group": "Action skills",
+      "group_def_name": "progress_group_exo",
+      "classes": [
+        "Char_ExoSoldier"
+      ],
+      "nodes": [
+        {
+          "name": "Peacebreaker Cannons",
+          "label": "Peacebreaker Cannons",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "APOPHIS Lance",
+          "label": "APOPHIS Lance",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Type IX Arc-Knives",
+          "label": "Type IX Arc-Knives",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Overdrive",
+          "label": "Overdrive",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Shared Vault Hunter Skill",
+          "label": "Shared Vault Hunter Skill",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "progress_graph_exo_mods",
+      "group": "mods augments",
+      "group_def_name": "progress_group_exo",
+      "classes": [
+        "Char_ExoSoldier"
+      ],
+      "nodes": [
+        {
+          "name": "Augment_1",
+          "label": "Augment 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_2",
+          "label": "Augment 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_3",
+          "label": "Augment 3",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_4",
+          "label": "Augment 4",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_5",
+          "label": "Augment 5",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_1",
+          "label": "Capstone 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_2",
+          "label": "Capstone 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_3",
+          "label": "Capstone 3",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "progress_graph_exo_mods_auto_lock",
+      "group": "lock augments",
+      "group_def_name": "progress_group_exo",
+      "classes": [
+        "Char_ExoSoldier"
+      ],
+      "nodes": [
+        {
+          "name": "Unmissable Missiles",
+          "label": "Unmissable Missiles",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Instinto",
+          "label": "Instinto",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Insta-Fort Battle System",
+          "label": "Insta-Fort Battle System",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Bullet-Buddy Deluxe",
+          "label": "Bullet-Buddy Deluxe",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Hell in a Shell",
+          "label": "Hell in a Shell",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Double-Ought Autoshot",
+          "label": "Double-Ought Autoshot",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Beam Team",
+          "label": "Beam Team",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Volatile Hollowpoints",
+          "label": "Volatile Hollowpoints",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "progress_graph_exo_mods_buster",
+      "group": "buster augments",
+      "group_def_name": "progress_group_exo",
+      "classes": [
+        "Char_ExoSoldier"
+      ],
+      "nodes": [
+        {
+          "name": "Engorged Bore",
+          "label": "Engorged Bore",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Gibistruct Module",
+          "label": "Gibistruct Module",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Ojo Rojo",
+          "label": "Ojo Rojo",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Battery Subscription Service",
+          "label": "Battery Subscription Service",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Sangre por Sangre",
+          "label": "Sangre por Sangre",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Project: GORGON",
+          "label": "Project: GORGON",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Project: RAIJU",
+          "label": "Project: RAIJU",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Project: BASILISK",
+          "label": "Project: BASILISK",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "progress_graph_exo_mods_heavy_arms",
+      "group": "arms augments",
+      "group_def_name": "progress_group_exo",
+      "classes": [
+        "Char_ExoSoldier"
+      ],
+      "nodes": [
+        {
+          "name": "Acid Drop",
+          "label": "Acid Drop",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Dead Man Walking",
+          "label": "Dead Man Walking",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Thundercutter",
+          "label": "Thundercutter",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Altered Cabr?n",
+          "label": "Altered Cabr?n",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Parting Gift",
+          "label": "Parting Gift",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Hurac?n Especial",
+          "label": "Hurac?n Especial",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Inferno Protocol",
+          "label": "Inferno Protocol",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Galvanic Panic",
+          "label": "Galvanic Panic",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "progress_graph_grav_action_skills",
+      "group": "Action skills",
+      "group_def_name": "progress_group_gravitar",
+      "classes": [
+        "Char_Gravitar"
+      ],
+      "nodes": [
+        {
+          "name": "Exodus",
+          "label": "Exodus",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Stasis",
+          "label": "Stasis",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Terminal",
+          "label": "Terminal",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Grav",
+          "label": "Grav",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Shared Vault Hunter Skill",
+          "label": "Shared Vault Hunter Skill",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "progress_graph_grav_mods",
+      "group": "mods augments",
+      "group_def_name": "progress_group_gravitar",
+      "classes": [
+        "Char_Gravitar"
+      ],
+      "nodes": [
+        {
+          "name": "Augment_1",
+          "label": "Augment 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_2",
+          "label": "Augment 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_3",
+          "label": "Augment 3",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_4",
+          "label": "Augment 4",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_5",
+          "label": "Augment 5",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_1",
+          "label": "Capstone 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_2",
+          "label": "Capstone 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_3",
+          "label": "Capstone 3",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "progress_graph_grav_mods_exodus",
+      "group": "exodus augments",
+      "group_def_name": "progress_group_gravitar",
+      "classes": [
+        "Char_Gravitar"
+      ],
+      "nodes": [
+        {
+          "name": "Augment 1: Anachrony",
+          "label": "Augment 1: Anachrony",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 2: Inflation",
+          "label": "Augment 2: Inflation",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 3: Temporal Loop",
+          "label": "Augment 3: Temporal Loop",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 4: Demi",
+          "label": "Augment 4: Demi",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 5: Special Magnets",
+          "label": "Augment 5: Special Magnets",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone 1: Devastation",
+          "label": "Capstone 1: Devastation",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone 2: Dynamism",
+          "label": "Capstone 2: Dynamism",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone 3: Destruction",
+          "label": "Capstone 3: Destruction",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "progress_graph_grav_mods_stasis",
+      "group": "stasis augments",
+      "group_def_name": "progress_group_gravitar",
+      "classes": [
+        "Char_Gravitar"
+      ],
+      "nodes": [
+        {
+          "name": "Augment 1: Bullet Magnet",
+          "label": "Augment 1: Bullet Magnet",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 2: Controlled Chaos",
+          "label": "Augment 2: Controlled Chaos",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 3: Peer Review",
+          "label": "Augment 3: Peer Review",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 4: More Power",
+          "label": "Augment 4: More Power",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 5: In Perpetuity",
+          "label": "Augment 5: In Perpetuity",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone 1: Nth Dimension",
+          "label": "Capstone 1: Nth Dimension",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone 2: Kinetic Chaos",
+          "label": "Capstone 2: Kinetic Chaos",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone 3: Particle Diffuser",
+          "label": "Capstone 3: Particle Diffuser",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "progress_graph_grav_mods_terminal",
+      "group": "terminal augments",
+      "group_def_name": "progress_group_gravitar",
+      "classes": [
+        "Char_Gravitar"
+      ],
+      "nodes": [
+        {
+          "name": "Augment 1: Corona",
+          "label": "Augment 1: Corona",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 2: Heat Transfer",
+          "label": "Augment 2: Heat Transfer",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 3: Irradiance",
+          "label": "Augment 3: Irradiance",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 4: Coronal Loop",
+          "label": "Augment 4: Coronal Loop",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 5: Red Giant",
+          "label": "Augment 5: Red Giant",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone 1: Ultraviolent Radiation",
+          "label": "Capstone 1: Ultraviolent Radiation",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone 2: Potential Transference",
+          "label": "Capstone 2: Potential Transference",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone 3: Sun Spots",
+          "label": "Capstone 3: Sun Spots",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Grav_Branch_ExodusShard_01",
+      "group": "Creative Bursts branch",
+      "group_def_name": "progress_group_gravitar",
+      "classes": [
+        "Char_Gravitar"
+      ],
+      "nodes": [
+        {
+          "name": "Applied Theory",
+          "label": "Applied Theory",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Carry the One",
+          "label": "Carry the One",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Sample Collection",
+          "label": "Sample Collection",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Break the Ice",
+          "label": "Break the Ice",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "Power Cycle",
+          "label": "Power Cycle",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Cold Welding",
+          "label": "Cold Welding",
+          "kind": "rank",
+          "max": 3
+        }
+      ]
+    },
+    {
+      "name": "Progress_Grav_Branch_ExodusShard_02",
+      "group": "Creative Bursts branch",
+      "group_def_name": "progress_group_gravitar",
+      "classes": [
+        "Char_Gravitar"
+      ],
+      "nodes": [
+        {
+          "name": "Proven Results",
+          "label": "Proven Results",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Glow Up",
+          "label": "Glow Up",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Fissile Launcher",
+          "label": "Fissile Launcher",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Chain Reactor",
+          "label": "Chain Reactor",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Unraveled",
+          "label": "Unraveled",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "Dirty Bomb",
+          "label": "Dirty Bomb",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Grav_Branch_ExodusShard_03",
+      "group": "Creative Bursts branch",
+      "group_def_name": "progress_group_gravitar",
+      "classes": [
+        "Char_Gravitar"
+      ],
+      "nodes": [
+        {
+          "name": "Reclamation",
+          "label": "Reclamation",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Arithmatic Progression",
+          "label": "Arithmatic Progression",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Eureka",
+          "label": "Eureka",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "Rounding Down",
+          "label": "Rounding Down",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Relative Ease",
+          "label": "Relative Ease",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "QED",
+          "label": "QED",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Grav_Branch_StasisShard_01",
+      "group": "Seize the Day branch",
+      "group_def_name": "progress_group_gravitar",
+      "classes": [
+        "Char_Gravitar"
+      ],
+      "nodes": [
+        {
+          "name": "Concurrence",
+          "label": "Concurrence",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Observer Effect",
+          "label": "Observer Effect",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Control Group",
+          "label": "Control Group",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Speed Trap",
+          "label": "Speed Trap",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Freeze Frame",
+          "label": "Freeze Frame",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "Snapshot",
+          "label": "Snapshot",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Grav_Branch_StasisShard_02",
+      "group": "Seize the Day branch",
+      "group_def_name": "progress_group_gravitar",
+      "classes": [
+        "Char_Gravitar"
+      ],
+      "nodes": [
+        {
+          "name": "Absolute Zero",
+          "label": "Absolute Zero",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Cryogenics",
+          "label": "Cryogenics",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Endothermic Reaction",
+          "label": "Endothermic Reaction",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Flash Freeze",
+          "label": "Flash Freeze",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "Heat Sink",
+          "label": "Heat Sink",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Triple Point",
+          "label": "Triple Point",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Grav_Branch_StasisShard_03",
+      "group": "Seize the Day branch",
+      "group_def_name": "progress_group_gravitar",
+      "classes": [
+        "Char_Gravitar"
+      ],
+      "nodes": [
+        {
+          "name": "Indiscrete Mathematics",
+          "label": "Indiscrete Mathematics",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Experimentation",
+          "label": "Experimentation",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Reproduce Findings",
+          "label": "Reproduce Findings",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Controlled Chaos",
+          "label": "Controlled Chaos",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Gordian Knot",
+          "label": "Gordian Knot",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_Grav_Branch_TerminalShard_01",
+      "group": "Cosmic Brilliance branch",
+      "group_def_name": "progress_group_gravitar",
+      "classes": [
+        "Char_Gravitar"
+      ],
+      "nodes": [
+        {
+          "name": "Blueshift",
+          "label": "Blueshift",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Decoherence",
+          "label": "Decoherence",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Showing Potential",
+          "label": "Showing Potential",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Cluster",
+          "label": "Cluster",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Chaos Theory",
+          "label": "Chaos Theory",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Grav_Branch_TerminalShard_02",
+      "group": "Cosmic Brilliance branch",
+      "group_def_name": "progress_group_gravitar",
+      "classes": [
+        "Char_Gravitar"
+      ],
+      "nodes": [
+        {
+          "name": "Gamma Ray Burst",
+          "label": "Gamma Ray Burst",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Certainty Principle",
+          "label": "Certainty Principle",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Superposition",
+          "label": "Superposition",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "Amplifier at Will",
+          "label": "Amplifier at Will",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Exposed Core",
+          "label": "Exposed Core",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Meltdown",
+          "label": "Meltdown",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_Grav_Branch_TerminalShard_03",
+      "group": "Cosmic Brilliance branch",
+      "group_def_name": "progress_group_gravitar",
+      "classes": [
+        "Char_Gravitar"
+      ],
+      "nodes": [
+        {
+          "name": "Grav Wave",
+          "label": "Grav Wave",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Epicenter",
+          "label": "Epicenter",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Absorption",
+          "label": "Absorption",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Distribution Function",
+          "label": "Distribution Function",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Supercooled Barrels",
+          "label": "Supercooled Barrels",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Annihilation",
+          "label": "Annihilation",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Grav_Trunk_ExodusShard",
+      "group": "Creative Bursts trunk",
+      "group_def_name": "progress_group_gravitar",
+      "classes": [
+        "Char_Gravitar"
+      ],
+      "nodes": [
+        {
+          "name": "Velocity",
+          "label": "Velocity",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "PPE",
+          "label": "PPE",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Fuzzy Math",
+          "label": "Fuzzy Math",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Bleeding Edge",
+          "label": "Bleeding Edge",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Modulo 0",
+          "label": "Modulo 0",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Elementary",
+          "label": "Elementary",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Test Subjects",
+          "label": "Test Subjects",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Propulsion",
+          "label": "Propulsion",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Fracture",
+          "label": "Fracture",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "Everstorm",
+          "label": "Everstorm",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Mad Rads",
+          "label": "Mad Rads",
+          "kind": "rank",
+          "max": 3
+        }
+      ]
+    },
+    {
+      "name": "Progress_Grav_Trunk_StasisShard",
+      "group": "Seize the Day trunk",
+      "group_def_name": "progress_group_gravitar",
+      "classes": [
+        "Char_Gravitar"
+      ],
+      "nodes": [
+        {
+          "name": "Quantum Immortality",
+          "label": "Quantum Immortality",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Eager",
+          "label": "Eager",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Relativity",
+          "label": "Relativity",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Field Research",
+          "label": "Field Research",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Pulse Drive",
+          "label": "Pulse Drive",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Negentropy",
+          "label": "Negentropy",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Ignition",
+          "label": "Ignition",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Butterfly Effect",
+          "label": "Butterfly Effect",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "Precision Engineering",
+          "label": "Precision Engineering",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Supercooldown",
+          "label": "Supercooldown",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Cryodynamics",
+          "label": "Cryodynamics",
+          "kind": "rank",
+          "max": 3
+        }
+      ]
+    },
+    {
+      "name": "Progress_Grav_Trunk_TerminalShard",
+      "group": "Cosmic Brilliance trunk",
+      "group_def_name": "progress_group_gravitar",
+      "classes": [
+        "Char_Gravitar"
+      ],
+      "nodes": [
+        {
+          "name": "Extragalactic",
+          "label": "Extragalactic",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Personal Observation",
+          "label": "Personal Observation",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Accretion",
+          "label": "Accretion",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Momentum",
+          "label": "Momentum",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Mass  Function",
+          "label": "Mass  Function",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Neutron Decay",
+          "label": "Neutron Decay",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Heat Death",
+          "label": "Heat Death",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Blast Chill",
+          "label": "Blast Chill",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Feedback Loop",
+          "label": "Feedback Loop",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Flux",
+          "label": "Flux",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Zero Point",
+          "label": "Zero Point",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_Paladin_ActionSkill_Modifiers_Scourge",
+      "group": "Scourge augments",
+      "group_def_name": "ProgressGroup_Paladin",
+      "classes": [
+        "Char_Paladin"
+      ],
+      "nodes": [
+        {
+          "name": "Augment_1",
+          "label": "Augment 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_2",
+          "label": "Augment 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_3",
+          "label": "Augment 3",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_4",
+          "label": "Augment 4",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_5",
+          "label": "Augment 5",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_1",
+          "label": "Capstone 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_2",
+          "label": "Capstone 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_3",
+          "label": "Capstone 3",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Paladin_ActionSkill_Modifiers_Warforge",
+      "group": "Warforge augments",
+      "group_def_name": "ProgressGroup_Paladin",
+      "classes": [
+        "Char_Paladin"
+      ],
+      "nodes": [
+        {
+          "name": "Augment_1",
+          "label": "Augment 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_2",
+          "label": "Augment 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_3",
+          "label": "Augment 3",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_4",
+          "label": "Augment 4",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_5",
+          "label": "Augment 5",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_1",
+          "label": "Capstone 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_2",
+          "label": "Capstone 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_3",
+          "label": "Capstone 3",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Paladin_ActionSkill_Modifiers_WeaponMaster",
+      "group": "WeaponMaster augments",
+      "group_def_name": "ProgressGroup_Paladin",
+      "classes": [
+        "Char_Paladin"
+      ],
+      "nodes": [
+        {
+          "name": "Augment_1",
+          "label": "Augment 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_2",
+          "label": "Augment 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_3",
+          "label": "Augment 3",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_4",
+          "label": "Augment 4",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_5",
+          "label": "Augment 5",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_1",
+          "label": "Capstone 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_2",
+          "label": "Capstone 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_3",
+          "label": "Capstone 3",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Paladin_ActionSkills",
+      "group": "Action skills",
+      "group_def_name": "ProgressGroup_Paladin",
+      "classes": [
+        "Char_Paladin"
+      ],
+      "nodes": [
+        {
+          "name": "Scourge",
+          "label": "Scourge",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Warforge",
+          "label": "Warforge",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "WeaponMaster",
+          "label": "WeaponMaster",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Forgefist",
+          "label": "Forgefist",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Shared Vault Hunter Skill",
+          "label": "Shared Vault Hunter Skill",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Paladin_ActionSkills_Modifiers",
+      "group": "Action skill augments",
+      "group_def_name": "ProgressGroup_Paladin",
+      "classes": [
+        "Char_Paladin"
+      ],
+      "nodes": [
+        {
+          "name": "Augment_1",
+          "label": "Augment 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_2",
+          "label": "Augment 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_3",
+          "label": "Augment 3",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_4",
+          "label": "Augment 4",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_5",
+          "label": "Augment 5",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_1",
+          "label": "Capstone 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_2",
+          "label": "Capstone 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_3",
+          "label": "Capstone 3",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_PLD_Branch_Calamity_01",
+      "group": "Calamity branch",
+      "group_def_name": "ProgressGroup_Paladin",
+      "classes": [
+        "Char_Paladin"
+      ],
+      "nodes": [
+        {
+          "name": "Berserk",
+          "label": "Berserk",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Bloodlust",
+          "label": "Bloodlust",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Seeing Red",
+          "label": "Seeing Red",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Emergency Refresh",
+          "label": "Emergency Refresh",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Titan",
+          "label": "Titan",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Ancestral Strikes",
+          "label": "Ancestral Strikes",
+          "kind": "rank",
+          "max": 3
+        }
+      ]
+    },
+    {
+      "name": "Progress_PLD_Branch_Calamity_02",
+      "group": "Calamity branch",
+      "group_def_name": "ProgressGroup_Paladin",
+      "classes": [
+        "Char_Paladin"
+      ],
+      "nodes": [
+        {
+          "name": "Into the Fray",
+          "label": "Into The Fray",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Spartan",
+          "label": "Spartan",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Harbinger",
+          "label": "Harbinger",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Rearm",
+          "label": "Rearm",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Weakening Blows",
+          "label": "Weakening Blows",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Branch - Row 3 - 1",
+          "label": "Branch - Row 3 - 1",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Flare Up",
+          "label": "Flare Up",
+          "kind": "rank",
+          "max": 3
+        }
+      ]
+    },
+    {
+      "name": "Progress_PLD_Branch_Calamity_03",
+      "group": "Calamity branch",
+      "group_def_name": "ProgressGroup_Paladin",
+      "classes": [
+        "Char_Paladin"
+      ],
+      "nodes": [
+        {
+          "name": "Cataclsym",
+          "label": "Cataclsym",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Stopping Power",
+          "label": "Stopping Power",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Judgement",
+          "label": "Judgement",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Thunderclap",
+          "label": "Thunderclap",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Shield Matrix",
+          "label": "Shield Matrix",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Electical Fire",
+          "label": "Electical Fire",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_PLD_Branch_Cybernetics_01",
+      "group": "Cybernetics branch",
+      "group_def_name": "ProgressGroup_Paladin",
+      "classes": [
+        "Char_Paladin"
+      ],
+      "nodes": [
+        {
+          "name": "Tempered Ice",
+          "label": "Tempered Ice",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Detonation Station",
+          "label": "Detonation Station",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Empowered Weapons",
+          "label": "Empowered Weapons",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Engineering",
+          "label": "Engineering",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Annihilation",
+          "label": "Annihilation",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Ordained Hammer",
+          "label": "Ordained Hammer",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_PLD_Branch_Cybernetics_02",
+      "group": "Cybernetics branch",
+      "group_def_name": "ProgressGroup_Paladin",
+      "classes": [
+        "Char_Paladin"
+      ],
+      "nodes": [
+        {
+          "name": "Escalation",
+          "label": "Escalation",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Tempered Lightning",
+          "label": "Tempered Lightning",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Iron Dome",
+          "label": "Iron Dome",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Lightning Rod",
+          "label": "Lightning Rod",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Quickened Weapons",
+          "label": "Quickened Weapons",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Sharpened Weapons",
+          "label": "Sharpened Weapons",
+          "kind": "rank",
+          "max": 3
+        }
+      ]
+    },
+    {
+      "name": "Progress_PLD_Branch_Cybernetics_03",
+      "group": "Cybernetics branch",
+      "group_def_name": "ProgressGroup_Paladin",
+      "classes": [
+        "Char_Paladin"
+      ],
+      "nodes": [
+        {
+          "name": "Cryogenic Impulse",
+          "label": "Cryogenic Impulse",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Raging Inferno",
+          "label": "Raging Inferno",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Brightburn",
+          "label": "Brightburn",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Heat Exchange",
+          "label": "Heat Exchange",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Elemental Font",
+          "label": "Elemental Font",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Pull of the Elements",
+          "label": "Pull of the Elements",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_PLD_Branch_Vengeance_01",
+      "group": "Vengeance branch",
+      "group_def_name": "ProgressGroup_Paladin",
+      "classes": [
+        "Char_Paladin"
+      ],
+      "nodes": [
+        {
+          "name": "Wildfire",
+          "label": "Wildfire",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Flame Affinity",
+          "label": "Flame Affinity",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Ballistic Shielding",
+          "label": "Ballistic Shielding",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Disco Inferno",
+          "label": "Disco Inferno",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Worldbreaker",
+          "label": "Worldbreaker",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Attenuation",
+          "label": "Attenuation",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_PLD_Branch_Vengeance_02",
+      "group": "Vengeance branch",
+      "group_def_name": "ProgressGroup_Paladin",
+      "classes": [
+        "Char_Paladin"
+      ],
+      "nodes": [
+        {
+          "name": "Cryo Affinity",
+          "label": "Cryo Affinity",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Brittle Hollow Points",
+          "label": "Brittle Hollow Points",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Elemental Echoes",
+          "label": "Elemental Echoes",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Elemental Surge",
+          "label": "Elemental Surge",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Age of Ice",
+          "label": "Age of Ice",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Split Echoes",
+          "label": "Split Echoes",
+          "kind": "rank",
+          "max": 3
+        }
+      ]
+    },
+    {
+      "name": "Progress_PLD_Branch_Vengeance_03",
+      "group": "Vengeance branch",
+      "group_def_name": "ProgressGroup_Paladin",
+      "classes": [
+        "Char_Paladin"
+      ],
+      "nodes": [
+        {
+          "name": "Flashbang",
+          "label": "Flashbang",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Shock Affinity",
+          "label": "Shock Affinity",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Tactician",
+          "label": "Tactician",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Forecast",
+          "label": "Forecast",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Elemental Bolt",
+          "label": "Elemental Bolt",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "High Voltage",
+          "label": "High Voltage",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_PLD_Trunk_Calamity",
+      "group": "Calamity trunk",
+      "group_def_name": "ProgressGroup_Paladin",
+      "classes": [
+        "Char_Paladin"
+      ],
+      "nodes": [
+        {
+          "name": "Adaptive Charge",
+          "label": "Adaptive Charge",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Fiery Spirit",
+          "label": "Fiery Spirit",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Brass Knuckles",
+          "label": "Brass Knuckles",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Armored Plating",
+          "label": "Armored Plating",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Wield The Storm",
+          "label": "Wield the Storm",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Weakening Blast",
+          "label": "Weakening Blast",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Doom Fist",
+          "label": "Doom Fist",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Forged In Steel",
+          "label": "Forged In Steel",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "Bullet Storm",
+          "label": "Bullet Storm",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Momentum",
+          "label": "Momentum",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "The Best Defense",
+          "label": "The Best Defense",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_PLD_Trunk_Cybernetics",
+      "group": "Cybernetics trunk",
+      "group_def_name": "ProgressGroup_Paladin",
+      "classes": [
+        "Char_Paladin"
+      ],
+      "nodes": [
+        {
+          "name": "Cast Iron",
+          "label": "Cast Iron",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Building Storm",
+          "label": "Building Storm",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Weapon Master",
+          "label": "Weapon Master",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Rapid Reload",
+          "label": "Rapid Reload",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Destruction Engine",
+          "label": "Destruction Engine",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Tempered Flame",
+          "label": "Tempered Flame",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Bolt Action",
+          "label": "Bolt Action",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Excitable",
+          "label": "Excitable",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Twinned Armaments",
+          "label": "Twinned Armaments",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "Locked In",
+          "label": "Locked In",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Storms Herald",
+          "label": "Storms Herald",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_PLD_Trunk_Vengeance",
+      "group": "Vengeance trunk",
+      "group_def_name": "ProgressGroup_Paladin",
+      "classes": [
+        "Char_Paladin"
+      ],
+      "nodes": [
+        {
+          "name": "Wrath Of Nature",
+          "label": "Wrath of Nature",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Demolitiionist",
+          "label": "Demolitiionist",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Resolute",
+          "label": "Resolute",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Battleborn",
+          "label": "Battleborn",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Perpetual",
+          "label": "Perpetual",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Frost Bite",
+          "label": "Frost Bite",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Vigor",
+          "label": "Vigor",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Bullet Hail",
+          "label": "Bullet Hail",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Machinist",
+          "label": "Machinist",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Ancient Ways",
+          "label": "Ancient Ways",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Feedback Loop",
+          "label": "Feedback Loop",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "progress_robo_action_skills",
+      "group": "Action skills",
+      "group_def_name": "ProgressGroup_Robodealer",
+      "classes": [
+        "Char_RoboDealer"
+      ],
+      "nodes": [
+        {
+          "name": "Sleight of Hand",
+          "label": "Sleight of Hand",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Cross Fire",
+          "label": "Cross Fire",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Cleromancy",
+          "label": "Cleromancy",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Windfall",
+          "label": "Windfall",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Shared Vault Hunter Skill",
+          "label": "Shared Vault Hunter Skill",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_robo_branch_cleromancy_1",
+      "group": "Roll the Bones branch",
+      "group_def_name": "ProgressGroup_Robodealer",
+      "classes": [
+        "Char_RoboDealer"
+      ],
+      "nodes": [
+        {
+          "name": "68 - Can't Stop Winning",
+          "label": "68 - Can't Stop Winning",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "69 - Turn of Fate",
+          "label": "69 - Turn of Fate",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "70 - High Stakes",
+          "label": "70 - High Stakes",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "71 - Fortune's Favor",
+          "label": "71 - Fortune's Favor",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "72 - Let it Ride",
+          "label": "72 - Let it Ride",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "73 - Wild",
+          "label": "73 - Wild",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_robo_branch_cleromancy_2",
+      "group": "Roll the Bones branch",
+      "group_def_name": "ProgressGroup_Robodealer",
+      "classes": [
+        "Char_RoboDealer"
+      ],
+      "nodes": [
+        {
+          "name": "74 - Potent Posse",
+          "label": "74 - Potent Posse",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "66 - Restless Remains",
+          "label": "66 - Restless Remains",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "76 - Sorcerer",
+          "label": "76 - Sorcerer",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "77 - Tooth and Nail",
+          "label": "77 - Tooth and Nail",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "78 - Serendipity",
+          "label": "78 - Serendipity",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "79 - Sidekick's Revenge",
+          "label": "79 - Sidekick's Revenge",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "80 - Dead Friend Redemption",
+          "label": "80 - Dead Friend Redemption",
+          "kind": "rank",
+          "max": 3
+        }
+      ]
+    },
+    {
+      "name": "Progress_robo_branch_cleromancy_3",
+      "group": "Roll the Bones branch",
+      "group_def_name": "ProgressGroup_Robodealer",
+      "classes": [
+        "Char_RoboDealer"
+      ],
+      "nodes": [
+        {
+          "name": "81 - Accursed Bones",
+          "label": "81 - Accursed Bones",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "82 - Tormented",
+          "label": "82 - Tormented",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "83 - Graveyard Shift",
+          "label": "83 - Graveyard Shift",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "84 - Snake Eyes",
+          "label": "84 - Snake Eyes",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "85 - The Call",
+          "label": "85 - The Call",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_robo_branch_crossFire_1",
+      "group": "Chaos Walking branch",
+      "group_def_name": "ProgressGroup_Robodealer",
+      "classes": [
+        "Char_RoboDealer"
+      ],
+      "nodes": [
+        {
+          "name": "42 - Brimstone",
+          "label": "42 - Brimstone",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "43 - Fast C4SH",
+          "label": "43 - Fast C4SH",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "44 - Firestorm",
+          "label": "44 - Firestorm",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "45 - Burn the House Down",
+          "label": "45 - Burn the House Down",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "46 - High Noon",
+          "label": "46 - High Noon",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "47 - Bloodstained Moon",
+          "label": "47 - Bloodstained Moon",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_robo_branch_crossFire_2",
+      "group": "Chaos Walking branch",
+      "group_def_name": "ProgressGroup_Robodealer",
+      "classes": [
+        "Char_RoboDealer"
+      ],
+      "nodes": [
+        {
+          "name": "48 - Lawless",
+          "label": "48 - Lawless",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "49 - Truck Full of Nitro",
+          "label": "49 - Truck Full of Nitro",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "50 - War Wagon",
+          "label": "50 - War Wagon",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "51 - Pale Rider",
+          "label": "51 - Pale Rider",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "52 - Nothing Beats Lead",
+          "label": "52 - Nothing Beats Lead",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_robo_branch_crossFire_3",
+      "group": "Chaos Walking branch",
+      "group_def_name": "ProgressGroup_Robodealer",
+      "classes": [
+        "Char_RoboDealer"
+      ],
+      "nodes": [
+        {
+          "name": "53 - Mr Pocket",
+          "label": "53 - Mr Pocket",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "54 - Unshaken",
+          "label": "54 - Unshaken",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "55 - From Gloam to Glow",
+          "label": "55 - From Gloam to Glow",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "56 - Dusty Trail",
+          "label": "56 - Dusty Trail",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "57 - Bleed the Bad",
+          "label": "57 - Bleed the Bad",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_robo_branch_sleightOfHand_1",
+      "group": "Luck of the Draw branch",
+      "group_def_name": "ProgressGroup_Robodealer",
+      "classes": [
+        "Char_RoboDealer"
+      ],
+      "nodes": [
+        {
+          "name": "13 - High Roller",
+          "label": "13 - High Roller",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "14 - Take the Pot",
+          "label": "14 - Take the Pot",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "15 - Stack the Deck",
+          "label": "15 - Stack the Deck",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "16 - Legerdemain",
+          "label": "16 - Legerdemain",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "17 - Vigorish",
+          "label": "17 - Vigorish",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "18 - Dealer's Bluff",
+          "label": "18 - Dealer's Bluff",
+          "kind": "rank",
+          "max": 3
+        }
+      ]
+    },
+    {
+      "name": "Progress_robo_branch_sleightOfHand_2",
+      "group": "Luck of the Draw branch",
+      "group_def_name": "ProgressGroup_Robodealer",
+      "classes": [
+        "Char_RoboDealer"
+      ],
+      "nodes": [
+        {
+          "name": "19 - Ace in the Hole",
+          "label": "19 - Ace in the Hole",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "20 - Around the Corner",
+          "label": "20 - Around the Corner",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "22 - House Edge",
+          "label": "22 - House Edge",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "21 - C4SH Game",
+          "label": "21 - C4SH Game",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "23 - No Limit",
+          "label": "23 - No Limit",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "05 - Ante Up",
+          "label": "05 - Ante Up",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_robo_branch_sleightOfHand_3",
+      "group": "Luck of the Draw branch",
+      "group_def_name": "ProgressGroup_Robodealer",
+      "classes": [
+        "Char_RoboDealer"
+      ],
+      "nodes": [
+        {
+          "name": "25 - Kill Button",
+          "label": "25 - Kill Button",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "26 - Payout",
+          "label": "26 - Payout",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "27 - Boom or Bust",
+          "label": "27 - Boom or Bust",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "28 - Tender Hearts",
+          "label": "28 - Tender Hearts",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "29 - Card sharp",
+          "label": "29 - Card sharp",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "30 - Hot Streak",
+          "label": "30 - Hot Streak",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "progress_robo_mods",
+      "group": "mods augments",
+      "group_def_name": "ProgressGroup_Robodealer",
+      "classes": [
+        "Char_RoboDealer"
+      ],
+      "nodes": [
+        {
+          "name": "Augment_1",
+          "label": "Augment 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_2",
+          "label": "Augment 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_3",
+          "label": "Augment 3",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_4",
+          "label": "Augment 4",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_5",
+          "label": "Augment 5",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_1",
+          "label": "Capstone 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_2",
+          "label": "Capstone 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_3",
+          "label": "Capstone 3",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "progress_robo_mods_cleromancy",
+      "group": "cleromancy augments",
+      "group_def_name": "ProgressGroup_Robodealer",
+      "classes": [
+        "Char_RoboDealer"
+      ],
+      "nodes": [
+        {
+          "name": "Augment_1",
+          "label": "Augment 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_2",
+          "label": "Augment 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_3",
+          "label": "Augment 3",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_4",
+          "label": "Augment 4",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_5",
+          "label": "Augment 5",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_1",
+          "label": "Capstone 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_2",
+          "label": "Capstone 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_3",
+          "label": "Capstone 3",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "progress_robo_mods_crossFire",
+      "group": "crossFire augments",
+      "group_def_name": "ProgressGroup_Robodealer",
+      "classes": [
+        "Char_RoboDealer"
+      ],
+      "nodes": [
+        {
+          "name": "Augment_1",
+          "label": "Augment 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_2",
+          "label": "Augment 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_3",
+          "label": "Augment 3",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_4",
+          "label": "Augment 4",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment_5",
+          "label": "Augment 5",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_1",
+          "label": "Capstone 1",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_2",
+          "label": "Capstone 2",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Capstone_3",
+          "label": "Capstone 3",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "progress_robo_mods_sleightOfHand",
+      "group": "sleightOfHand augments",
+      "group_def_name": "ProgressGroup_Robodealer",
+      "classes": [
+        "Char_RoboDealer"
+      ],
+      "nodes": [
+        {
+          "name": "Augment1 - Bolt",
+          "label": "Augment1 - Bolt",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 2 - Acid Spray",
+          "label": "Augment 2 - Acid Spray",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 3 - Radiation Black Hole",
+          "label": "Augment 3 - Radiation Black Hole",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 4 - Vampiric Touch",
+          "label": "Augment 4 - Vampiric Touch",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 5 - Color Spray",
+          "label": "Augment 5 - Color Spray",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 6 - Cryo Shards",
+          "label": "Augment 6 - Cryo Shards",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 7 - Homing Nuke",
+          "label": "Augment 7 - Homing Nuke",
+          "kind": "toggle",
+          "max": 1
+        },
+        {
+          "name": "Augment 8 - Ball of Fire and Lightning",
+          "label": "Augment 8 - Ball of Fire and Lightning",
+          "kind": "toggle",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_robo_trunk_cleromancy",
+      "group": "Roll the Bones trunk",
+      "group_def_name": "ProgressGroup_Robodealer",
+      "classes": [
+        "Char_RoboDealer"
+      ],
+      "nodes": [
+        {
+          "name": "58 - Luck Be a Robot",
+          "label": "58 - Luck Be a Robot",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "59 - Sweet Roll",
+          "label": "59 - Sweet Roll",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "60 - Charm Bracelet",
+          "label": "60 - Charm Bracelet",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "61 - O Fortuna",
+          "label": "61 - O Fortuna",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "62 - Red Moon Rising",
+          "label": "62 - Red Moon Rising",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "63 - Ready to Roll",
+          "label": "63 - Ready to Roll",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "64 - Riding High",
+          "label": "64 - Riding High",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "65 - Bonemeal Ticket",
+          "label": "65 - Bonemeal Ticket",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Devil's Tines - CL",
+          "label": "Devil's Tines - CL",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "75 - Before She Knows You're Dead",
+          "label": "75 - Before She Knows You're Dead",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "67 - Luckless",
+          "label": "67 - Luckless",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_robo_trunk_crossFire",
+      "group": "Chaos Walking trunk",
+      "group_def_name": "ProgressGroup_Robodealer",
+      "classes": [
+        "Char_RoboDealer"
+      ],
+      "nodes": [
+        {
+          "name": "31 - Unchained",
+          "label": "31 - Unchained",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "32 - Huckleberry",
+          "label": "32 - Huckleberry",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "33 - The Determinator",
+          "label": "33 - The Determinator",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "34 - Hard Boiled",
+          "label": "34 - Hard Boiled",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "36 - Shootist",
+          "label": "36 - Shootist",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "37 - Stand and Bleed",
+          "label": "37 - Stand and Bleed",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "35 - Hot Hand",
+          "label": "35 - Hot Hand",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "39 - Trick Shot",
+          "label": "39 - Trick Shot",
+          "kind": "rank",
+          "max": 3
+        },
+        {
+          "name": "Devil's Tine - CR",
+          "label": "Devil's Tine - CR",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "40 - Ride to Ruin",
+          "label": "40 - Ride to Ruin",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "38 - Blur of Fingers and Brass",
+          "label": "38 - Blur of Fingers and Brass",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_robo_trunk_sleightOfHand",
+      "group": "Luck of the Draw trunk",
+      "group_def_name": "ProgressGroup_Robodealer",
+      "classes": [
+        "Char_RoboDealer"
+      ],
+      "nodes": [
+        {
+          "name": "01 - Table Flip",
+          "label": "01 - Table Flip",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "02 - Insurance",
+          "label": "02 - Insurance",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "03 - Splash the Pot",
+          "label": "03 - Splash the Pot",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "04 - Alchemy",
+          "label": "04 - Alchemy",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "24 - Go For Broke",
+          "label": "24 - Go For Broke",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "06 - Sounds of Rain",
+          "label": "06 - Sounds of Rain",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "07 - Trick-Taker",
+          "label": "07 - Trick-Taker",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "09 - Late Scratch",
+          "label": "09 - Late Scratch",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "Devil's Tines - SoH",
+          "label": "Devil's Tines - SoH",
+          "kind": "rank",
+          "max": 1
+        },
+        {
+          "name": "11 - Double-Down",
+          "label": "11 - Double-Down",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "12 - Wretched Shadows",
+          "label": "12 - Wretched Shadows",
+          "kind": "rank",
+          "max": 1
+        }
+      ]
+    },
+    {
+      "name": "Progress_Maurice_Saurian_Hide",
+      "group": "Maurice Saurian Hide",
+      "group_def_name": "ProgressGroup_Maurice",
+      "classes": [
+        "char_maurice"
+      ],
+      "nodes": [
+        {
+          "name": "Cold Blood",
+          "label": "Cold Blood",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Recovery Reflex",
+          "label": "Recovery Reflex",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Recovery Training",
+          "label": "Recovery Training",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Shed Skin",
+          "label": "Shed Skin",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Stubborn Lizard",
+          "label": "Stubborn Lizard",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Tail Whip",
+          "label": "Tail Whip",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Thick Scales",
+          "label": "Thick Scales",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    },
+    {
+      "name": "Progress_Maurice_Sharp_Dealer",
+      "group": "Maurice Sharp Dealer",
+      "group_def_name": "ProgressGroup_Maurice",
+      "classes": [
+        "char_maurice"
+      ],
+      "nodes": [
+        {
+          "name": "Keen Eye",
+          "label": "Keen Eye",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Piercing Gaze",
+          "label": "Piercing Gaze",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Precision Focus",
+          "label": "Precision Focus",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Precision Instinct",
+          "label": "Precision Instinct",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Precision Prowess",
+          "label": "Precision Prowess",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Precision Reflex",
+          "label": "Precision Reflex",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Precision Resolve",
+          "label": "Precision Resolve",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Precision Training",
+          "label": "Precision Training",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Predator",
+          "label": "Predator",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Razor Teeth",
+          "label": "Razor Teeth",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Stalker Instinct",
+          "label": "Stalker Instinct",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Stalker Training",
+          "label": "Stalker Training",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Throat-Tearing Farewell",
+          "label": "Throat-Tearing Farewell",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Toxin Instinct",
+          "label": "Toxin Instinct",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Toxin Prowess",
+          "label": "Toxin Prowess",
+          "kind": "rank",
+          "max": 5
+        },
+        {
+          "name": "Venom Gland",
+          "label": "Venom Gland",
+          "kind": "rank",
+          "max": 5
+        }
+      ]
+    }
+  ]
+}

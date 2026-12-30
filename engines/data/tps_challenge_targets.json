@@ -1,0 +1,542 @@
+{
+ "1571": [
+  "GD_Challenges.GeneralCombat.General_RoundsFired",
+  75000
+ ],
+ "1580": [
+  "GD_Challenges.Loot.Loot_PickUpWeapons",
+  750
+ ],
+ "1583": [
+  "GD_Challenges.Weapons.Pistol_Kills",
+  2000
+ ],
+ "1584": [
+  "GD_Challenges.Weapons.Shotgun_Kills",
+  2000
+ ],
+ "1585": [
+  "GD_Challenges.Weapons.SMG_Kills",
+  2000
+ ],
+ "1586": [
+  "GD_Challenges.Weapons.SniperRifle_Kills",
+  5000
+ ],
+ "1587": [
+  "GD_Challenges.Weapons.AssaultRifle_Kills",
+  2000
+ ],
+ "1589": [
+  "GD_Challenges.Grenades.Grenade_Kills",
+  750
+ ],
+ "1590": [
+  "GD_Challenges.Vehicles.Vehicles_KillByRamming",
+  200
+ ],
+ "1591": [
+  "GD_Challenges.Vehicles.Vehicles_KillsWithVehicleWeapon",
+  750
+ ],
+ "1592": [
+  "GD_Challenges.elemental.Elemental_KillEnemiesCorrosive",
+  1000
+ ],
+ "1595": [
+  "GD_Challenges.elemental.Elemental_KillEnemiesExplosive",
+  1000
+ ],
+ "1596": [
+  "GD_Challenges.GeneralCombat.Kills_FromCrits",
+  1500
+ ],
+ "1600": [
+  "GD_Challenges.Melee.Melee_Kills",
+  2000
+ ],
+ "1609": [
+  "GD_Challenges.Dueling.DuelsWon_HatersGonnaHate",
+  50
+ ],
+ "1613": [
+  "GD_Challenges.Weapons.Pistol_CriticalHits",
+  2000
+ ],
+ "1614": [
+  "GD_Challenges.Weapons.Shotgun_CriticalHits",
+  5000
+ ],
+ "1615": [
+  "GD_Challenges.Weapons.SMG_CriticalHits",
+  2000
+ ],
+ "1616": [
+  "GD_Challenges.Weapons.Sniper_CriticalHits",
+  2000
+ ],
+ "1617": [
+  "GD_Challenges.Weapons.AssaultRifle_CriticalHits",
+  2000
+ ],
+ "1619": [
+  "GD_Challenges.Loot.Loot_OpenChests",
+  300
+ ],
+ "1620": [
+  "GD_Challenges.Loot.Loot_OpenLootables",
+  3000
+ ],
+ "1628": [
+  "GD_Challenges.Economy.Economy_SellItems",
+  2000
+ ],
+ "1648": [
+  "GD_Challenges.Miscellaneous.Misc_CompleteChallenges",
+  200
+ ],
+ "1652": [
+  "GD_Challenges.GeneralCombat.Player_KillsWithActionSkill",
+  1500
+ ],
+ "1712": [
+  "GD_Challenges.Weapons.Launcher_Kills",
+  500
+ ],
+ "1727": [
+  "GD_Marigold_Challenges.Enemies.Enemies_KillInsecuityForces",
+  200
+ ],
+ "1728": [
+  "GD_Marigold_Challenges.Enemies.Enemies_KillCorruptions",
+  300
+ ],
+ "1730": [
+  "GD_Marigold_Challenges.Loot.Loot_PickupGlitchedItems",
+  15
+ ],
+ "1731": [
+  "GD_Marigold_Challenges.Loot.Loot_OpenGlitchedChests",
+  12
+ ],
+ "1733": [
+  "GD_Marigold_Challenges.Enemies.Enemies_KillsFromBitBombs",
+  120
+ ],
+ "1747": [
+  "GD_Challenges.Weapons.AssaultRifle_KillsCrouched",
+  3200
+ ],
+ "1748": [
+  "GD_Challenges.Weapons.SniperRifle_KillsFromHip",
+  200
+ ],
+ "1750": [
+  "GD_Challenges.Weapons.Pistol_KillsQuickshot",
+  750
+ ],
+ "1753": [
+  "GD_Challenges.Miscellaneous.Missions_OptionalObjectivesCompleted",
+  30
+ ],
+ "1754": [
+  "GD_Challenges.Miscellaneous.Missions_SideMissionsCompleted",
+  125
+ ],
+ "1755": [
+  "GD_Challenges.Economy.Trade_ItemsWithPlayers",
+  50
+ ],
+ "1756": [
+  "GD_Challenges.Weapons.Shotgun_KillsPointBlank",
+  750
+ ],
+ "1757": [
+  "GD_Challenges.Weapons.Shotgun_KillsLongRange",
+  300
+ ],
+ "1758": [
+  "GD_Challenges.Weapons.Launcher_KillsLongRange",
+  2000
+ ],
+ "1760": [
+  "GD_Challenges.Economy.Economy_BuyItemsWithMoonstone",
+  500
+ ],
+ "1771": [
+  "GD_Challenges.Weapons.Pistol_SecondWinds",
+  50
+ ],
+ "1772": [
+  "GD_Challenges.Weapons.Shotgun_SecondWinds",
+  50
+ ],
+ "1773": [
+  "GD_Challenges.Weapons.SMG_SecondWinds",
+  50
+ ],
+ "1774": [
+  "GD_Challenges.Weapons.Sniper_SecondWinds",
+  50
+ ],
+ "1775": [
+  "GD_Challenges.Weapons.AssaultRifle_SecondWinds",
+  75
+ ],
+ "1778": [
+  "GD_Challenges.Weapons.Launcher_SecondWinds",
+  50
+ ],
+ "1783": [
+  "GD_Challenges.Player.Player_SecondWindFromCorrosive",
+  50
+ ],
+ "1784": [
+  "GD_Challenges.Player.Player_SecondWindFromFire",
+  50
+ ],
+ "1785": [
+  "GD_Challenges.Player.Player_SecondWindFromShock",
+  50
+ ],
+ "1791": [
+  "GD_Challenges.Weapons.Pistol_CriticalHitKills",
+  300
+ ],
+ "1792": [
+  "GD_Challenges.Weapons.Shotgun_CriticalHitKills",
+  500
+ ],
+ "1793": [
+  "GD_Challenges.Weapons.SMG_CriticalHitKills",
+  300
+ ],
+ "1794": [
+  "GD_Challenges.Weapons.Sniper_CriticalHitKills",
+  300
+ ],
+ "1795": [
+  "GD_Challenges.Weapons.AssaultRifle_CriticalHitKills",
+  300
+ ],
+ "1808": [
+  "GD_Challenges.Economy.Economy_MoneySaved",
+  3000000
+ ],
+ "1809": [
+  "GD_Challenges.Economy.General_MoneyFromCashDrops",
+  1000000
+ ],
+ "1810": [
+  "GD_Challenges.Economy.Economy_PurchaseItemsOfTheDay",
+  50
+ ],
+ "1815": [
+  "GD_Challenges.Player.Player_SecondWind",
+  300
+ ],
+ "1816": [
+  "GD_Challenges.Player.Player_SecondWindFromBadass",
+  50
+ ],
+ "1818": [
+  "GD_Challenges.Player.Player_CoopRevivesOfFriends",
+  200
+ ],
+ "1819": [
+  "GD_Challenges.Weapons.Launcher_KillsDirectHit",
+  200
+ ],
+ "1820": [
+  "GD_Challenges.Weapons.Launcher_KillsSplashDamage",
+  200
+ ],
+ "1821": [
+  "GD_Challenges.Weapons.Launcher_KillsFullShieldEnemy",
+  125
+ ],
+ "1822": [
+  "GD_Challenges.Weapons.SniperRifle_KillsFullShieldEnemy",
+  125
+ ],
+ "1823": [
+  "GD_Challenges.elemental.Elemental_SetEnemiesOnFire",
+  2000
+ ],
+ "1827": [
+  "GD_Challenges.elemental.Elemental_DealFireDOTDamage",
+  1000000
+ ],
+ "1828": [
+  "GD_Challenges.elemental.Elemental_DealCorrosiveDOTDamage",
+  1000000
+ ],
+ "1829": [
+  "GD_Challenges.elemental.Elemental_DealShockDOTDamage",
+  1000000
+ ],
+ "1831": [
+  "GD_Challenges.Weapons.SniperRifle_KillsUnaware",
+  200
+ ],
+ "1833": [
+  "GD_Challenges.Grenades.Grenade_KillsAoEoTType",
+  500
+ ],
+ "1834": [
+  "GD_Challenges.Grenades.Grenade_KillsBouncing",
+  300
+ ],
+ "1835": [
+  "GD_Challenges.Grenades.Grenade_KillsMirvType",
+  300
+ ],
+ "1836": [
+  "GD_Challenges.Grenades.Grenade_KillsSingularityType",
+  300
+ ],
+ "1839": [
+  "GD_Challenges.Shields.Shields_KillsNova",
+  200
+ ],
+ "1840": [
+  "GD_Challenges.Shields.Shields_KillsRoid",
+  200
+ ],
+ "1841": [
+  "GD_Challenges.Shields.Shields_KillsSpikes",
+  200
+ ],
+ "1842": [
+  "GD_Challenges.Shields.Shields_KillsImpact",
+  200
+ ],
+ "1843": [
+  "GD_Challenges.Melee.Melee_KillsBladed",
+  1000
+ ],
+ "1848": [
+  "GD_Challenges.Pickups.Inventory_PickupWhiteItems",
+  600
+ ],
+ "1849": [
+  "GD_Challenges.Pickups.Inventory_PickupGreenItems",
+  500
+ ],
+ "1850": [
+  "GD_Challenges.Pickups.Inventory_PickupBlueItems",
+  100
+ ],
+ "1851": [
+  "GD_Challenges.Pickups.Inventory_PickupPurpleItems",
+  75
+ ],
+ "1852": [
+  "GD_Challenges.Pickups.Inventory_PickupOrangeItems",
+  15
+ ],
+ "1858": [
+  "GD_Challenges.GeneralCombat.Tediore_KillWithReload",
+  150
+ ],
+ "1859": [
+  "GD_Challenges.GeneralCombat.Tediore_DamageFromReloads",
+  1000000
+ ],
+ "1862": [
+  "GD_Challenges.GeneralCombat.Barrels_KillEnemies",
+  200
+ ],
+ "1865": [
+  "GD_Challenges.GeneralCombat.Kills_AtDay",
+  7500
+ ],
+ "1866": [
+  "GD_Challenges.GeneralCombat.Kills_AtNight",
+  1500
+ ],
+ "1867": [
+  "GD_Challenges.Player.Player_PointsHealed",
+  5000000
+ ],
+ "1868": [
+  "GD_Challenges.Grenades.Grenade_KillsTransfusionType",
+  300
+ ],
+ "1870": [
+  "GD_Challenges.Vehicles.Vehicles_KillByPowerSlide",
+  50
+ ],
+ "1872": [
+  "GD_Challenges.Vehicles.Vehicles_VehicleKillsVehicle",
+  75
+ ],
+ "1880": [
+  "GD_Challenges.Shields.Shields_AbsorbAmmo",
+  1000
+ ],
+ "1974": [
+  "GD_Challenges.Enemies.Enemies_KillTorks",
+  1000
+ ],
+ "1977": [
+  "GD_Challenges.elemental.Elemental_DealIceDOTDamage",
+  1000000
+ ],
+ "1981": [
+  "GD_Challenges.Weapons.Laser_Kills",
+  2000
+ ],
+ "1982": [
+  "GD_Challenges.Weapons.Laser_CriticalHits",
+  2000
+ ],
+ "1983": [
+  "GD_Challenges.Weapons.Laser_SecondWinds",
+  50
+ ],
+ "1984": [
+  "GD_Challenges.Weapons.Laser_CriticalHitKills",
+  300
+ ],
+ "1988": [
+  "GD_Challenges.Enemies.Enemies_KillShugguraths",
+  750
+ ],
+ "1989": [
+  "GD_Challenges.Enemies.Enemies_KillRathyds",
+  750
+ ],
+ "2027": [
+  "GD_Challenges.Enemies.Enemies_KillDahlInfantry",
+  2000
+ ],
+ "2028": [
+  "GD_Challenges.Enemies.Enemies_KillDahlFlyers",
+  20
+ ],
+ "2029": [
+  "GD_Challenges.Enemies.Enemies_KillDahlSuits",
+  300
+ ],
+ "2030": [
+  "GD_Challenges.Enemies.Enemies_KillHyperionInfantry",
+  500
+ ],
+ "2031": [
+  "GD_Challenges.Enemies.Enemies_KillGuardians",
+  250
+ ],
+ "2032": [
+  "GD_Challenges.Enemies.Enemies_KillKraggons",
+  750
+ ],
+ "2033": [
+  "GD_Challenges.Enemies.Enemies_KillScavs",
+  5000
+ ],
+ "2034": [
+  "GD_Challenges.Enemies.Enemies_KillKraggonBadasses",
+  25
+ ],
+ "2035": [
+  "GD_Challenges.Enemies.Enemies_KillDahlBadasses",
+  50
+ ],
+ "2036": [
+  "GD_Challenges.Enemies.Enemies_KillScavSpacemen",
+  750
+ ],
+ "2037": [
+  "GD_Challenges.Enemies.Enemies_KillScavFlyers",
+  20
+ ],
+ "2038": [
+  "GD_Challenges.Enemies.Enemies_KillScavBadasses",
+  250
+ ],
+ "2039": [
+  "GD_Challenges.Enemies.Enemies_KillLunarLooters",
+  12
+ ],
+ "2041": [
+  "GD_Challenges.Enemies.Enemies_KillTorkBadasses",
+  50
+ ],
+ "2043": [
+  "GD_Challenges.Enemies.Enemies_KillGuardianBosses",
+  10
+ ],
+ "2044": [
+  "GD_Challenges.Vehicles.Vehicles_KillByPancaking",
+  50
+ ],
+ "2045": [
+  "GD_Challenges.Weapons.Laser_FlyingKills",
+  750
+ ],
+ "2046": [
+  "GD_Challenges.GeneralCombat.Break_Masks",
+  1000
+ ],
+ "2047": [
+  "GD_Challenges.GeneralCombat.Kills_Asphyxiation",
+  750
+ ],
+ "2049": [
+  "GD_Challenges.GeneralCombat.Shatter_With_Weapons",
+  1000
+ ],
+ "2050": [
+  "GD_Challenges.GeneralCombat.Shatter_With_Falling",
+  200
+ ],
+ "2051": [
+  "GD_Challenges.LowGravity.LowGravity_KillsWhileAirborne",
+  5000
+ ],
+ "2052": [
+  "GD_Challenges.LowGravity.LowGravity_CriticalsWhileAirborne",
+  3000
+ ],
+ "2053": [
+  "GD_Challenges.LowGravity.LowGravity_MeleeWhileAirborne",
+  200000
+ ],
+ "2054": [
+  "GD_Challenges.LowGravity.LowGravity_SlamDamage",
+  2500000
+ ],
+ "2055": [
+  "GD_Challenges.LowGravity.LowGravity_KillsWithSlam",
+  200
+ ],
+ "2057": [
+  "GD_Challenges.Player.Player_SecondWindFromShatter",
+  50
+ ],
+ "2058": [
+  "GD_Challenges.Grinder.Grinder_StandardGrind",
+  25000
+ ],
+ "2059": [
+  "GD_Challenges.Grinder.Grinder_MoonstoneGrind",
+  750
+ ],
+ "2060": [
+  "GD_Challenges.Grinder.Grinder_GrinderRecipes",
+  34
+ ],
+ "2061": [
+  "GD_Challenges.Grinder.Grinder_MoonstoneAttachments",
+  200
+ ],
+ "2093": [
+  "GD_Challenges.LowGravity.LowGravity_DoubleJump",
+  5000
+ ],
+ "2257": [
+  "GD_Challenges.Co_LevelChallenges.InnerCore_AintNobodyGotTime",
+  100
+ ]
+}

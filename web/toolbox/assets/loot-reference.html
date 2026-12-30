@@ -1,0 +1,3405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="dark"/>
+  <meta name="description" content="Borderlands 4 loot reference: boss drop rates, shiny phosphenes, pearlescents, weapon skins, gear rarities, and part stats (underbarrels, barrels, mags)."/>
+  <meta name="robots" content="index,follow"/>
+  <link rel="canonical" href="https://scooterstoolbox.com/assets/loot-reference.html"/>
+  <title>Borderlands 4 Loot Reference — Drops, Gear &amp; Parts</title>
+  <link href="./favicon.svg" rel="icon" type="image/svg+xml"/>
+  <link href="./favicon.ico" rel="icon" sizes="any" type="image/x-icon"/>
+  <link href="./favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+  <link href="./favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+  <link href="./apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg-base: #071018;
+      --bg-panel: rgba(8, 16, 28, 0.78);
+      --text: #e8eef6;
+      --muted: #8fa3b8;
+      --accent: #00e5f0;
+      --accent-dim: rgba(0, 229, 240, 0.78);
+      --border: rgba(255, 255, 255, 0.07);
+      --panel-border: rgba(0, 229, 240, 0.22);
+      --row-hover: rgba(0, 229, 240, 0.055);
+      --name: #f5f8fc;
+      --type: #8fd9b0;
+      --code-itemid: #efc07a;
+      --code-serial: #8fe0c8;
+      --code-skin: #f0b48a;
+      --code-camo: #e3a8d0;
+      --code-pool: #9dc2ec;
+      --code-meta: #b8b0e0;
+      --code-actor: #ffbe78;
+      --label: #a3b4c7;
+      --phos: #ffd48a;
+      --pearl: #d9b4f5;
+      --world: #ffc089;
+      --font-display: "Syne", "Outfit", sans-serif;
+      --font-ui: "Outfit", "Segoe UI", sans-serif;
+      --font-code: "IBM Plex Mono", "Cascadia Mono", Consolas, monospace;
+      --radius: 12px;
+      --control-h: 44px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-ui);
+      color: var(--text);
+      min-height: 100vh;
+      background:
+        radial-gradient(1200px 520px at 8% -10%, rgba(0, 200, 220, 0.16), transparent 55%),
+        radial-gradient(900px 480px at 92% 0%, rgba(255, 150, 60, 0.08), transparent 50%),
+        linear-gradient(180deg, #08131f 0%, #071018 42%, #050c14 100%);
+      background-attachment: fixed;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.035;
+      background-image: linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse at 50% 20%, #000 20%, transparent 75%);
+      z-index: 0;
+    }
+    header, main, #toast { position: relative; z-index: 1; }
+    header {
+      padding: clamp(18px, 3vw, 28px) clamp(16px, 3vw, 28px) 0;
+      border-bottom: 0;
+      background: transparent;
+    }
+    .brand-mark {
+      display: block;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(1.55rem, 3.4vw, 2.15rem);
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      color: var(--name);
+      margin: 0 0 4px;
+    }
+    .brand-mark span { color: var(--accent); }
+    h1 {
+      margin: 0 0 8px;
+      font-family: var(--font-display);
+      font-size: clamp(1.05rem, 2vw, 1.28rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--phos);
+    }
+    .sub { color: var(--muted); font-size: 0.95rem; line-height: 1.45; max-width: 46rem; }
+    .sub--stats {
+      margin-top: 8px;
+      font-size: 0.82rem;
+      font-family: var(--font-code);
+      letter-spacing: 0.01em;
+      color: #9eb4c8;
+      max-width: 52rem;
+    }
+    .sub--stats:empty { display: none; }
+    .filters input[type="checkbox"] { accent-color: var(--accent); width: 15px; height: 15px; }
+    main { padding: 12px clamp(16px, 3vw, 28px) 56px; max-width: 1280px; margin: 0 auto; }
+    .shell {
+      animation: lootIn 0.55s var(--ease) both;
+    }
+    @keyframes lootIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: none; }
+    }
+    .controls {
+      position: sticky;
+      top: 0;
+      z-index: 8;
+      margin: 0 0 18px;
+      padding: 12px 0 10px;
+      background: linear-gradient(180deg, rgba(7, 16, 24, 0.96) 0%, rgba(7, 16, 24, 0.88) 70%, rgba(7, 16, 24, 0));
+      backdrop-filter: blur(10px);
+    }
+    .tabs {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .tabs__group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .tabs__label {
+      flex: 0 0 auto;
+      min-width: 4.5rem;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .tabs button {
+      background: rgba(8, 18, 30, 0.7);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 8px 14px;
+      cursor: pointer;
+      font-family: var(--font-ui);
+      font-size: 0.88rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: border-color 0.2s var(--ease), color 0.2s var(--ease), background 0.2s var(--ease), transform 0.2s var(--ease);
+    }
+    .tabs button:hover {
+      border-color: rgba(0, 229, 240, 0.35);
+      color: var(--accent-dim);
+      transform: translateY(-1px);
+    }
+    .tabs button.active {
+      border-color: rgba(0, 229, 240, 0.65);
+      color: #041018;
+      background: linear-gradient(135deg, #5af0ff 0%, #00d4e0 55%, #ffc56a 160%);
+      box-shadow: 0 6px 22px rgba(0, 200, 220, 0.22);
+      font-weight: 600;
+    }
+    .toolbar {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 10px 14px;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    @media (max-width: 720px) {
+      .toolbar { grid-template-columns: 1fr; }
+      .tabs__label { width: 100%; margin-bottom: -2px; }
+    }
+    input[type=search] {
+      width: 100%;
+      min-height: var(--control-h);
+      padding: 12px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(0, 229, 240, 0.28);
+      background: rgba(4, 10, 18, 0.92);
+      color: var(--text);
+      font-family: var(--font-ui);
+      font-size: 1rem;
+    }
+    input[type=search]:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(0, 229, 240, 0.14);
+    }
+    .toolbar-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 14px;
+      align-items: center;
+      justify-content: flex-end;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--panel-border);
+      border-radius: var(--radius);
+      background: var(--bg-panel);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
+      -webkit-overflow-scrolling: touch;
+    }
+    .table-wrap::before {
+      content: "Swipe sideways for more columns";
+      display: none;
+      padding: 8px 12px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+    }
+    @media (max-width: 900px) {
+      .table-wrap::before { display: block; }
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-width: 720px; }
+    th, td { border-bottom: 1px solid var(--border); padding: 12px 14px; text-align: left; vertical-align: top; }
+    th {
+      color: var(--accent-dim);
+      font-weight: 600;
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      position: sticky;
+      top: 0;
+      background: rgba(6, 14, 24, 0.97);
+      z-index: 1;
+      white-space: nowrap;
+    }
+    tbody tr { transition: background 0.15s var(--ease); }
+    tbody tr:hover { background: var(--row-hover); }
+    tbody tr:last-child td { border-bottom: 0; }
+    code {
+      font-family: var(--font-code);
+      font-size: 0.84em;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      line-height: 1.45;
+      color: var(--code-meta);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 4px;
+      padding: 1px 5px;
+      word-break: break-word;
+    }
+    code.copyable { cursor: pointer; }
+    code.copyable:hover { filter: brightness(1.12); border-color: rgba(255, 255, 255, 0.14); }
+    code.copied { outline: 1px solid rgba(0, 243, 255, 0.55); }
+    code.code--itemid { color: var(--code-itemid); background: rgba(240, 194, 122, 0.08); border-color: rgba(240, 194, 122, 0.18); }
+    code.code--serial { color: var(--code-serial); background: rgba(159, 232, 208, 0.07); border-color: rgba(159, 232, 208, 0.16); }
+    code.code--skin { color: var(--code-skin); background: rgba(242, 180, 138, 0.08); border-color: rgba(242, 180, 138, 0.16); }
+    code.code--camo { color: var(--code-camo); background: rgba(231, 168, 212, 0.08); border-color: rgba(231, 168, 212, 0.16); }
+    code.code--pool { color: var(--code-pool); background: rgba(158, 196, 239, 0.07); border-color: rgba(158, 196, 239, 0.16); }
+    code.code--meta { color: var(--code-meta); }
+    code.code--actor,
+    code.boss-spawn-actor { color: var(--code-actor); background: rgba(255, 190, 120, 0.08); border-color: rgba(255, 190, 120, 0.2); }
+    .txt-name { color: var(--name); font-weight: 700; }
+    .txt-type { color: var(--type); font-weight: 500; }
+    .txt-drops { color: var(--world); }
+    .gun-name { display: grid; gap: 4px; }
+    .gun-name strong { font-size: 0.95rem; color: var(--name); }
+    .gun-name .subtle,
+    .gun-name .txt-type { color: var(--type); font-size: 0.8rem; }
+    .drop-list .drop-gun-name {
+      display: inline-grid;
+      gap: 2px;
+      vertical-align: top;
+      max-width: min(100%, 420px);
+    }
+    .drop-list .drop-gun-name .boss-code-line { margin-top: 2px; }
+    .subtle { color: var(--muted); font-size: 0.8rem; }
+    .serial-block code.serial-full {
+      max-width: 420px;
+      display: inline-block;
+      color: var(--code-serial);
+      background: rgba(159, 232, 208, 0.07);
+      border-color: rgba(159, 232, 208, 0.16);
+    }
+    .serial-block .serial-pair {
+      display: grid;
+      gap: 4px;
+      margin-bottom: 6px;
+    }
+    .serial-block .serial-pair:last-child { margin-bottom: 0; }
+    .serial-block code.code--deser {
+      max-width: 460px;
+      display: inline-block;
+      white-space: pre-wrap;
+      word-break: break-word;
+      color: var(--code-actor);
+      background: rgba(255, 190, 120, 0.07);
+      border-color: rgba(255, 190, 120, 0.18);
+      font-size: 0.78rem;
+    }
+    .card {
+      background: transparent;
+      border: 0;
+      border-bottom: 1px solid var(--border);
+      border-radius: 0;
+      padding: 14px 4px 16px;
+      margin-bottom: 4px;
+      box-shadow: none;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--name);
+    }
+    .card h3 code { font-size: 0.78em; }
+    .drop-list strong,
+    .drop-list .txt-name { color: var(--name); }
+    .pill {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--muted);
+      font-size: 0.74rem;
+      font-weight: 500;
+      margin-right: 6px;
+    }
+    .pill--shiny { background: rgba(255, 200, 80, 0.18); color: var(--phos); }
+    .pill--phos { background: rgba(255, 200, 80, 0.18); color: var(--phos); }
+    .pill--pearl { background: rgba(220, 140, 255, 0.18); color: var(--pearl); }
+    .pill--leg { background: rgba(0, 243, 255, 0.12); color: var(--accent-dim); }
+    .pill--shield { background: rgba(120, 255, 180, 0.12); color: #9dffc8; }
+    .pill--gear { background: rgba(255, 255, 255, 0.06); color: #b6c0cc; }
+    .pill--common { background: rgba(180, 180, 180, 0.14); color: #c8cdd3; }
+    .pill--uncommon { background: rgba(80, 200, 120, 0.12); color: #9dffc8; }
+    .pill--rare { background: rgba(0, 243, 255, 0.1); color: var(--accent-dim); }
+    .pill--epic { background: rgba(180, 100, 255, 0.14); color: #d4b5ff; }
+    .pill--world { background: rgba(255, 160, 80, 0.14); color: var(--world); }
+    .pill--reward { background: rgba(255, 120, 180, 0.12); color: #ffb8da; }
+    .pill--vault { background: rgba(160, 200, 255, 0.14); color: #b8d4ff; }
+    .pill--yaml { background: rgba(180, 255, 200, 0.12); color: #b8ffd0; }
+    .pill--uvh { background: rgba(255, 220, 120, 0.14); color: #ffe4a8; }
+    .pill--chest { background: rgba(200, 170, 90, 0.14); color: #e8d4a0; }
+    .filter-select {
+      padding: 8px 12px;
+      min-height: 38px;
+      border-radius: 10px;
+      border: 1px solid var(--panel-border);
+      background: rgba(4, 10, 18, 0.95);
+      color: var(--text);
+      font-family: var(--font-ui);
+      font-size: 0.88rem;
+      color-scheme: dark;
+    }
+    .filter-select option {
+      background: #030810;
+      color: var(--text);
+    }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 14px;
+      align-items: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: var(--radius);
+      background: rgba(6, 14, 24, 0.55);
+    }
+    .filters label {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+    .filters.hidden { display: none; }
+    .drop-list { margin: 8px 0 0 0; padding: 0; list-style: none; }
+    .drop-list li { padding: 6px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.06); display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }
+    .drop-list li:last-child { border-bottom: 0; }
+    .meta-grid { display: grid; gap: 4px; margin-bottom: 8px; font-size: 0.85rem; color: var(--muted); }
+    .hidden { display: none; }
+    .note { color: var(--muted); font-size: 0.9rem; line-height: 1.55; margin-bottom: 14px; max-width: 46rem; }
+    .header-bar {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      gap: 14px 18px;
+      align-items: start;
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(0, 229, 240, 0.14);
+    }
+    @media (max-width: 820px) {
+      .header-bar { grid-template-columns: auto 1fr; }
+      .header-actions { grid-column: 1 / -1; }
+    }
+    .header-icon {
+      flex-shrink: 0;
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      box-shadow: 0 0 0 1px rgba(0, 229, 240, 0.25), 0 10px 28px rgba(0, 0, 0, 0.35);
+    }
+    .header-main { min-width: 0; }
+    .header-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: flex-end; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 9px 14px;
+      min-height: 38px;
+      border-radius: 999px;
+      border: 1px solid rgba(0, 229, 240, 0.35);
+      background: rgba(8, 18, 30, 0.75);
+      color: var(--text);
+      font-family: var(--font-ui);
+      font-size: 0.86rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: border-color 0.2s var(--ease), background 0.2s var(--ease), transform 0.2s var(--ease);
+    }
+    .btn:hover {
+      border-color: rgba(255, 205, 120, 0.55);
+      background: rgba(0, 229, 240, 0.08);
+      transform: translateY(-1px);
+    }
+    .btn--primary {
+      border-color: rgba(0, 229, 240, 0.55);
+      background: linear-gradient(135deg, rgba(0, 229, 240, 0.18), rgba(255, 180, 80, 0.12));
+      color: var(--name);
+    }
+    .copyable { cursor: copy; transition: filter 0.15s, border-color 0.15s, outline-color 0.15s; }
+    .copyable:hover { filter: brightness(1.1); }
+    .copyable.copied { outline: 1px solid rgba(159, 232, 208, 0.55); }
+    .comp-stack { display: grid; gap: 4px; }
+    .serial-block { display: grid; gap: 6px; max-width: 280px; }
+    .serial-block code { word-break: break-all; line-height: 1.35; }
+    .serial-toggle { background: none; border: 0; color: var(--accent); font-size: 0.78rem; padding: 0; cursor: pointer; }
+    .result-count {
+      color: var(--muted);
+      font-size: 0.85rem;
+      white-space: nowrap;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--border);
+    }
+    .tech-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 0.86rem;
+      cursor: pointer;
+      user-select: none;
+    }
+    .tech-toggle input { accent-color: var(--accent); }
+    #toast {
+      position: fixed; bottom: 20px; right: 20px; z-index: 20;
+      background: rgba(8, 18, 28, 0.96);
+      border: 1px solid rgba(0, 229, 240, 0.4);
+      color: var(--text);
+      padding: 12px 16px;
+      border-radius: 12px;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.45);
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.25s var(--ease), transform 0.25s var(--ease);
+      pointer-events: none;
+      font-size: 0.9rem;
+    }
+    .section-head { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: baseline; margin: 8px 0 12px; }
+    .section-head h2 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .section-head .section-stat { color: var(--muted); font-size: 0.85rem; }
+    .section-head--pearl h2 { color: var(--pearl); }
+    .section-head--phos h2 { color: var(--phos); }
+    .section-head--pooldef h2 { color: var(--world); }
+    .section-head--catalog h2 { color: #c8cdd3; }
+    .section-head--mob h2 { color: var(--world); }
+    .hint-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+    .hint-list li { font-size: 0.82rem; color: var(--muted); }
+    .pill--pooldef { background: rgba(255, 160, 80, 0.14); color: var(--world); }
+    .pill--catalog { background: rgba(180, 180, 180, 0.12); color: #c8cdd3; }
+    .loot-ref-icon { vertical-align: -4px; margin-right: 6px; border-radius: 3px; object-fit: contain; flex-shrink: 0; }
+    .loot-ref-icon-filter-wrap { display: inline-flex; align-items: center; vertical-align: middle; margin-right: 6px; line-height: 0; }
+    .loot-ref-icon-filter-wrap .loot-ref-icon { margin-right: 0; }
+    .icon-pill { display: inline-flex; align-items: center; gap: 5px; }
+    .drop-pct {
+      display: inline-block; padding: 1px 7px; border-radius: 999px;
+      background: rgba(0, 243, 255, 0.12); color: var(--accent-dim); font-size: 0.78rem; font-weight: 600;
+      white-space: nowrap;
+    }
+    .drop-pct--slot { background: rgba(120, 255, 180, 0.1); color: #9dffc8; font-weight: 500; }
+    .drop-list li .drop-pct { margin-left: auto; }
+    .card-blurb { margin: 0 0 10px; color: var(--muted); font-size: 0.9rem; }
+    .drop-meta { width: 100%; margin-top: 2px; }
+    .tech-details { margin-top: 10px; font-size: 0.85rem; color: var(--muted); }
+    .tech-details summary { cursor: pointer; color: var(--accent); }
+    .card--actor h3 { font-size: 0.95rem; }
+    #toast.show { opacity: 1; transform: translateY(0); }
+    .accuracy-note {
+      background: linear-gradient(135deg, rgba(0, 229, 240, 0.08), rgba(255, 180, 80, 0.05));
+      border: 1px solid rgba(0, 229, 240, 0.2);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      max-width: 46rem;
+      font-size: 0.9rem;
+      line-height: 1.55;
+      color: #c8d4e0;
+    }
+    .accuracy-note strong { color: var(--phos); }
+    #panel-guns, #panel-pearls, #panel-enemies, #panel-all, #panel-skins,
+    #panel-tiers, #panel-gear, #panel-parts, #panel-rarities, #panel-chests, #panel-rewards {
+      animation: panelFade 0.35s var(--ease) both;
+    }
+    @keyframes panelFade {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: none; }
+    }
+    .gear-tier-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .gear-tier-bar button {
+      background: rgba(5, 12, 24, 0.65); color: var(--text); border: 1px solid var(--border);
+      border-radius: 999px; padding: 6px 12px; cursor: pointer; font-size: 0.82rem;
+    }
+    .gear-tier-bar button.active {
+      border-color: var(--accent); color: var(--accent); box-shadow: 0 0 12px rgba(0, 243, 255, 0.2);
+    }
+    .gear-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 12px;
+    }
+    .gear-card {
+      background: rgba(8, 16, 28, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-left: 3px solid rgba(0, 229, 240, 0.45);
+      border-radius: 10px;
+      padding: 14px 16px;
+      display: grid;
+      gap: 6px;
+      box-shadow: none;
+      transition: border-color 0.2s var(--ease), background 0.2s var(--ease);
+    }
+    .gear-card:hover {
+      background: rgba(0, 229, 240, 0.05);
+      border-color: rgba(0, 229, 240, 0.28);
+    }
+    .gear-card--legendary { border-color: rgba(0, 243, 255, 0.35); }
+    .gear-card--epic { border-color: rgba(180, 100, 255, 0.35); }
+    .gear-card--rare { border-color: rgba(0, 243, 255, 0.22); }
+    .gear-card--uncommon { border-color: rgba(80, 200, 120, 0.28); }
+    .gear-card--common { border-color: rgba(180, 180, 180, 0.22); }
+    .gear-card__head { display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; justify-content: space-between; }
+    .gear-card__name {
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin: 0;
+      color: var(--name);
+    }
+    .gear-card__meta { display: flex; flex-wrap: wrap; gap: 6px; }
+    .gear-card__row { font-size: 0.82rem; color: var(--label); line-height: 1.45; }
+    .gear-card__row strong { color: var(--label); font-weight: 600; margin-right: 4px; }
+    .gear-card__row .txt-type { color: var(--type); }
+    .gear-card__row .txt-drops { color: var(--world); }
+    .gear-card__phos { margin-top: 2px; }
+    .gear-card__serial {
+      font-family: var(--font-code); font-size: 0.78rem; word-break: break-all;
+    }
+    .gear-card__dmg {
+      margin-top: 4px; font-size: 0.95rem; font-weight: 700; color: #ffc98a;
+    }
+    .gear-card__stats {
+      margin: 6px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px;
+    }
+    .gear-card__stats li {
+      font-size: 0.75rem; color: var(--muted);
+      background: rgba(255,255,255,0.04); border: 1px solid var(--border);
+      border-radius: 999px; padding: 2px 8px;
+    }
+    .parts-slot-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .parts-slot-bar button {
+      background: rgba(5, 12, 24, 0.65); color: var(--text); border: 1px solid var(--border);
+      border-radius: 8px; padding: 6px 10px; cursor: pointer; font-size: 0.82rem;
+    }
+    .parts-slot-bar button.active {
+      border-color: var(--accent); color: var(--accent);
+      box-shadow: 0 0 12px rgba(0, 243, 255, 0.18);
+    }
+    .parts-top-strip {
+      display: grid; gap: 8px; margin: 0 0 14px;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    }
+    .parts-top-chip {
+      background: rgba(5, 12, 24, 0.75);
+      border: 1px solid rgba(255, 201, 138, 0.35);
+      border-radius: 10px; padding: 10px 12px;
+    }
+    .parts-top-chip__rank { font-size: 0.72rem; color: var(--muted); margin-bottom: 2px; }
+    .parts-top-chip__name { font-weight: 700; color: var(--name); font-size: 0.92rem; }
+    .parts-top-chip__part { font-size: 0.75rem; color: var(--type); margin-top: 2px; }
+    .parts-top-chip__dmg { color: #ffc98a; font-weight: 700; font-size: 0.88rem; margin-top: 4px; }
+    .parts-view-toggle { display: inline-flex; gap: 6px; margin-left: auto; }
+    .parts-view-toggle button {
+      background: rgba(5, 12, 24, 0.65); color: var(--text); border: 1px solid var(--border);
+      border-radius: 8px; padding: 5px 10px; cursor: pointer; font-size: 0.8rem;
+    }
+    .parts-view-toggle button.active {
+      border-color: var(--accent); color: var(--accent);
+    }
+    .parts-copy-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .parts-copy-btn {
+      background: rgba(0, 243, 255, 0.08); color: var(--accent);
+      border: 1px solid rgba(0, 243, 255, 0.28); border-radius: 6px;
+      padding: 4px 8px; font-size: 0.75rem; cursor: pointer;
+    }
+    .parts-copy-btn:hover { border-color: var(--accent); }
+    .gear-card__partname { font-size: 0.82rem; color: var(--type); margin-top: 2px; }
+    .gear-card__gamename { font-size: 0.78rem; color: var(--muted); margin-top: 1px; }
+    #partsTableWrap { margin-top: 8px; }
+    #partsTableWrap td, #partsTableWrap th { vertical-align: top; }
+    .parts-table-names { display: grid; gap: 2px; }
+    .parts-table-names .game { color: var(--name); font-weight: 600; }
+    .parts-table-names .part { color: var(--type); font-size: 0.82rem; }
+    .gear-card__serial {
+      font-size: 0.75rem;
+      word-break: break-all;
+      max-height: 3.2em;
+      overflow: hidden;
+    }
+    .boss-code-line {
+      font-size: 0.82rem;
+      color: var(--label);
+      margin: 4px 0 0;
+      line-height: 1.45;
+      word-break: break-word;
+    }
+    .boss-code-line code {
+      font-size: 0.78rem;
+    }
+    .skin-name-cell strong { display: inline; }
+    .skin-name-cell .boss-spawn-actor {
+      font-size: 0.78rem;
+      margin-left: 6px;
+      vertical-align: baseline;
+    }
+    .boss-spawn-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #ffe8ba;
+      background: rgba(255, 160, 60, 0.12);
+      padding: 2px 6px;
+      border-radius: 6px;
+      border: 1px solid rgba(255, 180, 100, 0.35);
+    }
+    .boss-ingame-name {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    body:not(.technical-on) .col-tech { display: none; }
+    body:not(.technical-on) .tech-only { display: none !important; }
+    .drop-scale-filters {
+      align-items: center;
+      gap: 12px 18px;
+      flex-wrap: wrap;
+    }
+    .drop-scale-filters label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+    }
+    .drop-scale-filters input[type="range"] {
+      width: 120px;
+      vertical-align: middle;
+    }
+    .drop-pct--scaled {
+      color: var(--accent, #00f3ff);
+      font-weight: 600;
+    }
+    .drop-pct--compare {
+      font-size: 0.85em;
+      color: var(--muted);
+      margin-left: 4px;
+    }
+    #panel-skins .skin-section-row td {
+      background: rgba(0, 243, 255, 0.08);
+      border-top: 1px solid rgba(0, 243, 255, 0.22);
+      border-bottom: 1px solid rgba(0, 243, 255, 0.12);
+      padding: 10px 12px;
+      font-weight: 600;
+      color: var(--accent-dim);
+      font-size: 0.9rem;
+      letter-spacing: 0.02em;
+    }
+    #panel-skins .skin-section-row:first-child td {
+      border-top: none;
+    }
+    #panel-skins .skin-section-count {
+      font-weight: 500;
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-left: 8px;
+    }
+    #panel-skins tbody tr:not(.skin-section-row):hover td {
+      background: rgba(0, 243, 255, 0.04);
+    }
+  </style>
+  <link href="./css/stx-section-borders.css" rel="stylesheet"/>
+</head>
+<body>
+  <header>
+    <div class="header-bar">
+      <img alt="Scooter's Toolbox" class="header-icon" height="56" src="./img/vault-hunters/scooter_halo.png" width="56" onerror="this.src='./favicon.ico'"/>
+      <div class="header-main">
+        <p class="brand-mark">Scooter's <span>Toolbox</span></p>
+        <h1>Loot Reference</h1>
+        <div class="sub">Find phosphenes, pearlescents, boss drops, cosmetics, and part stats — search first, open technical IDs only when you need them.</div>
+        <div class="sub sub--stats" id="meta"></div>
+      </div>
+      <div class="header-actions">
+        <a class="btn btn--primary" href="../index.html">Open save editor</a>
+        <a class="btn" href="./stx-save-yaml-full.html">Save / YAML</a>
+        <a class="btn" href="../legacy/legit-builder.html">Legit Builder</a>
+      </div>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="controls">
+      <div class="tabs" role="tablist" aria-label="Loot reference sections">
+        <div class="tabs__group">
+          <span class="tabs__label">Browse</span>
+          <button type="button" class="active" data-tab="guns">Phosphenes</button>
+          <button type="button" data-tab="pearls">Pearlescents</button>
+          <button type="button" data-tab="enemies">By boss</button>
+          <button type="button" data-tab="all">Drop rates</button>
+          <button type="button" data-tab="skins">Cosmetics</button>
+          <button type="button" data-tab="gear">Gear</button>
+          <button type="button" data-tab="parts">Parts</button>
+        </div>
+        <div class="tabs__group">
+          <span class="tabs__label">More</span>
+          <button type="button" data-tab="tiers">Mob loot</button>
+          <button type="button" data-tab="rarities" class="tech-only">Pool rarities</button>
+          <button type="button" data-tab="chests" class="tech-only">Chests &amp; world</button>
+          <button type="button" data-tab="rewards" class="tech-only">Mission rewards</button>
+        </div>
+      </div>
+      <div class="toolbar">
+        <input type="search" id="q" placeholder="Search gun, boss, part, or source…" autocomplete="off" aria-label="Search loot reference"/>
+        <div class="toolbar-meta">
+          <span class="result-count" id="resultCount"></span>
+          <label class="tech-toggle" title="Show internal game IDs, spawn actors, comps, and pool names">
+            <input type="checkbox" id="showTechnical"/> Technical IDs
+          </label>
+        </div>
+      </div>
+    </div>
+    <div class="filters" id="gunFilters">
+      <label><input type="checkbox" id="hasSerial"/> Has copy-paste serial</label>
+      <label><input type="checkbox" id="bossDropOnly"/> Boss drops only</label>
+    </div>
+    <div class="filters hidden" id="pearlFilters">
+      <label><input type="checkbox" id="hasSerialPearl"/> Has copy-paste serial</label>
+      <label><input type="checkbox" id="worldDropOnly"/> World-drop pearlescents only</label>
+      <label><input type="checkbox" id="pearlPhosOnly"/> Has phosphene only</label>
+      <label><input type="checkbox" id="pearlNoPhosOnly"/> No phosphene only</label>
+    </div>
+    <div class="filters hidden" id="allFilters">
+      <label><input type="checkbox" id="bossOnly"/> Named bosses only</label>
+      <label><input type="checkbox" id="withDrops" checked="checked"/> Hide empty pools</label>
+      <label>Drop kind
+        <select class="filter-select" id="dropKindFilter">
+          <option value="">All kinds</option>
+          <option value="shiny">Shiny / phosphene</option>
+          <option value="legendary">Legendary</option>
+          <option value="pearl">Pearlescent</option>
+          <option value="common">Common</option>
+          <option value="uncommon">Uncommon</option>
+          <option value="rare">Rare</option>
+          <option value="epic">Epic</option>
+          <option value="shield">Shields</option>
+          <option value="grenade">Grenades</option>
+          <option value="repkit">Repkits</option>
+          <option value="pool">Pools only</option>
+        </select>
+      </label>
+    </div>
+    <div class="filters hidden drop-scale-filters" id="dropScaleFilters">
+      <label title="Vault Hunter level — also used for Mayhem / raid dedicated-drop scalars in game data">
+        UVH / Mayhem level
+        <input type="range" id="dropUvhLevel" min="0" max="10" value="0" step="1"/>
+        <strong id="dropUvhLevelVal">0</strong>
+      </label>
+      <label title="Show UVH 0 rate beside the adjusted rate">
+        <input type="checkbox" id="dropShowCompare"/> Compare vs UVH 0
+      </label>
+      <label title="Party size does not change per-kill dedicated boss % in exported game formulas">
+        Party size
+        <select class="filter-select" id="dropPartySize" disabled="disabled" title="No per-kill scaling in game export">
+          <option value="1">1 player</option>
+          <option value="2">2 players</option>
+          <option value="3">3 players</option>
+          <option value="4">4 players</option>
+        </select>
+      </label>
+      <span class="subtle" id="dropScaleNote"></span>
+    </div>
+    <div class="filters hidden" id="skinFilters">
+      <label>Skin type
+        <select class="filter-select" id="skinKindFilter">
+          <option value="">All cosmetics</option>
+          <option value="weapon_mat">Weapon camos (Mat)</option>
+          <option value="weapon_skin_code">Legendary skin codes</option>
+          <option value="phosphene">Phosphenes</option>
+          <option value="completion">Completion skins</option>
+          <option value="pearlescent">Pearlescents</option>
+          <option value="player_skin">Player outfits</option>
+          <option value="player_skin_filter">Player outfit filters</option>
+          <option value="player_head">Player heads</option>
+          <option value="robodealer_body">Claptrap bodies</option>
+          <option value="robodealer_head">Claptrap heads</option>
+          <option value="companion_skin">Companion skins</option>
+          <option value="companion_attachment">Companion attachments</option>
+          <option value="vehicle_mat">Vehicle paints</option>
+        </select>
+      </label>
+      <label>Sort
+        <select class="filter-select" id="skinSortMode">
+          <option value="catalog">Catalog order (grouped)</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+      <label><input type="checkbox" id="skinHasSerial"/> Has copy-paste serial</label>
+    </div>
+    <div class="filters hidden" id="rarityFilters">
+      <label>Rarity tier
+        <select class="filter-select" id="rarityTierFilter">
+          <option value="">All tiers (common→legendary)</option>
+          <option value="common">Common</option>
+          <option value="uncommon">Uncommon</option>
+          <option value="rare">Rare</option>
+          <option value="epic">Epic</option>
+          <option value="legendary">Legendary</option>
+        </select>
+      </label>
+      <label>Category
+        <select class="filter-select" id="rarityCatFilter">
+          <option value="">All categories</option>
+          <option value="gun">Guns</option>
+          <option value="shield">Shields</option>
+          <option value="grenade">Grenades</option>
+          <option value="repkit">Repkits</option>
+          <option value="class_mod">Class mods</option>
+          <option value="enhancement">Enhancements</option>
+          <option value="heavy">Heavies</option>
+        </select>
+      </label>
+      <label><input type="checkbox" id="rarityHasComp" checked="checked"/> Has example comp</label>
+    </div>
+    <div class="filters hidden" id="gearFilters">
+      <label>Rarity
+        <select class="filter-select" id="gearTierFilter">
+          <option value="" selected>All rarities</option>
+          <option value="legendary">Legendary</option>
+          <option value="epic">Epic</option>
+          <option value="rare">Rare</option>
+          <option value="uncommon">Uncommon</option>
+          <option value="common">Common</option>
+        </select>
+      </label>
+      <label>Category
+        <select class="filter-select" id="gearCatFilter">
+          <option value="">All categories</option>
+          <option value="gun">Guns</option>
+          <option value="shield">Shields</option>
+          <option value="grenade">Grenades</option>
+          <option value="repkit">Repkits</option>
+          <option value="class_mod">Class mods</option>
+          <option value="enhancement">Enhancements</option>
+          <option value="heavy">Heavies</option>
+        </select>
+      </label>
+      <label><input type="checkbox" id="gearPhospheneOnly"/> Has phosphene variant</label>
+    </div>
+    <div class="filters hidden" id="partsFilters">
+      <label>Slot
+        <select class="filter-select" id="partsSlotFilter">
+          <option value="underbarrel" selected>Underbarrel</option>
+          <option value="">All slots</option>
+          <option value="barrel">Barrel</option>
+          <option value="magazine">Magazine</option>
+          <option value="magazine_acc">Mag Acc</option>
+          <option value="scope">Scope</option>
+          <option value="grip">Grip</option>
+          <option value="foregrip">Foregrip</option>
+          <option value="body">Body</option>
+          <option value="element">Element</option>
+          <option value="firmware">Firmware</option>
+          <option value="shield">Shield part</option>
+          <option value="grenade">Grenade part</option>
+          <option value="repkit">Repkit part</option>
+          <option value="classmod">Class mod part</option>
+          <option value="enhancement">Enhancement part</option>
+          <option value="rarity">Rarity ID</option>
+          <option value="other">Other</option>
+        </select>
+      </label>
+      <label>Manufacturer
+        <select class="filter-select" id="partsManFilter">
+          <option value="">All manufacturers</option>
+        </select>
+      </label>
+      <label>Weapon type
+        <select class="filter-select" id="partsWeaponFilter">
+          <option value="">All types</option>
+          <option value="Assault Rifle">Assault Rifle</option>
+          <option value="SMG">SMG</option>
+          <option value="Shotgun">Shotgun</option>
+          <option value="Pistol">Pistol</option>
+          <option value="Sniper">Sniper</option>
+          <option value="Heavy">Heavy</option>
+        </select>
+      </label>
+      <label>Sort
+        <select class="filter-select" id="partsSortFilter">
+          <option value="damage" selected>Damage (high → low)</option>
+          <option value="name">In-game name A–Z</option>
+          <option value="part">Part name A–Z</option>
+          <option value="code">Spawn code</option>
+        </select>
+      </label>
+      <label>View
+        <select class="filter-select" id="partsViewFilter">
+          <option value="cards" selected>Cards</option>
+          <option value="table">Table</option>
+        </select>
+      </label>
+      <label><input type="checkbox" id="partsDamageOnly"/> Has damage / projectile stats</label>
+    </div>
+
+    <div class="filters hidden" id="normalFilters">
+      <label><input type="checkbox" id="combatOnly" checked="checked"/> Combat enemies only (hide NPCs)</label>
+      <label><input type="checkbox" id="hideBossRank" checked="checked"/> Hide boss-rank actors in catalog</label>
+    </div>
+
+    <section id="panel-guns">
+      <div class="accuracy-note" id="gunsAccuracyNote">
+        <strong>About drop rates:</strong> Boss kill percentages are on the <em>Drop rates</em> tab.
+        They’re estimates from game loot tables — not exact per-kill odds.
+        Vault cards reward base legendaries (not phosphenes). Challenges, Twitch drops, and world events don’t have boss % here; see <em>How to get</em> below.
+      </div>
+      <div class="section-head section-head--phos">
+        <h2>Phosphene legendaries</h2>
+        <span class="section-stat" id="phosSectionStat"></span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Gun</th>
+              <th>Legendary ID</th>
+              <th class="col-tech">Data status</th>
+              <th class="col-tech">Catalog key</th>
+              <th>Skin code</th>
+              <th>Shiny token</th>
+              <th>Copy-paste serial</th>
+              <th>Drops from</th>
+            </tr>
+          </thead>
+          <tbody id="phosBody"></tbody>
+        </table>
+      </div>
+
+      <div class="section-head section-head--pooldef">
+        <h2>Other phosphenes — challenge, unlock &amp; event</h2>
+        <span class="section-stat" id="poolDefSectionStat"></span>
+      </div>
+      <p class="note">These phosphenes are not tied to a specific boss in our data. Sources listed are real in-game paths — campaign shiny unlocks, challenges, raid chests, world events, and similar. Vault cards may reward the <em>base legendary</em>, but that is not the phosphene unlock.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Gun</th>
+              <th>Legendary ID</th>
+              <th class="col-tech">Status</th>
+              <th class="col-tech">Pool ID</th>
+              <th>Skin code</th>
+              <th>Shiny token</th>
+              <th>Copy-paste serial</th>
+              <th>How to get</th>
+            </tr>
+          </thead>
+          <tbody id="poolDefBody"></tbody>
+        </table>
+      </div>
+
+      <div class="section-head section-head--catalog">
+        <h2>Phosphenes — other sources</h2>
+        <span class="section-stat" id="catalogPhosSectionStat"></span>
+      </div>
+      <p class="note">These phosphenes aren’t linked to a specific boss in our data. Where known, we list challenges, events, unlocks, and similar. Vault Card rows (if shown) mean the <em>base legendary</em> is a card reward — not the phosphene.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Gun</th>
+              <th>Legendary ID</th>
+              <th class="col-tech">Status</th>
+              <th class="col-tech">Catalog key</th>
+              <th>Skin code</th>
+              <th>Shiny token</th>
+              <th>Copy-paste serial</th>
+              <th>How to get</th>
+            </tr>
+          </thead>
+          <tbody id="catalogPhosBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="panel-pearls" class="hidden">
+      <div class="accuracy-note">
+        <strong>Pearlescent ≠ phosphene.</strong>
+        Pearlescent is a rarity tier. A phosphene is a Shine The Brightest skin.
+        Phosphene Yes requires a shiny itempool + <code>Cosmetics_Weapon_Shiny_*</code> (or challenge) —
+        currently <strong>Soul Survivor</strong> and <strong>Crazed Earl</strong>.
+        <br/><br/>
+        <strong>Where they drop (Nexus export):</strong>
+        <em>Dedicated</em> = inv handle on an <code>ItemPoolList_*</code> (e.g. Jailbroken → Subjugator &amp; Thol; Sharkbait → Child of Terramorphous).
+        <em>World drop</em> = no dedicated list; gun is eligible for the generic <code>itempool_*_06_pearl</code> criteria pool for its weapon type (e.g. Parasite → <code>itempool_sm_06_pearl</code>).
+      </div>
+
+      <div class="section-head section-head--phos">
+        <h2>Pearlescents with phosphene</h2>
+        <span class="section-stat" id="pearlPhosSectionStat"></span>
+      </div>
+      <p class="note" id="pearlPhosSectionNote">Export-backed Shine The Brightest on a pearlescent-tier gun (shiny pool and/or challenge + cosmetic).</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Gun</th>
+              <th>Legendary ID</th>
+              <th>Pearl ID</th>
+              <th class="col-tech">Status</th>
+              <th class="col-tech">Catalog key</th>
+              <th>Skin code</th>
+              <th>Shiny token</th>
+              <th>Copy-paste serial</th>
+              <th>Source</th>
+            </tr>
+          </thead>
+          <tbody id="pearlPhosBody"></tbody>
+        </table>
+      </div>
+
+      <div class="section-head section-head--pearl">
+        <h2>Pearlescent-tier only <span class="subtle" style="font-size:0.72em;font-weight:600;opacity:0.9;">(no phosphene)</span></h2>
+        <span class="section-stat" id="pearlOnlySectionStat"></span>
+      </div>
+      <p class="note" id="pearlOnlySectionNote">These drop/roll as pearlescent rarity. They are not Shine The Brightest phosphenes in the Nexus export (no shiny challenge / shiny pool + cosmetic proof).</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Gun</th>
+              <th>Legendary ID</th>
+              <th>Pearl ID</th>
+              <th class="col-tech">Status</th>
+              <th class="col-tech">Catalog key</th>
+              <th>Skin code</th>
+              <th>Shiny token</th>
+              <th>Copy-paste serial</th>
+              <th>Source</th>
+            </tr>
+          </thead>
+          <tbody id="pearlOnlyBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="panel-enemies" class="hidden">
+      <p class="note">Which phosphenes each boss can drop. Percentages are on the <strong>Boss drop rates</strong> tab. Use the <strong>UVH / Mayhem level</strong> slider there to see how rates scale.</p>
+      <div id="enemyCards"></div>
+    </section>
+
+    <section id="panel-all" class="hidden">
+      <div class="accuracy-note">
+        <strong>How to read the percentages:</strong> Each ≈% is an estimate for that boss kill, from the game’s dedicated-drop tables.
+        Default rates are at <strong>UVH 0</strong>. Use the <strong>UVH / Mayhem level</strong> slider above to apply the game formula
+        <code>(UVH × slot scalar) + base chance</code> — campaign uses <em>UVH_Scalar</em>; raids use <em>Mayhem_Scalar</em> on their own tables.
+        When several items share the same loot tier, we assume an equal split.
+        <span id="bossDropAccuracy">Some rows show the loot tier only when a rate could not be calculated.</span>
+        Party size does not change these per-kill boss slot rates in the export — co-op means more kills, not a higher % per kill.
+        Vault cards, challenges, and event drops for non-boss phosphenes are on the first tab — they don’t have boss % here.
+      </div>
+      <div id="allEnemyCards"></div>
+    </section>
+
+    <section id="panel-skins" class="hidden">
+      <p class="note">Weapon skins, phosphenes, pearlescents, player outfits, Claptrap cosmetics, companion looks, and vehicle paints. Click a serial to copy. Turn on <em>Show spawn codes &amp; data IDs</em> for editor codes.</p>
+      <div class="section-head">
+        <h2>Cosmetics catalog</h2>
+        <span class="section-stat" id="skinSectionStat"></span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Type</th>
+              <th>Skin / camo</th>
+              <th>Copy-paste serial</th>
+              <th>How to get</th>
+              <th class="col-tech">Cosmetic ID</th>
+              <th class="col-tech">YAML key</th>
+              <th class="col-tech">Unlock ID</th>
+            </tr>
+          </thead>
+          <tbody id="skinBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="panel-rarities" class="hidden">
+      <p class="note">Common through legendary gear pools from game loot tables. Useful when checking what can roll from world drops, vendors, and chests (below pearlescent).</p>
+      <div id="rarityCards"></div>
+    </section>
+
+    <section id="panel-chests" class="hidden">
+      <p class="note">World chests and containers. Many don’t use a fixed loot list — they use a <strong>drop filter</strong> instead (for example pistols only, ammo, or small items).</p>
+      <div id="chestCards"></div>
+    </section>
+
+    <section id="panel-rewards" class="hidden">
+      <p class="note">Mission, challenge, and package rewards — unlocks, currencies, nested packages, and loot when known. Empty XP-only entries stay hidden until you search.</p>
+      <div id="rewardCards"></div>
+    </section>
+
+    <section id="panel-gear" class="hidden">
+      <div class="accuracy-note">
+        <strong>Gear catalog</strong> — items from game loot pools across common → legendary (use the rarity bar or filter to narrow).
+        Each card lists the item ID, loot pool, manufacturer/type when known, phosphene link, and drop/serial info when we have it.
+        Named pearlescents stay on the <em>Pearlescents</em> tab. Phosphene details stay on the first tab.
+        Color key: <span class="txt-name">name</span> · <span class="txt-type">type</span> · <code class="code--itemid">item ID</code> · <code class="code--pool">pool</code> · <code class="code--skin">skin</code> · <code class="code--serial">serial</code> · <span class="txt-drops">drops</span>.
+      </div>
+      <div class="section-head">
+        <h2>Gear catalog</h2>
+        <span class="section-stat" id="gearSectionStat"></span>
+      </div>
+      <div class="gear-tier-bar" id="gearTierBar" aria-label="Quick rarity filters"></div>
+      <div class="gear-grid" id="gearCards"></div>
+      <p class="note hidden" id="gearEmpty">No gear matches. Clear filters or run <code>node scripts/build-loot-rarity-pools-data.mjs</code>.</p>
+    </section>
+
+    <section id="panel-parts" class="hidden">
+      <div class="accuracy-note">
+        <strong>Parts catalog</strong> — browse weapon and gear parts by slot. Each card shows the name you see in-game and the technical part name underneath.
+        Starts on <em>Underbarrel</em>, highest damage first, with a quick top-damage row at the top when available.
+        Damage numbers are base values from the part itself — they can look different on a finished gun once level and mayhem apply.
+        Tap a spawn code or ID (or use Copy) to drop it into the Guided or Simple builder.
+      </div>
+      <div class="section-head">
+        <h2>Parts</h2>
+        <span class="section-stat" id="partsSectionStat"></span>
+      </div>
+      <div class="parts-slot-bar" id="partsSlotBar" aria-label="Quick slot filters"></div>
+      <div id="partsTopStrip" class="parts-top-strip hidden" aria-label="Top damage parts"></div>
+      <div class="gear-grid" id="partsCards"></div>
+      <div class="table-wrap hidden" id="partsTableWrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Names</th>
+              <th>Damage</th>
+              <th>Mfr / type</th>
+              <th>Spawn</th>
+              <th>ID</th>
+              <th>Stats</th>
+            </tr>
+          </thead>
+          <tbody id="partsTableBody"></tbody>
+        </table>
+      </div>
+      <p class="note hidden" id="partsEmpty">No parts match. Clear filters or run <code>node scripts/build-loot-parts-reference-data.mjs</code>.</p>
+    </section>
+
+    <section id="panel-tiers" class="hidden">
+      <div class="accuracy-note">
+        <strong>Generic mob loot</strong> — not named boss pools. When a trash mob or mini-boss dies, the game picks a loot tier (Chump through Vault boss).
+        Each tier has separate chances for guns, shields, grenades, and more. Named bosses are on the other tabs.
+      </div>
+
+      <div class="section-head section-head--mob">
+        <h2>Loot tier overview</h2>
+        <span class="subtle">Chance each category drops when that tier dies</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Tier</th>
+              <th>Guns</th>
+              <th>Shields</th>
+              <th>Grenades</th>
+              <th>Repkits</th>
+              <th>Enhancements</th>
+              <th>Class mods</th>
+            </tr>
+          </thead>
+          <tbody id="tierSummaryBody"></tbody>
+        </table>
+      </div>
+
+      <div class="section-head section-head--mob">
+        <h2>What each tier rolls</h2>
+      </div>
+      <div id="tierCards"></div>
+
+      <div class="section-head section-head--mob">
+        <h2>Mob catalog</h2>
+        <span class="subtle">Generic loot enemies — not dedicated drop bosses</span>
+      </div>
+      <p class="note">Browse enemy names from game data. These use the generic tiers above — not the named boss pools on other tabs.</p>
+      <div id="actorCards"></div>
+    </section>
+  </main>
+  <div id="toast" aria-live="polite"></div>
+
+  <script src="data/skin_list_data.js"></script>
+  <script src="data/loot_reference_data.js?v=20260714flavor"></script>
+  <script src="data/loot_rarity_pools_data.js?v=20260711r2"></script>
+  <script src="data/loot_parts_reference_data.js?v=20260717parts4"></script>
+  <script src="data/loot_config_data.js"></script>
+  <script src="data/rewards_data.js"></script>
+  <script src="data/enemy_drops_data.js"></script>
+  <script src="data/enemy_reference_data.js"></script>
+  <script src="js/loot-reference-icons.js"></script>
+  <script src="js/loot-skin-sort.js"></script>
+  <script src="js/loot-drop-prob-scale.js"></script>
+  <script src="js/normal-enemies-ui.js"></script>
+  <script>
+    (function () {
+      var data = window.LOOT_REFERENCE_DATA;
+      var skinData = window.SKIN_LIST_DATA;
+      var rarityData = window.LOOT_RARITY_POOLS_DATA;
+      var partsData = window.LOOT_PARTS_REFERENCE_DATA;
+      var chestData = window.LOOT_CONFIG_DATA;
+      var rewardsData = window.REWARDS_DATA;
+      var enemyTiers = window.ENEMY_DROPS_DATA;
+      var enemyRef = window.ENEMY_REFERENCE_DATA;
+      var q = document.getElementById('q');
+      var phosBody = document.getElementById('phosBody');
+      var poolDefBody = document.getElementById('poolDefBody');
+      var catalogPhosBody = document.getElementById('catalogPhosBody');
+      var pearlPhosBody = document.getElementById('pearlPhosBody');
+      var pearlOnlyBody = document.getElementById('pearlOnlyBody');
+      var skinBody = document.getElementById('skinBody');
+      var skinSectionStat = document.getElementById('skinSectionStat');
+      var skinFilters = document.getElementById('skinFilters');
+      var skinKindFilter = document.getElementById('skinKindFilter');
+      var skinSortMode = document.getElementById('skinSortMode');
+      var skinHasSerial = document.getElementById('skinHasSerial');
+      var phosSectionStat = document.getElementById('phosSectionStat');
+      var poolDefSectionStat = document.getElementById('poolDefSectionStat');
+      var catalogPhosSectionStat = document.getElementById('catalogPhosSectionStat');
+      var pearlPhosSectionStat = document.getElementById('pearlPhosSectionStat');
+      var pearlOnlySectionStat = document.getElementById('pearlOnlySectionStat');
+      var pearlFilters = document.getElementById('pearlFilters');
+      var hasSerialPearl = document.getElementById('hasSerialPearl');
+      var pearlPhosOnly = document.getElementById('pearlPhosOnly');
+      var pearlNoPhosOnly = document.getElementById('pearlNoPhosOnly');
+      var enemyCards = document.getElementById('enemyCards');
+      var allEnemyCards = document.getElementById('allEnemyCards');
+      var gunFilters = document.getElementById('gunFilters');
+      var allFilters = document.getElementById('allFilters');
+      var rarityFilters = document.getElementById('rarityFilters');
+      var bossOnly = document.getElementById('bossOnly');
+      var withDrops = document.getElementById('withDrops');
+      var dropKindFilter = document.getElementById('dropKindFilter');
+      var dropScaleFilters = document.getElementById('dropScaleFilters');
+      var dropUvhLevel = document.getElementById('dropUvhLevel');
+      var dropUvhLevelVal = document.getElementById('dropUvhLevelVal');
+      var dropShowCompare = document.getElementById('dropShowCompare');
+      var dropPartySize = document.getElementById('dropPartySize');
+      var dropScaleNote = document.getElementById('dropScaleNote');
+      var dropScaleCtx = { uvhLevel: 0, showCompare: false };
+      var dropProbMods = data && data.drop_prob_modifiers ? data.drop_prob_modifiers : null;
+      var rarityTierFilter = document.getElementById('rarityTierFilter');
+      var rarityCatFilter = document.getElementById('rarityCatFilter');
+      var rarityHasComp = document.getElementById('rarityHasComp');
+      var worldDropOnly = document.getElementById('worldDropOnly');
+      var rarityCards = document.getElementById('rarityCards');
+      var chestCards = document.getElementById('chestCards');
+      var rewardCards = document.getElementById('rewardCards');
+      var tierSummaryBody = document.getElementById('tierSummaryBody');
+      var tierCards = document.getElementById('tierCards');
+      var actorCards = document.getElementById('actorCards');
+      var normalFilters = document.getElementById('normalFilters');
+      var gearFilters = document.getElementById('gearFilters');
+      var gearTierFilter = document.getElementById('gearTierFilter');
+      var gearCatFilter = document.getElementById('gearCatFilter');
+      var gearPhospheneOnly = document.getElementById('gearPhospheneOnly');
+      var gearCards = document.getElementById('gearCards');
+      var gearEmpty = document.getElementById('gearEmpty');
+      var gearTierBar = document.getElementById('gearTierBar');
+      var gearSectionStat = document.getElementById('gearSectionStat');
+      var partsFilters = document.getElementById('partsFilters');
+      var partsSlotFilter = document.getElementById('partsSlotFilter');
+      var partsManFilter = document.getElementById('partsManFilter');
+      var partsWeaponFilter = document.getElementById('partsWeaponFilter');
+      var partsSortFilter = document.getElementById('partsSortFilter');
+      var partsViewFilter = document.getElementById('partsViewFilter');
+      var partsDamageOnly = document.getElementById('partsDamageOnly');
+      var partsCards = document.getElementById('partsCards');
+      var partsTableWrap = document.getElementById('partsTableWrap');
+      var partsTableBody = document.getElementById('partsTableBody');
+      var partsTopStrip = document.getElementById('partsTopStrip');
+      var partsEmpty = document.getElementById('partsEmpty');
+      var partsSlotBar = document.getElementById('partsSlotBar');
+      var partsSectionStat = document.getElementById('partsSectionStat');
+      var combatOnly = document.getElementById('combatOnly');
+      var hideBossRank = document.getElementById('hideBossRank');
+      var phosOnly = null;
+      var pearlOnly = null;
+      var hasSerial = document.getElementById('hasSerial');
+      var bossDropOnly = document.getElementById('bossDropOnly');
+      var showTechnical = document.getElementById('showTechnical');
+
+      function isTechnical() {
+        return !!(showTechnical && showTechnical.checked);
+      }
+
+      function applyTechnicalMode() {
+        document.body.classList.toggle('technical-on', isTechnical());
+      }
+      var resultCount = document.getElementById('resultCount');
+      var toast = document.getElementById('toast');
+      var meta = document.getElementById('meta');
+      var activeTab = 'guns';
+      var toastTimer = null;
+
+      if (!data) {
+        meta.textContent = 'Missing LOOT_REFERENCE_DATA — run node scripts/build-loot-reference-data.mjs';
+        return;
+      }
+      if (dropProbMods && dropUvhLevel) {
+        dropUvhLevel.max = String(dropProbMods.max_uvh_level != null ? dropProbMods.max_uvh_level : 10);
+      }
+      function updateDropScaleNote() {
+        if (!dropScaleNote) return;
+        var level = dropScaleCtx.uvhLevel || 0;
+        if (level <= 0) {
+          dropScaleNote.textContent = dropProbMods && dropProbMods.party_size_note
+            ? 'Showing UVH 0 (base) rates. Slide right to see Mayhem / UVH scaling.'
+            : 'Showing UVH 0 (base) rates.';
+          return;
+        }
+        dropScaleNote.textContent = 'Adjusted for UVH / Mayhem level ' + level +
+          ' using (level × scalar) + base slot chance. Raid bosses use their raid table’s Mayhem_Scalar row.';
+      }
+      function syncDropScaleCtx() {
+        dropScaleCtx.uvhLevel = dropUvhLevel ? parseInt(dropUvhLevel.value, 10) || 0 : 0;
+        dropScaleCtx.showCompare = !!(dropShowCompare && dropShowCompare.checked);
+        if (dropUvhLevelVal) dropUvhLevelVal.textContent = String(dropScaleCtx.uvhLevel);
+        updateDropScaleNote();
+      }
+      syncDropScaleCtx();
+      var poolCount = (data.enemy_pools || []).length;
+      var stats = data.shiny_stats || {};
+      var phos = stats.phosphenes || 0;
+      var pearls = stats.pearlescent || stats.pearls || 0;
+      var completion = stats.completion_skins || 0;
+      var bossPhos = stats.boss_drops_phosphene || 0;
+      var uPhos = stats.with_base85_phosphene || 0;
+      var uPearl = stats.with_base85_pearlescent || 0;
+      meta.textContent = 'Updated ' + formatDate(data.generated_at) +
+        '  ·  ' + phos + ' phosphenes' +
+        '  ·  ' + pearls + ' pearlescents' +
+        (completion ? '  ·  ' + completion + ' completion skin' + (completion === 1 ? '' : 's') : '') +
+        '  ·  ' + poolCount + ' boss tables' +
+        (skinData && skinData.stats ? '  ·  ' + skinData.stats.total + ' cosmetics' : '');
+
+      function countBossDropProbStats() {
+        var total = 0;
+        var withProb = 0;
+        (data.enemy_pools || []).forEach(function (e) {
+          (e.drops || []).forEach(function (d) {
+            total++;
+            if (typeof d.drop_prob === 'number' && Number.isFinite(d.drop_prob)) withProb++;
+          });
+        });
+        return { total: total, withProb: withProb };
+      }
+
+      var dropProbStats = countBossDropProbStats();
+      var bossDropAccuracy = document.getElementById('bossDropAccuracy');
+      if (bossDropAccuracy && dropProbStats.total) {
+        var pct = Math.round((dropProbStats.withProb / dropProbStats.total) * 100);
+        bossDropAccuracy.textContent =
+          'About ' + pct + '% of boss loot rows have a calculated rate (' +
+          dropProbStats.withProb + ' of ' + dropProbStats.total + '). The rest show the loot tier only.';
+      }
+
+      function formatDate(iso) {
+        if (!iso) return '?';
+        try { return new Date(iso).toLocaleString(); } catch (e) { return iso; }
+      }
+
+      function base85Of(g) {
+        return g.base85_serial || g.echo4_serial_u || '';
+      }
+
+      function isPearl(g) {
+        if (g.community_pearl && g.community_pearl.dlc === 'Raid 2') return true;
+        return g.variant === 'pearl' || g.pearl || g.pool_status === 'pearl_catalog' ||
+          g.pool_status === 'community_pearl' || g.pool_status === 'community_pearl_unverified' ||
+          /comp_06_pearl_/i.test(g.comp || '');
+      }
+
+      function isCompletionSkin(g) {
+        return g.variant === 'completion' ||
+          String(g.slug || '').toLowerCase() === 'ultimate' ||
+          /ratatataclysm/i.test(String(g.display_name || '')) ||
+          /cosmetics_weapon_shiny_ultimate/i.test(String(g.cosmetic_spawn || g.camo_cosmetic || ''));
+      }
+
+      function camoTokenCell(g) {
+        var bits = [];
+        if (g.camo_c_code) bits.push(codeCell(g.camo_c_code, 'c token'));
+        var paste = g.camo_paste || (g.camo_cosmetic ? '"c" "' + g.camo_cosmetic + '"' : '');
+        if (paste && paste !== g.camo_c_code) bits.push(codeCell(paste, 'c token'));
+        if (!bits.length) return '<span class="subtle">—</span>';
+        return bits.join(' + ');
+      }
+
+      function pearlHasPhosphene(g) {
+        var cp = g.community_pearl || {};
+        return cp.can_be_phosphene === true || cp.phosphene_status === 'verified_yes';
+      }
+
+      function isRaid2Pearl(g) {
+        return isPearl(g) && g.community_pearl && g.community_pearl.dlc === 'Raid 2';
+      }
+
+      function isWorldDropPearl(g) {
+        if (!isPearl(g)) return false;
+        var cp = g.community_pearl || {};
+        if (cp.world_drop || cp.acquisition_kind === 'world_criteria' || cp.acquisition_kind === 'named_pearl_pool') return true;
+        var note = String(g.drop_note || g.drop_source || '').toLowerCase();
+        return note.indexOf('world drop') >= 0;
+      }
+
+      function pearlAcquisitionPill(g) {
+        var cp = g.community_pearl || {};
+        var kind = cp.acquisition_kind || '';
+        if (kind === 'dedicated' || (cp.dedicated_drop && !cp.world_drop)) {
+          return '<span class="pill pill--leg" title="Dedicated ItemPoolList inv handle in Nexus export">Dedicated</span> ';
+        }
+        if (kind === 'world_criteria' || cp.world_drop) {
+          var tip = cp.world_criteria_pool
+            ? ('Generic criteria pool ' + cp.world_criteria_pool)
+            : 'World drop (export criteria path)';
+          return '<span class="pill pill--pearl" title="' + esc(tip) + '">World drop</span> ';
+        }
+        if (kind === 'named_pearl_pool') {
+          return '<span class="pill pill--pearl" title="Named *_pearl itempool in export">Pearl pool</span> ';
+        }
+        return '<span class="pill" title="No ItemPoolList or criteria-pool proof in current dump">Source unknown</span> ';
+      }
+
+      function actorDisplayName(characterDef) {
+        if (!characterDef || !enemyRef || !enemyRef.actors) return null;
+        var actors = enemyRef.actors;
+        for (var i = 0; i < actors.length; i++) {
+          if (actors[i].key === characterDef || actors[i].character_def === characterDef || actors[i].actor_path === characterDef || actors[i].char_def === characterDef) {
+            return actors[i].display_name || actors[i].row_name || null;
+          }
+        }
+        return null;
+      }
+
+      function actorKeyForItempool(listName) {
+        if (!listName || !enemyRef) return null;
+        var actors = enemyRef.actors || [];
+        var i;
+        for (i = 0; i < actors.length; i++) {
+          var a = actors[i];
+          if (a.dedicated_drop && a.dedicated_drop.itempool_list === listName) return a.key;
+          if (a.itempool_lists && a.itempool_lists.indexOf(listName) >= 0) return a.key;
+        }
+        var drops = enemyRef.dedicated_drops || [];
+        for (i = 0; i < drops.length; i++) {
+          if (drops[i].itempool_list === listName && drops[i].character_def) return drops[i].character_def;
+        }
+        return null;
+      }
+
+      function resolveBossActor(e) {
+        if (!e) return null;
+        var actor = e.character_def || e.actor_file;
+        if (actor) return actor;
+        if (e.spawn_label && /^Char_/i.test(String(e.spawn_label))) return String(e.spawn_label);
+        if (e.itempool_list) return actorKeyForItempool(e.itempool_list);
+        return null;
+      }
+
+      function bossInGameTitle(e, actor) {
+        if (!e) return '—';
+        if (e.in_game_name) return String(e.in_game_name).trim();
+        var fromActor = actor ? actorDisplayName(actor) : null;
+        if (fromActor) return fromActor;
+        var dn = String(e.display_name || '').trim();
+        if (dn) {
+          var rowHuman = String(e.row_name || '').replace(/_/g, ' ').trim();
+          if (!rowHuman || dn.toLowerCase() !== rowHuman.toLowerCase()) return dn;
+        }
+        return rowHuman || dn || '—';
+      }
+
+      /** In-game name + spawn actor; row / balance / pool on the code line. */
+      function formatBossHeading(e, opts) {
+        opts = opts || {};
+        var actor = resolveBossActor(e);
+        var title = bossInGameTitle(e, actor);
+        var pills = opts.pills || '';
+        var bits = [];
+        if (e.row_name) {
+          bits.push('Row ' + codeCell(e.row_name, 'Table row'));
+        }
+        if (e.balance_row) {
+          bits.push('Balance ' + codeCell(e.balance_row, 'Balance row'));
+        }
+        if (opts.showPool && e.itempool_list) {
+          bits.push('Pool ' + codeCell(e.itempool_list, 'Loot pool'));
+        }
+        var actorHtml = actor
+          ? ' <code class="copyable boss-spawn-actor code--actor" data-copy-label="Spawn actor">' + esc(actor) + '</code>'
+          : '';
+        var codeLine = bits.length ? '<div class="boss-code-line">' + bits.join(' · ') + '</div>' : '';
+        return '<h3>' + esc(title) + actorHtml + (pills ? ' ' + pills : '') + '</h3>' + codeLine;
+      }
+
+      function friendlyNote(note) {
+        return String(note || '')
+          .replace(/\bd\s*AHLf?\s*ATHER\b/gi, 'Dahlfather')
+          .replace(/\bDahl\s+Father\s+True\b/gi, 'Big Encore Dahlfather')
+          .replace(/\bSTX\s*·\s*/gi, '')
+          .replace(/Echo4/gi, 'Base85')
+          .replace(/echobot/gi, 'reference list')
+          .replace(/SDK/gi, 'reference list')
+          .replace(/Nexus export/gi, 'game data')
+          .replace(/Nexus/gi, 'game data')
+          .replace(/ItemPoolList/gi, 'boss drop table')
+          .replace(/itempool'none'/gi, 'no dedicated loot list')
+          .replace(/LootPreset[_ ]?/gi, 'drop filter ')
+          .replace(/Loot config\s*·\s*/gi, '')
+          .replace(/UVH shiny table\s*·\s*/gi, 'UVH shiny pool — ')
+          .replace(/Challenge reward\s*[·—–-]\s*ChallengeReward_/gi, 'Challenge reward: ')
+          .replace(/Challenge reward\s*[·—–-]\s*/gi, 'Challenge reward: ')
+          .replace(/\(base legendary\s*[—–-]\s*not the phosphene\)/gi, '(vault card gives the normal legendary, not the phosphene)')
+          .replace(/\bbase legendary\s*[—–-]\s*not the phosphene/gi, 'vault card gives the normal legendary — not the phosphene')
+          .replace(/Campaign complete\s*[—–-]\s*shiny unlock/gi, 'Finish the campaign to unlock the phosphene')
+          .replace(/Shiny unlock\s*[—–-]\s*/gi, '')
+          .replace(/Unlockable_Weapons\./gi, '')
+          .replace(/Cosmetics_Weapon_/gi, '')
+          .replace(/_/g, ' ')
+          .replace(/\s+/g, ' ')
+          .trim();
+      }
+
+      function isDevDropNote(note) {
+        if (!note) return true;
+        var n = String(note).toLowerCase();
+        return /nexus supplement|community gear db|inv_name_part|inv name part|editor uses|until export aligns|dataset may use|pearl comp in nexus|awaiting inv export|pearlescent via itempool_|comp [a-z0-9_]+\.[a-z0-9_]+ · camo|comp_06_pearl_|uses comp_06|internal balance|spawn code reference|no shiny itempool|reference \/ spawn codes only/i.test(n);
+      }
+
+      function playerDropSource(g) {
+        var cp = g.community_pearl;
+        if (cp) {
+          if (cp.acquisition_kind === 'dedicated' && cp.drop_source) return String(cp.drop_source).trim();
+          if (cp.drop_source) {
+            var ds = String(cp.drop_source).trim();
+            if (cp.dlc === 'Raid 2' && !/raid\s*2/i.test(ds)) {
+              if (/^world\s*drop$/i.test(ds)) return 'World Drop (Raid 2)';
+              return ds + ' · Raid 2';
+            }
+            return ds;
+          }
+          if (cp.world_drop || cp.acquisition_kind === 'world_criteria') {
+            return cp.dlc === 'Raid 2' ? 'World Drop (Raid 2)' : 'World drop';
+          }
+          if (cp.mission_reward) return cp.dlc ? 'Mission reward · ' + cp.dlc : 'Mission reward';
+          if (cp.vendor) return cp.dlc ? 'Vendor · ' + cp.dlc : 'Vendor';
+          if (cp.raid_drop && cp.dlc) return cp.dlc + ' raid drop';
+          if (cp.itempool_pearl) return cp.dlc === 'Raid 2' ? 'Raid 2 pearlescent pool' : 'Pearlescent pool';
+          if (cp.dlc === 'Raid 2') return 'Raid 2 pearlescent';
+          if (cp.dlc && cp.dlc !== 'Base') return cp.dlc + ' pearlescent';
+        }
+        if (g.drop_sources && g.drop_sources.length) {
+          return formatDropSources(g);
+        }
+        if (g.drop_note && !isDevDropNote(g.drop_note)) return friendlyNote(g.drop_note);
+        if (isPearl(g)) return 'Pearlescent';
+        return '';
+      }
+
+      var shinyGunByLegendaryComp = (function () {
+        var map = Object.create(null);
+        (data.shiny_guns || []).forEach(function (g) {
+          if (isPearl(g)) return;
+          var leg = g.comp;
+          var cp = g.community_pearl;
+          if (cp && cp.comp_legendary_candidates && cp.comp_legendary_candidates.length) {
+            leg = cp.comp_legendary_candidates[0];
+          }
+          if (leg && !/comp_06_pearl/i.test(leg)) {
+            map[String(leg).toLowerCase()] = g;
+          }
+          if (g.comp && !map[String(g.comp).toLowerCase()]) map[String(g.comp).toLowerCase()] = g;
+        });
+        return map;
+      })();
+
+      var shinyByLegendaryComp = (function () {
+        var map = Object.create(null);
+        Object.keys(shinyGunByLegendaryComp).forEach(function (k) {
+          var g = shinyGunByLegendaryComp[k];
+          if (g && g.display_name) map[k] = g.display_name;
+        });
+        return map;
+      })();
+
+      function parseCompMeta(comp) {
+        var c = String(comp || '');
+        if (/^classmod_/i.test(c)) {
+          return { manufacturer: '', weapon_type: 'Class mod', weapon_label: 'Class mod' };
+        }
+        var m = c.match(/^([a-z]{2,4})_([a-z]{2})(?:_|\.)/i);
+        var mfgMap = {
+          tor: 'Torgue', ted: 'Tediore', dad: 'Daedalus', vla: 'Vladof', bor: 'Ripper',
+          ord: 'Order', mal: 'Maliwan', jak: 'Jakobs', hyp: 'Hyperion', cov: 'COV',
+          atl: 'Atlas', cor: 'CoV', rip: 'Ripper'
+        };
+        var typeMap = {
+          sg: 'Shotgun', ar: 'Assault Rifle', ps: 'Pistol', sr: 'Sniper', sm: 'SMG',
+          hw: 'Heavy', sh: 'Shield', gr: 'Grenade', rk: 'Repkit', cm: 'Class mod',
+          en: 'Enhancement'
+        };
+        if (!m) return { manufacturer: '', weapon_type: '', weapon_label: '' };
+        var manufacturer = mfgMap[m[1].toLowerCase()] || m[1].toUpperCase();
+        var weapon_type = typeMap[m[2].toLowerCase()] || m[2].toUpperCase();
+        return {
+          manufacturer: manufacturer,
+          weapon_type: weapon_type,
+          weapon_label: manufacturer + ' ' + weapon_type
+        };
+      }
+
+      function isGenericGearLabel(label) {
+        var n = String(label || '').trim();
+        if (!n) return true;
+        if (/^\d+$/.test(n)) return true;
+        if (/^0\d+$/.test(n)) return true;
+        if (/^(cowbell|dlc\d+|raid\d+|tuba)$/i.test(n)) return true;
+        if (/^legendary(\s|$)/i.test(n)) return true;
+        if (/^leg\s*body(\s|$)/i.test(n)) return true;
+        if (/^comp_05_legendary/i.test(n)) return true;
+        return false;
+      }
+
+      /** Classmod rarity comps share names with leg_body_* uniques. */
+      var CLASSMOD_COMP_DISPLAY = {
+        'classmod_dark_siren.comp_05_legendary_01': 'Technomancer',
+        'classmod_dark_siren.comp_05_legendary_02': 'Avatar',
+        'classmod_dark_siren.comp_05_legendary_03': 'Undead Eye',
+        'classmod_dark_siren.comp_05_legendary_04': 'Kindred Spirits',
+        'classmod_dark_siren.comp_05_legendary_05': 'Illusionist',
+        'classmod_dark_siren.comp_05_legendary_06': 'Teen Witch',
+        'classmod_dark_siren.comp_05_legendary_cowbell': 'Configuration',
+        'classmod_exo_soldier.comp_05_legendary_01': 'Dancer',
+        'classmod_exo_soldier.comp_05_legendary_02': 'Filántropo',
+        'classmod_exo_soldier.comp_05_legendary_03': 'Instigator',
+        'classmod_exo_soldier.comp_05_legendary_04': 'Buster',
+        'classmod_exo_soldier.comp_05_legendary_05': 'Esgrimidor',
+        'classmod_exo_soldier.comp_05_legendary_06': 'Grenazerker',
+        'classmod_exo_soldier.comp_05_legendary_cowbell': 'Reaparición',
+        'classmod_gravitar.comp_05_legendary_01': 'Bio-Robot',
+        'classmod_gravitar.comp_05_legendary_02': 'Reactor',
+        'classmod_gravitar.comp_05_legendary_03': 'Generator',
+        'classmod_gravitar.comp_05_legendary_04': 'Driver',
+        'classmod_gravitar.comp_05_legendary_05': 'Skeptic',
+        'classmod_gravitar.comp_05_legendary_06': 'Scientist',
+        'classmod_gravitar.comp_05_legendary_cowbell': 'Phlebotomist',
+        'classmod_paladin.comp_05_legendary_01': 'Furnace',
+        'classmod_paladin.comp_05_legendary_02': 'Elementalist',
+        'classmod_paladin.comp_05_legendary_03': 'Blacksmith',
+        'classmod_paladin.comp_05_legendary_04': 'Shatterwight',
+        'classmod_paladin.comp_05_legendary_05': 'Viking',
+        'classmod_paladin.comp_05_legendary_06': 'Forge Master',
+        'classmod_paladin.comp_05_legendary_cowbell': 'Tempest',
+        'classmod_robodealer.comp_05_legendary_01': 'Rounder',
+        'classmod_robodealer.comp_05_legendary_02': 'Ludopath',
+        'classmod_robodealer.comp_05_legendary_03': 'Hotshot',
+        'classmod_robodealer.comp_05_legendary_04': 'Cooler',
+        'classmod_robodealer.comp_05_legendary_05': 'Whale',
+        'classmod_robodealer.comp_05_legendary_06': 'Windrider',
+        'classmod_robodealer.comp_05_legendary_dlc1': 'Gamer'
+      };
+
+      function resolveGearLabel(comp, label) {
+        var key = String(comp || '').toLowerCase();
+        var mapped = CLASSMOD_COMP_DISPLAY[key];
+        if (mapped) return mapped;
+        if (!isGenericGearLabel(label)) return label;
+        var m = key.match(/^(classmod_[a-z0-9_]+)\.comp_05_legendary_(.+)$/);
+        if (m) {
+          var vh = m[1].replace(/^classmod_/, '').replace(/_/g, ' ');
+          vh = vh.replace(/\b\w/g, function (ch) { return ch.toUpperCase(); });
+          return 'Legendary Comp ' + vh;
+        }
+        return label;
+      }
+
+      var gearCatalogRows = (function () {
+        if (!rarityData || !rarityData.pools) return [];
+        var seen = Object.create(null);
+        var rows = [];
+        (rarityData.pools || []).forEach(function (p) {
+          (p.inv_comps || []).forEach(function (c) {
+            if (!c.comp || !c.label) return;
+            var key = String(c.comp).toLowerCase();
+            var label = resolveGearLabel(c.comp, c.label);
+            if (seen[key] != null) {
+              var prev = rows[seen[key]];
+              if (prev && isGenericGearLabel(prev.label) && !isGenericGearLabel(label)) {
+                prev.label = label;
+                if (p.itempool) prev.itempool = p.itempool;
+              }
+              return;
+            }
+            seen[key] = rows.length;
+            var shiny = shinyGunByLegendaryComp[key] || null;
+            var meta = parseCompMeta(c.comp);
+            var weaponLabel = (shiny && shiny.weapon_label) || meta.weapon_label || '';
+            rows.push({
+              label: label,
+              comp: c.comp,
+              tier: c.tier || p.tier,
+              category: c.category || p.category,
+              itempool: p.itempool,
+              phosphene: (shiny && shiny.display_name) || shinyByLegendaryComp[key] || '',
+              manufacturer: meta.manufacturer,
+              weapon_type: meta.weapon_type,
+              weapon_label: weaponLabel,
+              drop_note: shiny ? (shiny.drop_note || '') : '',
+              drop_sources: shiny ? (shiny.drop_sources || []) : [],
+              skin_code: shiny ? (shiny.skin_part || shiny.skin_code || '') : '',
+              camo: shiny ? (shiny.camo_paste || shiny.camo_c_code || '') : '',
+              base85_serial: shiny ? (shiny.base85_serial || shiny.echo4_serial_u || '') : '',
+              acquisition_kind: shiny ? (shiny.acquisition_kind || '') : '',
+              yaml_key: shiny ? (shiny.yaml_key || '') : '',
+              itempool_shiny: shiny ? (shiny.itempool_shiny || '') : ''
+            });
+          });
+        });
+        rows.sort(function (a, b) {
+          /* Legendary first, then epic → common */
+          var tierOrder = { legendary: 1, pearl: 2, epic: 3, rare: 4, uncommon: 5, common: 6 };
+          var ta = tierOrder[a.tier] || 9;
+          var tb = tierOrder[b.tier] || 9;
+          if (ta !== tb) return ta - tb;
+          var ca = String(a.category || '');
+          var cb = String(b.category || '');
+          if (ca !== cb) return ca.localeCompare(cb);
+          return a.label.localeCompare(b.label, undefined, { sensitivity: 'base' });
+        });
+        return rows;
+      })();
+
+      var HINT_KIND_DISPLAY = {
+        vault_card: 'Vault Card',
+        base_legendary: 'Vault Card legendary',
+        challenge: 'Challenge',
+        loot_config: 'Chest / loot',
+        boss_drop: 'Boss drop',
+        reward: 'Reward',
+        reward_ref: 'Reward',
+        vendor: 'Vendor',
+        shift: 'SHiFT',
+        acquisition: 'How to get',
+        unlock_condition: 'Phosphene unlock'
+      };
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 1600);
+      }
+
+      function variantPill(g) {
+        if (isCompletionSkin(g)) {
+          return '<span class="pill" title="Weapon-wide reward for collecting all Shine The Brightest skins">Completion skin</span>';
+        }
+        if (isPearl(g)) {
+          var cp = g.community_pearl || {};
+          var st = cp.phosphene_status;
+          var ph = cp.can_be_phosphene;
+          var extra = '';
+          if (st === 'verified_yes' || ph === true) {
+            extra = ' <span class="pill pill--phos" title="Export: challenge and/or shiny pool + Cosmetics_Weapon_Shiny_*">+ phosphene</span>';
+          } else if (st === 'verified_no' || ph === false) {
+            extra = ' <span class="subtle" title="Export: no challenge / shiny-pool+cosmetic proof">(no phosphene)</span>';
+          } else {
+            extra = ' <span class="subtle" title="Phosphene status ambiguous — do not claim Yes">(phosphene ?)</span>';
+          }
+          return '<span class="pill pill--pearl">Pearlescent</span>' + extra;
+        }
+        return '<span class="pill pill--phos">Phosphene</span>';
+      }
+
+      function codeKindClass(label) {
+        var l = String(label || '').toLowerCase();
+        if (/serial|base85/.test(l)) return 'code--serial';
+        if (/legendary|pearl|comp|item id/.test(l)) return 'code--itemid';
+        if (/skin part|skin code|skin/.test(l)) return 'code--skin';
+        if (/camo|c token/.test(l)) return 'code--camo';
+        if (/pool|itempool/.test(l)) return 'code--pool';
+        if (/actor|spawn|cosmetic|unlock|catalog|yaml|key|asset|row|balance|inv|parent/.test(l)) return 'code--actor';
+        return 'code--meta';
+      }
+
+      function codeCell(text, label) {
+        if (!text) return '<span class="subtle">—</span>';
+        var kind = codeKindClass(label);
+        return '<code class="copyable ' + kind + '" data-copy-label="' + esc(label || 'value') + '">' + esc(text) + '</code>';
+      }
+
+      function legendaryCompForGun(g) {
+        var cp = g.community_pearl;
+        if (cp && cp.comp_legendary_candidates && cp.comp_legendary_candidates.length) {
+          return cp.comp_legendary_candidates[0];
+        }
+        if (g.comp && !/comp_06_pearl/i.test(g.comp)) return g.comp;
+        return '';
+      }
+
+      function pearlCompForGun(g) {
+        var cp = g.community_pearl;
+        if (cp && cp.comp_pearl) return cp.comp_pearl;
+        if (g.comp && /comp_06_pearl/i.test(g.comp)) return g.comp;
+        if (cp) return cp.comp_pearl_expected || '';
+        return '';
+      }
+
+      function legendaryCompCell(g) {
+        var comp = legendaryCompForGun(g);
+        if (comp) return codeCell(comp, 'Item ID');
+        return '<span class="subtle">—</span>';
+      }
+
+      function pearlCompCell(g) {
+        var comp = pearlCompForGun(g);
+        if (comp) return codeCell(comp, 'Pearl ID');
+        return '<span class="subtle">—</span>';
+      }
+
+      function base85Cell(serial, opts) {
+        opts = opts || {};
+        if (!serial && !opts.deserialized) return '<span class="subtle">—</span>';
+        var forceFull = !!opts.full;
+        var html = '<div class="serial-block">';
+        if (serial) {
+          var short = !forceFull && serial.length > 48;
+          var shown = short ? serial.slice(0, 45) + '…' : serial;
+          html += '<div class="serial-pair"><span class="subtle">Base85</span> ';
+          html += '<code class="copyable serial-full code--serial" data-copy-label="Base85 serial" data-full="' + esc(serial) + '">' + esc(shown) + '</code>';
+          if (short) {
+            html += ' <button type="button" class="serial-toggle" data-full="' + esc(serial) + '">Show full</button>';
+          }
+          html += '</div>';
+        }
+        if (opts.deserialized) {
+          var d = String(opts.deserialized);
+          var dShort = !forceFull && d.length > 72;
+          var dShown = dShort ? d.slice(0, 69) + '…' : d;
+          html += '<div class="serial-pair"><span class="subtle">Deserialized</span> ';
+          html += '<code class="copyable code--deser" data-copy-label="Deserialized serial" data-full="' + esc(d) + '">' + esc(dShown) + '</code>';
+          if (dShort) {
+            html += ' <button type="button" class="serial-toggle" data-full="' + esc(d) + '">Show full</button>';
+          }
+          html += '</div>';
+        }
+        html += '</div>';
+        return html;
+      }
+
+      function serialCellForGun(g, opts) {
+        opts = opts || {};
+        return base85Cell(base85Of(g), {
+          full: opts.full !== false,
+          deserialized: g && (g.deserialized || g.echo4_tail) ? (g.deserialized || null) : null,
+        });
+      }
+
+      function bindCopy(root) {
+        if (!root) return;
+        root.querySelectorAll('.copyable').forEach(function (el) {
+          el.addEventListener('click', function () {
+            var t = el.getAttribute('data-full') || el.textContent || '';
+            if (!t || !navigator.clipboard) return;
+            navigator.clipboard.writeText(t).then(function () {
+              el.classList.add('copied');
+              showToast('Copied ' + (el.getAttribute('data-copy-label') || 'value'));
+              setTimeout(function () { el.classList.remove('copied'); }, 1200);
+            });
+          });
+        });
+        root.querySelectorAll('.parts-copy-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var t = btn.getAttribute('data-copy') || '';
+            if (!t || !navigator.clipboard) return;
+            navigator.clipboard.writeText(t).then(function () {
+              showToast('Copied ' + (btn.getAttribute('data-copy-label') || 'value'));
+            });
+          });
+        });
+        root.querySelectorAll('.serial-toggle').forEach(function (btn) {
+          if (btn.classList.contains('skin-goto-loot')) return;
+          btn.addEventListener('click', function () {
+            var full = btn.getAttribute('data-full') || '';
+            var pair = btn.closest('.serial-pair') || btn.parentElement;
+            var code = pair ? pair.querySelector('code') : btn.previousElementSibling;
+            if (!code || !full) return;
+            var expanded = btn.getAttribute('data-expanded') === '1';
+            if (expanded) {
+              var shortLen = code.classList.contains('code--deser') ? 69 : 45;
+              code.textContent = full.length > shortLen + 3 ? full.slice(0, shortLen) + '…' : full;
+              btn.textContent = 'Show full';
+              btn.setAttribute('data-expanded', '0');
+            } else {
+              code.textContent = full;
+              btn.textContent = 'Collapse';
+              btn.setAttribute('data-expanded', '1');
+            }
+          });
+        });
+      }
+
+      function compStatusPill(g) {
+        var st = g.comp_status || '';
+        if (st === 'confirmed') return '<span class="pill pill--leg">confirmed</span>';
+        if (st === 'export_pending') return '<span class="pill">export pending</span>';
+        if (st === 'catalog') return '<span class="pill">catalog</span>';
+        if (st === 'inferred') return '<span class="pill">inferred</span>';
+        if (st === 'missing') return '<span class="pill">no comp</span>';
+        return '';
+      }
+
+      function pearlStatusPill(g) {
+        var cp = g.community_pearl;
+        if (cp && cp.dlc === 'Raid 2') {
+          return '<span class="pill pill--pearl">Raid 2</span>';
+        }
+        if (cp && cp.comp_pearl) {
+          if (cp.pearl_comp_style === 'comp_06_pearl') return '<span class="pill pill--pearl">comp_06_pearl</span>';
+          return '<span class="pill pill--pearl">legendary pearl</span>';
+        }
+        var st = (cp && cp.status) || g.pool_status || '';
+        if (st === 'export_pending' || st === 'not_in_export') return '<span class="pill">awaiting export</span>';
+        return '<span class="pill">community</span>';
+      }
+
+      function formatPearlNotes(g, sources) {
+        var cp = g.community_pearl;
+        var bits = [];
+        bits.push(pearlAcquisitionPill(g));
+        var playerSrc = playerDropSource(g);
+        if (playerSrc) bits.push(esc(playerSrc));
+        if (cp && isTechnical()) {
+          if (cp.world_criteria_pool) {
+            bits.push('World pool <code class="copyable" data-copy-label="World pearl pool">' + esc(cp.world_criteria_pool) + '</code>');
+          }
+          if (cp.itempool_lists && cp.itempool_lists.length) {
+            bits.push('Lists <code class="copyable" data-copy-label="ItemPoolList">' + esc(cp.itempool_lists.join(', ')) + '</code>');
+          }
+          if (cp.red_text || g.red_text) bits.push('Red text: ' + esc(cp.red_text || g.red_text));
+          if (cp.unique_effect || g.unique_effect) bits.push(esc(cp.unique_effect || g.unique_effect));
+          if (cp.itempool_pearl) {
+            bits.push('Pool <code class="copyable" data-copy-label="Pearl itempool">' + esc(cp.itempool_pearl) + '</code>');
+          }
+          if (cp.acquisition_notes) bits.push('<span class="subtle">' + esc(cp.acquisition_notes) + '</span>');
+          if (!cp.comp_pearl && cp.comp_pearl_expected) {
+            bits.push('Expected pearl: <code class="copyable" data-copy-label="Expected pearl comp">' + esc(cp.comp_pearl_expected) + '</code>');
+          }
+        } else if (((cp && cp.unique_effect) || g.unique_effect) && !playerSrc) {
+          if ((cp && cp.red_text) || g.red_text) bits.push('Red text: ' + esc((cp && cp.red_text) || g.red_text));
+          bits.push(esc((cp && cp.unique_effect) || g.unique_effect));
+        }
+        if (!playerSrc && sources && sources !== 'Pearlescent' && sources !== 'Pearlescent comp' && !isDevDropNote(sources)) {
+          bits.push(esc(sources));
+        }
+        return bits.length ? bits.join('<br>') : '<span class="subtle">Pearlescent</span>';
+      }
+
+      function formatPhospheneNotes(g, sources) {
+        var bits = [];
+        if (g.red_text) bits.push('Red text: ' + esc(g.red_text));
+        if (g.unique_effect) bits.push(esc(g.unique_effect));
+        if (sources && !isDevDropNote(sources)) bits.push(esc(sources));
+        return bits.length ? bits.join('<br>') : '<span class="subtle">—</span>';
+      }
+
+      function isPoolDefPhos(g) {
+        return !isPearl(g) && !isCompletionSkin(g) && g.pool_status === 'pool_def_only';
+      }
+
+      function isCatalogPhos(g) {
+        return !isPearl(g) && !isCompletionSkin(g) && g.pool_status === 'catalog_only';
+      }
+
+      function isBossPhos(g) {
+        return !isPearl(g) && !isCompletionSkin(g) && !isPoolDefPhos(g) && !isCatalogPhos(g);
+      }
+
+      function hintPillClass(kind) {
+        if (kind === 'loot_config') return 'chest';
+        if (kind === 'reward' || kind === 'reward_ref' || kind === 'challenge') return 'reward';
+        if (kind === 'vault_card' || kind === 'base_legendary') return 'vault';
+        if (kind === 'uvh_scalar' || kind === 'itempool_list_ref' || kind === 'boss_drop') return 'uvh';
+        if (kind === 'acquisition') return 'world';
+        if (kind === 'unlock_condition') return 'gear';
+        return 'gear';
+      }
+
+      function formatSourceHints(g) {
+        var hidden = { yaml_unlock: 1, stx_source: 1, catalog_note: 1, itempool_list_ref: 1 };
+        var hints = (g.source_hints || []).filter(function (h) {
+          return h && !hidden[h.kind];
+        });
+        if (!hints.length) {
+          var fallback = '';
+          if (g.drop_note && !/boss link not in|drop pool not in export|pool exists in game|spawn code reference/i.test(g.drop_note)) {
+            fallback = friendlyNote(g.drop_note);
+          } else if (g.pool_def_label && !/boss link not in|drop pool not in export|pool exists in game|spawn code reference/i.test(g.pool_def_label)) {
+            fallback = friendlyNote(g.pool_def_label);
+          }
+          return fallback
+            ? esc(fallback)
+            : '<span class="subtle">Drop source not confirmed</span>';
+        }
+        return '<ul class="hint-list">' + hints.map(function (h) {
+          var kind = h.kind || 'hint';
+          var pill = HINT_KIND_DISPLAY[kind] || kind.replace(/_/g, ' ');
+          var label = friendlyNote(h.label || '');
+          return '<li><span class="pill pill--' + hintPillClass(kind) + '">' + esc(pill) + '</span> ' + esc(label) + '</li>';
+        }).join('') + '</ul>';
+      }
+
+      function categoryLabel(cat) {
+        var labels = {
+          gun: 'Gun', shield: 'Shield', grenade: 'Grenade', repkit: 'Repkit',
+          class_mod: 'Class mod', enhancement: 'Enhancement', heavy: 'Heavy'
+        };
+        return labels[cat] || cat || 'Gear';
+      }
+
+      function appendGearCard(row) {
+        if (!gearCards) return;
+        var card = document.createElement('article');
+        card.className = 'gear-card gear-card--' + esc(row.tier || 'gear');
+        var phosCell = row.phosphene
+          ? '<button type="button" class="serial-toggle skin-goto-loot" data-q="' + esc(row.phosphene) + '">View phosphene · ' + esc(row.phosphene) + '</button>'
+          : '<span class="subtle">No phosphene linked</span>';
+        var drops = '';
+        if (row.drop_sources && row.drop_sources.length) {
+          drops = esc(formatDropSources({ drop_sources: row.drop_sources, drop_note: row.drop_note }));
+        } else if (row.drop_note) {
+          drops = esc(friendlyNote(row.drop_note));
+        }
+        var bits = [];
+        bits.push('<div class="gear-card__head">' +
+          '<h3 class="gear-card__name">' + esc(row.label) + '</h3>' +
+          '<div class="gear-card__meta">' + tierPill(row.tier) +
+          '<span class="pill pill--gear">' + esc(categoryLabel(row.category)) + '</span>' +
+          (row.manufacturer ? '<span class="pill">' + esc(row.manufacturer) + '</span>' : '') +
+          '</div></div>');
+        if (row.weapon_label) {
+          bits.push('<div class="gear-card__row"><strong>Type</strong> <span class="txt-type">' + esc(row.weapon_label) + '</span></div>');
+        }
+        bits.push('<div class="gear-card__row"><strong>Item ID</strong> ' + codeCell(row.comp, 'Item ID') + '</div>');
+        bits.push('<div class="gear-card__row"><strong>Loot pool</strong> ' + codeCell(row.itempool, 'Loot pool') + '</div>');
+        if (row.itempool_shiny) {
+          bits.push('<div class="gear-card__row"><strong>Shiny pool</strong> ' + codeCell(row.itempool_shiny, 'Shiny pool') + '</div>');
+        }
+        if (row.skin_code || row.camo) {
+          bits.push('<div class="gear-card__row"><strong>Skin / camo</strong> ' +
+            (row.skin_code ? codeCell(row.skin_code, 'Skin part') : '') +
+            (row.skin_code && row.camo ? ' + ' : '') +
+            (row.camo ? codeCell(row.camo, 'c token') : '') +
+            '</div>');
+        }
+        if (row.yaml_key) {
+          bits.push('<div class="gear-card__row"><strong>Catalog key</strong> ' + codeCell(row.yaml_key, 'Catalog key') + '</div>');
+        }
+        if (drops) {
+          bits.push('<div class="gear-card__row"><strong>Drops from</strong> <span class="txt-drops">' + drops + '</span></div>');
+        }
+        if (row.acquisition_kind) {
+          bits.push('<div class="gear-card__row">' + acquisitionStatusPill({ acquisition_kind: row.acquisition_kind }) + '</div>');
+        }
+        bits.push('<div class="gear-card__row gear-card__phos"><strong>Phosphene</strong> ' + phosCell + '</div>');
+        if (row.base85_serial || row.deserialized) {
+          bits.push('<div class="gear-card__row"><strong>Serial</strong> ' + base85Cell(row.base85_serial, { full: true, deserialized: row.deserialized || null }) + '</div>');
+        }
+        card.innerHTML = bits.join('');
+        gearCards.appendChild(card);
+      }
+
+      function renderGearTierBar(activeTier) {
+        if (!gearTierBar) return;
+        var tiers = ['', 'legendary', 'epic', 'rare', 'uncommon', 'common'];
+        var labels = { '': 'All', legendary: 'Legendary', epic: 'Epic', rare: 'Rare', uncommon: 'Uncommon', common: 'Common' };
+        gearTierBar.innerHTML = tiers.map(function (t) {
+          return '<button type="button" data-tier="' + esc(t) + '" class="' + (activeTier === t ? 'active' : '') + '">' + esc(labels[t] || t) + '</button>';
+        }).join('');
+        gearTierBar.querySelectorAll('button').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            if (gearTierFilter) gearTierFilter.value = btn.getAttribute('data-tier') || '';
+            render();
+          });
+        });
+      }
+
+      function populatePartsManFilter() {
+        if (!partsManFilter || !partsData || !partsData.parts) return;
+        var seen = {};
+        var mans = [];
+        partsData.parts.forEach(function (p) {
+          var m = String(p.manufacturer || '').trim();
+          if (!m || seen[m]) return;
+          seen[m] = true;
+          mans.push(m);
+        });
+        mans.sort(function (a, b) { return a.localeCompare(b); });
+        var cur = partsManFilter.value || '';
+        partsManFilter.innerHTML = '<option value="">All manufacturers</option>' + mans.map(function (m) {
+          return '<option value="' + esc(m) + '"' + (m === cur ? ' selected' : '') + '>' + esc(m) + '</option>';
+        }).join('');
+      }
+
+      function renderPartsSlotBar(activeSlot) {
+        if (!partsSlotBar) return;
+        var slots = [
+          { id: 'underbarrel', label: 'Underbarrel' },
+          { id: '', label: 'All' },
+          { id: 'barrel', label: 'Barrel' },
+          { id: 'magazine', label: 'Magazine' },
+          { id: 'magazine_acc', label: 'Mag Acc' },
+          { id: 'scope', label: 'Scope' },
+          { id: 'grip', label: 'Grip' },
+          { id: 'body', label: 'Body' },
+          { id: 'element', label: 'Element' },
+          { id: 'firmware', label: 'Firmware' }
+        ];
+        partsSlotBar.innerHTML = slots.map(function (s) {
+          return '<button type="button" data-slot="' + esc(s.id) + '" class="' + (activeSlot === s.id ? 'active' : '') + '">' + esc(s.label) + '</button>';
+        }).join('');
+        partsSlotBar.querySelectorAll('button').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            if (partsSlotFilter) partsSlotFilter.value = btn.getAttribute('data-slot') || '';
+            render();
+          });
+        });
+      }
+
+      function formatPartDamageLine(p) {
+        if (p.damage != null && p.projectiles != null && p.projectiles > 1) {
+          return p.damage + ' × ' + p.projectiles + ' = ' + (p.damage_product != null ? p.damage_product : (p.damage * p.projectiles));
+        }
+        if (p.damage != null) return String(p.damage) + ' damage';
+        return '';
+      }
+
+      function partGameName(p) {
+        return String(p.game_name || p.name || '').trim();
+      }
+
+      function partPartName(p) {
+        return String(p.part_name || '').trim();
+      }
+
+      function partNamesHtml(p) {
+        var game = partGameName(p);
+        var part = partPartName(p);
+        var bits = [];
+        if (game) {
+          bits.push('<h3 class="gear-card__name">' + esc(game) + '</h3>');
+          if (part && part.toLowerCase() !== game.toLowerCase()) {
+            bits.push('<div class="gear-card__partname">Part: ' + esc(part) + '</div>');
+          }
+        } else if (part) {
+          bits.push('<h3 class="gear-card__name">' + esc(part) + '</h3>');
+          bits.push('<div class="gear-card__gamename">Part name (no separate in-game title)</div>');
+        } else {
+          bits.push('<h3 class="gear-card__name">' + esc(p.code || 'Part') + '</h3>');
+        }
+        return bits.join('');
+      }
+
+      function partCopyButtons(p) {
+        var bits = ['<div class="parts-copy-row">'];
+        if (p.code) {
+          bits.push('<button type="button" class="parts-copy-btn" data-copy="' + esc(p.code) + '" data-copy-label="spawn code">Copy spawn</button>');
+        }
+        if (p.id_raw) {
+          bits.push('<button type="button" class="parts-copy-btn" data-copy="' + esc(p.id_raw) + '" data-copy-label="part ID">Copy ID</button>');
+        }
+        bits.push('</div>');
+        return bits.join('');
+      }
+
+      function appendPartCard(p) {
+        if (!partsCards) return;
+        var card = document.createElement('article');
+        card.className = 'gear-card gear-card--' + esc(p.slot || 'other');
+        var bits = [];
+        bits.push('<div class="gear-card__head">' +
+          partNamesHtml(p) +
+          '<div class="gear-card__meta">' +
+          '<span class="pill pill--gear">' + esc(p.slot_label || p.slot || 'Part') + '</span>' +
+          (p.manufacturer ? '<span class="pill">' + esc(p.manufacturer) + '</span>' : '') +
+          (p.weapon_type ? '<span class="pill">' + esc(p.weapon_type) + '</span>' : '') +
+          '</div></div>');
+        var dmg = formatPartDamageLine(p);
+        if (dmg) bits.push('<div class="gear-card__dmg">' + esc(dmg) + '</div>');
+        bits.push('<div class="gear-card__row"><strong>Spawn</strong> ' + codeCell(p.code, 'Part spawn') + '</div>');
+        if (p.id_raw) bits.push('<div class="gear-card__row"><strong>ID</strong> ' + codeCell(p.id_raw, 'Part ID') + '</div>');
+        if (p.part_type) bits.push('<div class="gear-card__row"><strong>Part type</strong> <span class="txt-type">' + esc(p.part_type) + '</span></div>');
+        if (p.stat_lines && p.stat_lines.length) {
+          bits.push('<ul class="gear-card__stats">' + p.stat_lines.map(function (line) {
+            return '<li>' + esc(line) + '</li>';
+          }).join('') + '</ul>');
+        }
+        bits.push(partCopyButtons(p));
+        card.innerHTML = bits.join('');
+        partsCards.appendChild(card);
+      }
+
+      function appendPartTableRow(p) {
+        if (!partsTableBody) return;
+        var tr = document.createElement('tr');
+        var game = partGameName(p);
+        var part = partPartName(p);
+        var names = '<div class="parts-table-names">';
+        if (game) names += '<span class="game">' + esc(game) + '</span>';
+        if (part) names += '<span class="part">' + (game ? 'Part: ' : '') + esc(part) + '</span>';
+        if (!game && !part) names += '<span class="game">' + esc(p.code || '—') + '</span>';
+        names += '</div>';
+        var mfr = [p.manufacturer, p.weapon_type].filter(Boolean).map(function (x) { return esc(x); }).join(' · ') || '—';
+        var stats = (p.stat_lines && p.stat_lines.length)
+          ? esc(p.stat_lines.slice(0, 4).join(' · '))
+          : '—';
+        tr.innerHTML =
+          '<td>' + names + '</td>' +
+          '<td>' + esc(formatPartDamageLine(p) || '—') + '</td>' +
+          '<td>' + mfr + '</td>' +
+          '<td>' + codeCell(p.code, 'Part spawn') + partCopyButtons(p) + '</td>' +
+          '<td>' + (p.id_raw ? codeCell(p.id_raw, 'Part ID') : '—') + '</td>' +
+          '<td>' + stats + '</td>';
+        partsTableBody.appendChild(tr);
+      }
+
+      function renderPartsTopStrip(pool) {
+        if (!partsTopStrip) return;
+        var ranked = pool.filter(function (p) {
+          return p.damage != null || p.damage_product != null;
+        }).slice(0, 5);
+        if (!ranked.length) {
+          partsTopStrip.classList.add('hidden');
+          partsTopStrip.innerHTML = '';
+          return;
+        }
+        partsTopStrip.classList.remove('hidden');
+        partsTopStrip.innerHTML = ranked.map(function (p, i) {
+          var game = partGameName(p);
+          var part = partPartName(p);
+          return '<div class="parts-top-chip">' +
+            '<div class="parts-top-chip__rank">#' + (i + 1) + ' damage</div>' +
+            '<div class="parts-top-chip__name">' + esc(game || part || p.code) + '</div>' +
+            (part && game && part.toLowerCase() !== game.toLowerCase()
+              ? '<div class="parts-top-chip__part">' + esc(part) + '</div>'
+              : '') +
+            '<div class="parts-top-chip__dmg">' + esc(formatPartDamageLine(p)) + '</div>' +
+            '</div>';
+        }).join('');
+      }
+
+      function acquisitionStatusPill(g) {
+        var kind = g.acquisition_kind || '';
+        if (kind === 'challenge') return '<span class="pill pill--pooldef">Challenge</span>';
+        if (kind === 'collection_challenge') return '<span class="pill pill--pooldef">Collection</span>';
+        if (kind === 'campaign_unlock') return '<span class="pill pill--pooldef">Campaign unlock</span>';
+        if (kind === 'chest') return '<span class="pill pill--pooldef">Chest / loot</span>';
+        if (kind === 'takedown') return '<span class="pill pill--pooldef">Takedown</span>';
+        if (kind === 'event') return '<span class="pill pill--catalog">Event</span>';
+        if (kind === 'legendary_only') return '<span class="pill pill--catalog">Base legendary</span>';
+        if (kind === 'unreleased') return '<span class="pill pill--catalog">Unreleased</span>';
+        if (g.pool_status === 'pool_def_only') return '<span class="pill pill--pooldef">Unlock / event</span>';
+        return '<span class="pill pill--catalog">No boss pool</span>';
+      }
+
+      function poolDefStatusPill(g) {
+        return acquisitionStatusPill(g || {});
+      }
+
+      function catalogStatusPill(g) {
+        return acquisitionStatusPill(g || {});
+      }
+
+      function gunStatus(g) {
+        if (g.pool_status === 'community_pearl_unverified') return '<span class="subtle">Raid 2 — not in Nexus export</span>';
+        if (g.pool_status === 'community_pearl') return '<span class="subtle">Raid 2 pearlescent</span>';
+        if (g.pool_status === 'pool_def_only') return '';
+        if (g.pool_status === 'catalog_only') return '';
+        if (g.pool_status === 'echo4_inferred') return '';
+        if (!base85Of(g) && g.code_source === 'stx_rarities') return '<span class="subtle">no serial yet</span>';
+        if (g.pool_status === 'boss_drop') return '<span class="subtle">boss drop</span>';
+        return '';
+      }
+
+      function shinyCosmeticId(g) {
+        var cos = String(g.camo_cosmetic || g.cosmetic_spawn || g.cosmetic || '').trim();
+        if (cos) return cos;
+        var paste = String(g.camo_paste || g.camo_c_code || '').trim();
+        var m = paste.match(/Cosmetics_Weapon_Shiny_[A-Za-z0-9_]+/i);
+        return m ? m[0] : '';
+      }
+
+      function shinyCosmeticTail(cosmetic) {
+        var m = String(cosmetic || '').match(/Cosmetics_Weapon_Shiny_([A-Za-z0-9_]+)/i);
+        return m ? m[1] : '';
+      }
+
+      function normNameToken(s) {
+        return String(s || '')
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, '');
+      }
+
+      /** Always-visible copyable internal ids under the in-game display name. */
+      function formatGunInternalBits(g) {
+        if (!g) return [];
+        var display = String(g.display_name || g.gun_name || g.label || '').trim();
+        var displayNorm = normNameToken(display);
+        var bits = [];
+        var seen = Object.create(null);
+        function pushCode(label, text) {
+          var t = String(text || '').trim();
+          if (!t) return;
+          var key = t.toLowerCase();
+          if (seen[key]) return;
+          seen[key] = true;
+          bits.push('<code class="copyable" data-copy-label="' + esc(label) + '">' + esc(t) + '</code>');
+        }
+        var cos = shinyCosmeticId(g);
+        var cosTail = shinyCosmeticTail(cos);
+        if (cosTail && normNameToken(cosTail) !== displayNorm) {
+          pushCode('Internal id', cosTail);
+        }
+        if (cos) {
+          pushCode('Cosmetic', cos);
+        } else if (g.yaml_key) {
+          pushCode('Catalog key', g.yaml_key);
+        } else if (g.slug && normNameToken(g.slug) !== displayNorm) {
+          pushCode('Slug', g.slug);
+        }
+        if (g.comp && normNameToken(g.comp) !== displayNorm) {
+          pushCode('Item ID', g.comp);
+        }
+        return bits;
+      }
+
+      function formatGunInternalLine(g) {
+        var bits = formatGunInternalBits(g);
+        return bits.length ? '<div class="boss-code-line">' + bits.join(' · ') + '</div>' : '';
+      }
+
+      /**
+       * In-game display name + always-on internal id line (cosmetic / slug / comp).
+       * opts.statusHtml — optional status span after the title.
+       * opts.includeWeapon — default true; append weapon_label when present.
+       */
+      function formatGunNameCell(g, opts) {
+        opts = opts || {};
+        var name = String((g && (g.display_name || g.gun_name || g.label)) || '—').trim() || '—';
+        var title = '<strong>' + esc(name) + '</strong>';
+        var includeWeapon = opts.includeWeapon !== false;
+        var weaponHint = includeWeapon && g && g.weapon_label
+          ? '<span class="txt-type">' + esc(g.weapon_label) + '</span>'
+          : '';
+        var statusHtml = opts.statusHtml || '';
+        return '<div class="gun-name">' + title + weaponHint + statusHtml + formatGunInternalLine(g) + '</div>';
+      }
+
+      function formatShinyDropLine(d) {
+        var type = isPearl(d)
+          ? '<span class="pill pill--pearl">Pearlescent</span>'
+          : '<span class="pill pill--phos">Phosphene</span>';
+        var name = d.gun_name || d.display_name || d.label;
+        var nameBlock =
+          '<span class="gun-name drop-gun-name"><strong>' + esc(name) + '</strong>' + formatGunInternalLine(d) + '</span>';
+        if (!isTechnical()) {
+          return '<li>' + [dropIcon(d), type, nameBlock, formatDropProb(d)].join(' ') + '</li>';
+        }
+        var skin = d.skin_part || d.skin_code;
+        var camo = d.camo_paste || d.camo_c_code;
+        var serial = base85Of(d);
+        var bits = [dropIcon(d), type, nameBlock, formatDropProb(d)];
+        if (d.itempool || d.itempool_shiny) {
+          bits.push('<span class="subtle">shiny pool</span> ' + codeCell(d.itempool || d.itempool_shiny, 'Shiny pool'));
+        }
+        if (d.comp) bits.push('<span class="subtle">base</span> ' + codeCell(d.comp, 'Item ID'));
+        if (skin) bits.push('skin ' + codeCell(skin, 'Skin part'));
+        if (camo) bits.push('c ' + codeCell(camo, 'c token'));
+        if (serial) {
+          var shownSer = serial.length > 36 ? serial.slice(0, 33) + '…' : serial;
+          bits.push('serial <code class="copyable serial-full code--serial" data-copy-label="Base85 serial" data-full="' + esc(serial) + '">' + esc(shownSer) + '</code>');
+        }
+        return '<li>' + bits.join(' ') + '</li>';
+      }
+
+      function kindPill(kind, category) {
+        if (kind === 'shiny') return '<span class="pill pill--phos">Shiny</span>';
+        if (kind === 'pearl') return '<span class="pill pill--pearl">Pearlescent</span>';
+        if (kind === 'common') return '<span class="pill pill--common">Common</span>';
+        if (kind === 'uncommon') return '<span class="pill pill--uncommon">Uncommon</span>';
+        if (kind === 'rare') return '<span class="pill pill--rare">Rare</span>';
+        if (kind === 'epic') return '<span class="pill pill--epic">Epic</span>';
+        if (kind === 'legendary' || kind === 'legendary_pool') {
+          var cat = category || 'gear';
+          if (cat === 'shield') return '<span class="pill pill--shield">Legendary shield</span>';
+          if (cat === 'gun') return '<span class="pill pill--leg">Legendary gun</span>';
+          if (cat === 'repkit') return '<span class="pill pill--leg">Legendary repkit</span>';
+          return '<span class="pill pill--leg">Legendary</span>';
+        }
+        if (category === 'shield') return '<span class="pill pill--shield">Shield</span>';
+        return '<span class="pill pill--gear">' + esc(kind) + '</span>';
+      }
+
+      function dropMatchesKind(d, filter) {
+        if (!filter) return true;
+        var kind = String(d.kind || '').toLowerCase();
+        var cat = String(d.category || '').toLowerCase();
+        var rarity = String(d.rarity || kind).toLowerCase();
+        if (filter === 'shiny') return kind === 'shiny' || d.is_shiny;
+        if (filter === 'legendary') return kind === 'legendary' || kind === 'legendary_pool';
+        if (filter === 'pearl') return kind === 'pearl';
+        if (filter === 'pool') return kind === 'itempool' || kind === 'pool';
+        if (filter === 'shield') return cat === 'shield';
+        if (filter === 'grenade') return cat === 'grenade';
+        if (filter === 'repkit') return cat === 'repkit';
+        if (['common', 'uncommon', 'rare', 'epic'].indexOf(filter) >= 0) {
+          return rarity === filter || kind === filter;
+        }
+        return true;
+      }
+
+      function tierPill(tier) {
+        if (tier === 'common') return '<span class="pill pill--common">Common</span>';
+        if (tier === 'uncommon') return '<span class="pill pill--uncommon">Uncommon</span>';
+        if (tier === 'rare') return '<span class="pill pill--rare">Rare</span>';
+        if (tier === 'epic') return '<span class="pill pill--epic">Epic</span>';
+        if (tier === 'legendary') return '<span class="pill pill--leg">Legendary</span>';
+        return '<span class="pill pill--gear">' + esc(tier || 'pool') + '</span>';
+      }
+
+      function pctCell(prob, how) {
+        if (!(typeof prob === 'number' && Number.isFinite(prob))) return '<span class="subtle">—</span>';
+        var pct = prob * 100;
+        var main = pct >= 10 ? Math.round(pct) + '%' : (pct >= 1 ? pct.toFixed(1) + '%' : pct.toFixed(2) + '%');
+        var title = '';
+        if (how != null && typeof how === 'number' && Number.isFinite(how)) {
+          title = ' title="Expected items when this tier drops loot: ~' + how.toFixed(2) + '"';
+        }
+        return '<span class="drop-pct"' + title + '>' + main + '</span>';
+      }
+
+      function dropProbDisplay(d) {
+        var scale = window.LootDropProbScale;
+        var base = (d && (d.drop_prob_base != null ? d.drop_prob_base : d.drop_prob));
+        if (!scale) {
+          return {
+            prob: base,
+            baseProb: base,
+            scaled: false,
+            hint: 'Estimated chance per boss kill from game loot tables.',
+          };
+        }
+        var scaledProb = scale.scaledDropProb(d, dropScaleCtx);
+        var isScaled = dropScaleCtx.uvhLevel > 0 && scale.isScalableDrop(d) &&
+          base != null && scaledProb != null && Math.abs(scaledProb - base) > 1e-12;
+        var hint = 'Estimated chance per boss kill from game loot tables.';
+        if (d.drop_prob_method === 'weighted') {
+          hint += ' Split by item weight within the loot tier.';
+        } else if (d.drop_prob_method === 'equal_split' || (d.drop_prob_note && /equal split/i.test(d.drop_prob_note))) {
+          hint += ' Split evenly with other items in the same loot tier.';
+        } else if (d.prob_slot_label) {
+          hint += ' (' + d.prob_slot_label + ' tier.)';
+        }
+        var scaleHint = scale.scaleHint(d, dropScaleCtx);
+        if (scaleHint) hint += ' ' + scaleHint;
+        else if (d.prob_datatable && scale.TABLE_LABELS[d.prob_datatable]) {
+          hint += ' ' + scale.tableLabel(d.prob_datatable) + ' table.';
+        }
+        return {
+          prob: isScaled ? scaledProb : base,
+          baseProb: base,
+          scaled: isScaled,
+          hint: hint,
+        };
+      }
+
+      function formatProbSpan(prob, hint, extraClass) {
+        if (!(typeof prob === 'number' && Number.isFinite(prob))) return '';
+        var scale = window.LootDropProbScale;
+        var txt = scale ? scale.formatProbPct(prob) : (prob * 100).toFixed(2) + '%';
+        var cls = 'drop-pct' + (extraClass ? ' ' + extraClass : '');
+        return '<span class="' + cls + '" title="' + esc(hint) + '">≈' + txt + '</span>';
+      }
+
+      function formatDropProb(d) {
+        if (!d) return '';
+        var disp = dropProbDisplay(d);
+        if (typeof disp.prob === 'number' && Number.isFinite(disp.prob)) {
+          var html = formatProbSpan(disp.prob, disp.hint, disp.scaled ? 'drop-pct--scaled' : '');
+          if (disp.scaled && dropScaleCtx.showCompare && typeof disp.baseProb === 'number') {
+            var scale = window.LootDropProbScale;
+            var baseTxt = scale ? scale.formatProbPct(disp.baseProb) : (disp.baseProb * 100).toFixed(2) + '%';
+            html += '<span class="drop-pct--compare" title="Rate at UVH 0">(' + baseTxt + ' at UVH 0)</span>';
+          }
+          return html;
+        }
+        if (d.drop_prob_status === 'tier_only' || d.prob_slot_label) {
+          var tier = d.prob_slot_label || d.prob_slot || 'Loot tier';
+          return '<span class="subtle" title="Loot tier found in game data — exact per-kill rate not calculated">'
+            + esc(tier) + ' · rate unknown</span>';
+        }
+        if (d.drop_prob_status === 'unknown') {
+          return '<span class="subtle" title="No loot tier or rate in export">Rate unknown</span>';
+        }
+        return '';
+      }
+
+      function dropIcon(d) {
+        return (window.LootRefIcons && LootRefIcons.dropIconHtml) ? LootRefIcons.dropIconHtml(d, 18) : '';
+      }
+
+      function poolHeaderIcon(p) {
+        return (window.LootRefIcons && LootRefIcons.poolHeaderIconHtml) ? LootRefIcons.poolHeaderIconHtml(p) : dropIcon({
+          kind: p.tier,
+          category: p.category,
+          comp: (p.inv_comps && p.inv_comps[0]) ? p.inv_comps[0].comp : '',
+          itempool: p.itempool,
+        });
+      }
+
+      function kindPillWithIcon(kind, category, d) {
+        var payload = d || { kind: kind, category: category };
+        if (!payload.kind) payload.kind = kind;
+        if (!payload.category) payload.category = category;
+        var icon = dropIcon(payload);
+        return '<span class="icon-pill">' + icon + kindPill(kind, category) + '</span>';
+      }
+
+      function dropLine(d) {
+        var isShiny = d.kind === 'shiny' || d.is_shiny;
+        var title = isShiny ? (d.gun_name || d.display_name || d.label) : d.label;
+        var prob = formatDropProb(d);
+        if (isShiny) {
+          var shinyName =
+            '<span class="gun-name drop-gun-name"><strong>' + esc(title) + '</strong>' + formatGunInternalLine(d) + '</span>';
+          if (!isTechnical()) {
+            return '<li>' + kindPillWithIcon(d.kind, d.category, d) + shinyName + ' ' + prob + '</li>';
+          }
+          var shinyBits = [kindPillWithIcon(d.kind, d.category, d), shinyName, prob];
+          if (d.itempool || d.itempool_shiny) {
+            shinyBits.push('<span class="subtle">pool</span> ' + codeCell(d.itempool || d.itempool_shiny, 'Loot pool'));
+          }
+          if (d.comp) shinyBits.push(codeCell(d.comp, 'Item ID'));
+          return '<li>' + shinyBits.join(' ') + '</li>';
+        }
+        if (!isTechnical()) {
+          return '<li>' + kindPillWithIcon(d.kind, d.category, d) + '<strong>' + esc(title) + '</strong> ' + prob + '</li>';
+        }
+        var code = d.comp ? codeCell(d.comp, 'Item ID') : (d.itempool ? codeCell(d.itempool, 'Loot pool') : '');
+        return '<li>' + kindPillWithIcon(d.kind, d.category, d) + '<strong class="txt-name">' + esc(title) + '</strong> ' + code + ' ' + prob + '</li>';
+      }
+
+      function normalizeSearchHay(s) {
+        return String(s || '')
+          .toLowerCase()
+          .replace(/<[^>]+>/g, ' ')
+          .replace(/teramorpheus/g, 'terramorphous')
+          .replace(/teramorphius/g, 'terramorphous')
+          .replace(/[^a-z0-9]+/g, ' ')
+          .replace(/\s+/g, ' ')
+          .trim();
+      }
+
+      function hay(parts) {
+        return normalizeSearchHay(parts.filter(Boolean).join(' '));
+      }
+
+      function searchMatchesTerm(haystack, term) {
+        if (!term) return true;
+        var h = normalizeSearchHay(haystack);
+        var t = normalizeSearchHay(term);
+        if (!t) return true;
+        if (h.indexOf(t) >= 0) return true;
+        var tParts = t.split(' ').filter(function (p) { return p.length >= 3; });
+        if (!tParts.length) return h.indexOf(t) >= 0;
+        return tParts.every(function (p) { return h.indexOf(p) >= 0; });
+      }
+
+      function bossSearchHay(e, extraParts) {
+        var parts = [
+          e.spawn_label,
+          e.character_def,
+          e.row_name,
+          e.balance_row,
+          e.display_name,
+          e.in_game_name,
+          e.itempool_list,
+          Array.isArray(e.search_aliases) ? e.search_aliases.join(' ') : '',
+        ];
+        if (extraParts && extraParts.length) parts = parts.concat(extraParts);
+        return hay(parts);
+      }
+
+      var renderNormalEnemies = window.LootRefNormalEnemies && window.LootRefNormalEnemies.init({
+        esc: esc,
+        hay: hay,
+        pctCell: pctCell,
+        bindCopy: bindCopy,
+        enemyTiers: enemyTiers,
+        lootRef: data,
+        rarityData: rarityData,
+        enemyRef: enemyRef,
+        tierSummaryBody: tierSummaryBody,
+        tierCards: tierCards,
+        actorCards: actorCards,
+        combatOnly: combatOnly,
+        hideBossRank: hideBossRank,
+        isTechnical: isTechnical,
+        formatActorHeading: function (a, pillsHtml) {
+          var inGame = String(a.display_name || '').trim() || String(a.key || '').trim() || '—';
+          var bits = [];
+          if (a.key) bits.push('Actor <code class="copyable" data-copy-label="Actor">' + esc(a.key) + '</code>');
+          if (a.balance_row) bits.push('Balance <code class="copyable" data-copy-label="Balance row">' + esc(a.balance_row) + '</code>');
+          if (a.parent_actor) bits.push('Parent <code class="copyable" data-copy-label="Parent">' + esc(a.parent_actor) + '</code>');
+          var codeLine = bits.length ? '<div class="boss-code-line">' + bits.join(' · ') + '</div>' : '';
+          return '<h3>' + (pillsHtml || '') + esc(inGame) + '</h3>' + codeLine;
+        },
+      });
+
+      function skinKindPill(kind) {
+        if (kind === 'weapon_mat') return '<span class="pill">Weapon camo</span>';
+        if (kind === 'weapon_skin_code') return '<span class="pill">Legendary skin code</span>';
+        if (kind === 'phosphene') return '<span class="pill pill--phos">Phosphene</span>';
+        if (kind === 'completion') return '<span class="pill" title="Weapon-wide reward for collecting all Shine The Brightest skins">Completion skin</span>';
+        if (kind === 'pearlescent') return '<span class="pill pill--pearl">Pearlescent</span>';
+        if (kind === 'player_skin') return '<span class="pill pill--vault">Player outfit</span>';
+        if (kind === 'player_skin_filter') return '<span class="pill pill--vault">Outfit filter</span>';
+        if (kind === 'player_head') return '<span class="pill pill--vault">Player head</span>';
+        if (kind === 'robodealer_body') return '<span class="pill pill--gear">Claptrap body</span>';
+        if (kind === 'robodealer_head') return '<span class="pill pill--gear">Claptrap head</span>';
+        if (kind === 'companion_skin') return '<span class="pill pill--gear">Companion skin</span>';
+        if (kind === 'companion_attachment') return '<span class="pill pill--gear">Companion attachment</span>';
+        if (kind === 'vehicle_mat') return '<span class="pill pill--world">Vehicle paint</span>';
+        return '<span class="pill">' + esc(kind || 'cosmetic') + '</span>';
+      }
+
+      function skinLootLink(s) {
+        if (!s.loot_link) return '';
+        var tabAttr = (s.kind === 'pearlescent') ? ' data-tab="pearls"' : '';
+        return ' <button type="button" class="serial-toggle skin-goto-loot" data-q="' + esc(s.loot_link) + '"' + tabAttr + '>View drops</button>';
+      }
+
+      function isOutfitKind(kind) {
+        return /^(player_skin|player_skin_filter|player_head|robodealer_body|robodealer_head|companion_skin|companion_attachment|vehicle_mat)$/.test(kind || '');
+      }
+
+      /** Display name + copyable cosmetic / unlock IDs. */
+      function formatSkinNameCell(s) {
+        var title = '<strong>' + esc(s.display_name) + '</strong>';
+        title += skinLootLink(s);
+        var cosmeticInline = s.cosmetic
+          ? ' <code class="copyable boss-spawn-actor" data-copy-label="Cosmetic">' + esc(s.cosmetic) + '</code>'
+          : '';
+        var bits = [];
+        if (s.unlockable) {
+          bits.push('Unlock <code class="copyable" data-copy-label="Unlock ID">' + esc(s.unlockable) + '</code>');
+        }
+        if (s.internal_tail && isOutfitKind(s.kind)) {
+          bits.push('Asset <code class="copyable" data-copy-label="Internal asset">' + esc(s.internal_tail) + '</code>');
+        }
+        if (s.yaml_key) {
+          bits.push('Key <code class="copyable" data-copy-label="Catalog key">' + esc(s.yaml_key) + '</code>');
+        }
+        var codeLine = bits.length ? '<div class="boss-code-line">' + bits.join(' · ') + '</div>' : '';
+        return '<div class="skin-name-cell">' + title + cosmeticInline + codeLine + '</div>';
+      }
+
+      function skinSpawnCodes(s) {
+        var bits = [];
+        if (s.skin_code) bits.push('<code class="copyable" data-copy-label="Skin part">' + esc(s.skin_code) + '</code>');
+        if (s.camo_token) bits.push('<code class="copyable" data-copy-label="Camo token">' + esc(s.camo_token) + '</code>');
+        if (!bits.length && s.internal_tail && (s.kind === 'weapon_mat' || s.kind === 'phosphene' || s.kind === 'pearlescent')) {
+          bits.push('<code class="copyable" data-copy-label="Internal asset">' + esc(s.internal_tail) + '</code>');
+        }
+        if (!bits.length && s.spawn_hint) bits.push('<span class="subtle">' + esc(s.spawn_hint) + '</span>');
+        return bits.length ? bits.join(' + ') : '<span class="subtle">—</span>';
+      }
+
+      function skinDropSource(s) {
+        if (!s.drop_source) return '<span class="subtle">—</span>';
+        return esc(friendlyNote(s.drop_source));
+      }
+
+      function appendSkinSectionRow(title, count) {
+        var tr = document.createElement('tr');
+        tr.className = 'skin-section-row';
+        tr.innerHTML =
+          '<td colspan="8">' + esc(title) +
+          (count != null ? '<span class="skin-section-count">' + count + '</span>' : '') +
+          '</td>';
+        skinBody.appendChild(tr);
+      }
+
+      function appendSkinRow(s) {
+        var tr = document.createElement('tr');
+        tr.innerHTML =
+          '<td>' + formatSkinNameCell(s) + '</td>' +
+          '<td>' + skinKindPill(s.kind) + '</td>' +
+          '<td>' + skinSpawnCodes(s) + '</td>' +
+          '<td>' + base85Cell(s.base85_serial, { full: true, deserialized: s.deserialized || null }) + '</td>' +
+          '<td>' + skinDropSource(s) + '</td>' +
+          '<td class="col-tech">' + codeCell(s.cosmetic, 'Cosmetic') + '</td>' +
+          '<td class="col-tech">' + codeCell(s.yaml_key, 'Catalog key') + '</td>' +
+          '<td class="col-tech">' + codeCell(s.unlockable, 'Unlock ID') + '</td>';
+        skinBody.appendChild(tr);
+      }
+
+      function switchTab(tab) {
+        activeTab = tab;
+        var hash = tab === 'tiers' ? 'normal' : tab;
+        if (location.hash.replace(/^#/, '') !== hash) {
+          history.replaceState(null, '', '#' + hash);
+        }
+        document.querySelectorAll('.tabs button').forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-tab') === tab);
+        });
+        document.getElementById('panel-guns').classList.toggle('hidden', tab !== 'guns');
+        document.getElementById('panel-pearls').classList.toggle('hidden', tab !== 'pearls');
+        document.getElementById('panel-enemies').classList.toggle('hidden', tab !== 'enemies');
+        document.getElementById('panel-all').classList.toggle('hidden', tab !== 'all');
+        document.getElementById('panel-skins').classList.toggle('hidden', tab !== 'skins');
+        document.getElementById('panel-rarities').classList.toggle('hidden', tab !== 'rarities');
+        document.getElementById('panel-chests').classList.toggle('hidden', tab !== 'chests');
+        document.getElementById('panel-rewards').classList.toggle('hidden', tab !== 'rewards');
+        document.getElementById('panel-tiers').classList.toggle('hidden', tab !== 'tiers');
+        document.getElementById('panel-gear').classList.toggle('hidden', tab !== 'gear');
+        document.getElementById('panel-parts').classList.toggle('hidden', tab !== 'parts');
+        gunFilters.classList.toggle('hidden', tab !== 'guns');
+        if (pearlFilters) pearlFilters.classList.toggle('hidden', tab !== 'pearls');
+        allFilters.classList.toggle('hidden', tab !== 'all');
+        if (dropScaleFilters) dropScaleFilters.classList.toggle('hidden', tab !== 'all' && tab !== 'enemies');
+        if (skinFilters) skinFilters.classList.toggle('hidden', tab !== 'skins');
+        if (rarityFilters) rarityFilters.classList.toggle('hidden', tab !== 'rarities');
+        if (normalFilters) normalFilters.classList.toggle('hidden', tab !== 'tiers');
+        if (gearFilters) gearFilters.classList.toggle('hidden', tab !== 'gear');
+        if (partsFilters) partsFilters.classList.toggle('hidden', tab !== 'parts');
+        render();
+      }
+
+      function formatDropSources(g) {
+        var names = [];
+        var seen = {};
+        (g.drop_sources || []).forEach(function (s) {
+          var actor = s.character_def || (s.itempool_list ? actorKeyForItempool(s.itempool_list) : null);
+          var name = String(s.in_game_name || s.enemy_name || '').replace(/\s+True Boss$/i, '').trim();
+          if (!name && actor) name = actorDisplayName(actor) || '';
+          if (!name) return;
+          var label = actor ? (name + ' · ' + actor) : name;
+          var k = (name + '|' + (actor || '')).toLowerCase();
+          if (seen[k]) return;
+          seen[k] = true;
+          names.push(label);
+        });
+        if (names.length) return names.join(', ');
+        if (g.drop_note) return friendlyNote(g.drop_note);
+        return 'Source unknown';
+      }
+
+      function gunPassesFilters(g, isPearlRow) {
+        var serialEl = isPearlRow ? (hasSerialPearl || hasSerial) : hasSerial;
+        if (serialEl && serialEl.checked && !base85Of(g)) return false;
+        if (isPearlRow && worldDropOnly && worldDropOnly.checked && !isWorldDropPearl(g)) return false;
+        if (isPearlRow && pearlPhosOnly && pearlPhosOnly.checked && !pearlHasPhosphene(g)) return false;
+        if (isPearlRow && pearlNoPhosOnly && pearlNoPhosOnly.checked && pearlHasPhosphene(g)) return false;
+        if (!isPearlRow && bossDropOnly && bossDropOnly.checked && g.pool_status !== 'boss_drop') return false;
+        return true;
+      }
+
+      function rowHayForGun(g, isPearlRow, sources) {
+        var dropHay = (g.drop_sources || []).map(function (s) {
+          var actor = s.character_def || (s.itempool_list ? actorKeyForItempool(s.itempool_list) : null);
+          return [s.in_game_name, s.enemy_name, s.row_name, actor, s.itempool_list].join(' ');
+        }).join(' ');
+        return hay([
+          g.display_name, g.comp, legendaryCompForGun(g), pearlCompForGun(g), g.yaml_key, g.itempool_shiny, g.skin_part, g.skin_code, g.camo_paste, g.camo_c_code,
+          base85Of(g), sources, dropHay, g.drop_note, g.slug, g.pool_status, g.variant_label, g.weapon_label,
+          (g.source_hints || []).map(function (h) { return h.label; }).join(' ')
+        ]);
+      }
+
+      function renderGunRow(g, isPearlRow) {
+        var sources = isPearlRow
+          ? (playerDropSource(g) || 'Pearlescent')
+          : formatDropSources(g);
+        var rowHay = rowHayForGun(g, isPearlRow, sources);
+        return { rowHay: rowHay, sources: sources };
+      }
+
+      function appendPoolDefRow(tbody, g) {
+        var tr = document.createElement('tr');
+        var skin = g.skin_part || g.skin_code;
+        tr.innerHTML =
+          '<td>' + formatGunNameCell(g) + '</td>' +
+          '<td>' + legendaryCompCell(g) + '</td>' +
+          '<td class="col-tech">' + poolDefStatusPill(g) + '</td>' +
+          '<td class="col-tech">' + codeCell(g.itempool_shiny, 'Shiny itempool') + '</td>' +
+          '<td>' + codeCell(skin, 'Skin part') + '</td>' +
+          '<td>' + camoTokenCell(g) + '</td>' +
+          '<td>' + serialCellForGun(g) + '</td>' +
+          '<td>' + formatSourceHints(g) + '</td>';
+        tbody.appendChild(tr);
+      }
+
+      function appendCatalogPhosRow(tbody, g) {
+        var tr = document.createElement('tr');
+        var skin = g.skin_part || g.skin_code;
+        var notes = formatSourceHints(g);
+        tr.innerHTML =
+          '<td>' + formatGunNameCell(g) + '</td>' +
+          '<td>' + legendaryCompCell(g) + '</td>' +
+          '<td class="col-tech">' + catalogStatusPill(g) + '</td>' +
+          '<td class="col-tech">' + codeCell(g.yaml_key, 'Catalog key') + '</td>' +
+          '<td>' + codeCell(skin, 'Skin part') + '</td>' +
+          '<td>' + camoTokenCell(g) + '</td>' +
+          '<td>' + serialCellForGun(g) + '</td>' +
+          '<td>' + notes + '</td>';
+        tbody.appendChild(tr);
+      }
+
+      function appendGunRow(tbody, g, isPearlRow, sources, built) {
+        var tr = document.createElement('tr');
+        var skin = g.skin_part || g.skin_code;
+        var status = gunStatus(g);
+        var statusHtml = status && !isPearlRow ? status : '';
+        tr.innerHTML =
+          '<td>' + formatGunNameCell(g, { statusHtml: statusHtml }) + '</td>' +
+          '<td>' + legendaryCompCell(g) + '</td>' +
+          (isPearlRow ? '<td>' + pearlCompCell(g) + '</td>' : '') +
+          (isPearlRow
+            ? '<td class="col-tech">' + pearlStatusPill(g) + '</td>'
+            : '<td class="col-tech">' + compStatusPill(g) + '</td>') +
+          '<td class="col-tech">' + codeCell(g.yaml_key, 'Catalog key') + '</td>' +
+          '<td>' + codeCell(skin, 'Skin part') + '</td>' +
+          '<td>' + camoTokenCell(g) + '</td>' +
+          '<td>' + serialCellForGun(g) + '</td>' +
+          '<td>' + (isPearlRow ? formatPearlNotes(g, sources) : formatPhospheneNotes(g, sources)) + '</td>';
+        tbody.appendChild(tr);
+      }
+
+      function render() {
+        var term = normalizeSearchHay((q.value || '').trim());
+        phosBody.innerHTML = '';
+        poolDefBody.innerHTML = '';
+        catalogPhosBody.innerHTML = '';
+        if (pearlPhosBody) pearlPhosBody.innerHTML = '';
+        if (pearlOnlyBody) pearlOnlyBody.innerHTML = '';
+        if (skinBody) skinBody.innerHTML = '';
+        if (gearCards) gearCards.innerHTML = '';
+        if (partsCards) partsCards.innerHTML = '';
+        if (partsTableBody) partsTableBody.innerHTML = '';
+        if (partsTopStrip) {
+          partsTopStrip.innerHTML = '';
+          partsTopStrip.classList.add('hidden');
+        }
+        enemyCards.innerHTML = '';
+        allEnemyCards.innerHTML = '';
+        if (rarityCards) rarityCards.innerHTML = '';
+        if (chestCards) chestCards.innerHTML = '';
+        if (rewardCards) rewardCards.innerHTML = '';
+        if (tierSummaryBody) tierSummaryBody.innerHTML = '';
+        if (tierCards) tierCards.innerHTML = '';
+        if (actorCards) actorCards.innerHTML = '';
+        var phosShown = 0;
+        var pearlPhosShown = 0;
+        var pearlOnlyShown = 0;
+        var poolDefShown = 0;
+        var catalogPhosShown = 0;
+        var phosTotal = 0;
+        var pearlPhosTotal = 0;
+        var pearlOnlyTotal = 0;
+        var poolDefTotal = (data.pool_def_only_guns || []).length;
+        var catalogPhosTotal = (data.catalog_only_phosphenes || []).length;
+        var poolDefList = data.pool_def_only_guns || [];
+        var catalogPhosList = data.catalog_only_phosphenes || [];
+
+        (data.shiny_guns || []).forEach(function (g) {
+          if (isCompletionSkin(g)) return;
+          var pearlRow = isPearl(g);
+          if (pearlRow) {
+            var withPhos = pearlHasPhosphene(g);
+            if (withPhos) pearlPhosTotal++;
+            else pearlOnlyTotal++;
+            if (!gunPassesFilters(g, true)) return;
+            var builtPearl = renderGunRow(g, true);
+            if (term && !searchMatchesTerm(builtPearl.rowHay, term)) return;
+            if (withPhos) {
+              pearlPhosShown++;
+              if (pearlPhosBody) appendGunRow(pearlPhosBody, g, true, builtPearl.sources);
+            } else {
+              pearlOnlyShown++;
+              if (pearlOnlyBody) appendGunRow(pearlOnlyBody, g, true, builtPearl.sources);
+            }
+            return;
+          }
+          if (isPoolDefPhos(g) || isCatalogPhos(g)) return;
+          phosTotal++;
+          if (!gunPassesFilters(g, false)) return;
+          var built = renderGunRow(g, false);
+          if (term && !searchMatchesTerm(built.rowHay, term)) return;
+          phosShown++;
+          appendGunRow(phosBody, g, false, built.sources);
+        });
+
+        poolDefList.forEach(function (row) {
+          var g = Object.assign({}, row);
+          g.pool_status = 'pool_def_only';
+          if (hasSerial && hasSerial.checked && !base85Of(g)) return;
+          var built = renderGunRow(g, false);
+          if (term && !searchMatchesTerm(built.rowHay, term)) return;
+          poolDefShown++;
+          appendPoolDefRow(poolDefBody, g);
+        });
+
+        catalogPhosList.forEach(function (row) {
+          var g = Object.assign({}, row);
+          g.pool_status = 'catalog_only';
+          if (hasSerial && hasSerial.checked && !base85Of(g)) return;
+          var built = renderGunRow(g, false);
+          if (term && !searchMatchesTerm(built.rowHay, term)) return;
+          catalogPhosShown++;
+          appendCatalogPhosRow(catalogPhosBody, g);
+        });
+
+        bindCopy(phosBody);
+        bindCopy(poolDefBody);
+        bindCopy(catalogPhosBody);
+        if (pearlPhosBody) bindCopy(pearlPhosBody);
+        if (pearlOnlyBody) bindCopy(pearlOnlyBody);
+        phosSectionStat.textContent = phosShown + ' shown' + (phosShown !== phosTotal ? ' of ' + phosTotal : '') +
+          (isTechnical() ? (' · ' + bossPhos + ' boss drops · ' + uPhos + ' with serial') : '');
+        poolDefSectionStat.textContent = poolDefShown + ' shown' + (poolDefShown !== poolDefTotal ? ' of ' + poolDefTotal : '');
+        catalogPhosSectionStat.textContent = catalogPhosShown + ' shown' + (catalogPhosShown !== catalogPhosTotal ? ' of ' + catalogPhosTotal : '');
+        if (pearlPhosSectionStat) {
+          pearlPhosSectionStat.textContent = pearlPhosShown + ' shown' + (pearlPhosShown !== pearlPhosTotal ? ' of ' + pearlPhosTotal : '');
+        }
+        if (pearlOnlySectionStat) {
+          pearlOnlySectionStat.textContent = pearlOnlyShown + ' shown' + (pearlOnlyShown !== pearlOnlyTotal ? ' of ' + pearlOnlyTotal : '');
+        }
+
+        var enemyShown = 0;
+        (data.enemies || []).forEach(function (e) {
+          if (!e.shiny_drop_count) return;
+          var cardHay = bossSearchHay(e, (e.shiny_drops || []).map(function (d) {
+            return [d.gun_name, d.comp, d.yaml_key].join(' ');
+          }));
+          if (term && !searchMatchesTerm(cardHay, term)) return;
+          enemyShown++;
+          var card = document.createElement('div');
+          card.className = 'card';
+          var drops = (e.shiny_drops || []).map(formatShinyDropLine).join('');
+          var phosPills = e.is_true_boss ? '<span class="pill">True Boss</span>' : '';
+          card.innerHTML =
+            formatBossHeading(e, { pills: phosPills, showPool: true }) +
+            '<ul style="margin:8px 0 0 18px; padding:0;">' + drops + '</ul>';
+          enemyCards.appendChild(card);
+        });
+        bindCopy(enemyCards);
+
+        var poolShown = 0;
+        var skinShown = 0;
+        var skinTotal = skinData && skinData.skins ? skinData.skins.length : 0;
+        var gearShown = 0;
+        var partsShown = 0;
+        var bossOnlyOn = bossOnly && bossOnly.checked;
+        var withDropsOn = !withDrops || withDrops.checked;
+        var kindFilter = dropKindFilter ? dropKindFilter.value : '';
+        (data.enemy_pools || []).forEach(function (e) {
+          if (bossOnlyOn && !e.has_boss_row) return;
+          if (withDropsOn && !e.drop_count) return;
+          var filteredDrops = (e.drops || []).filter(function (d) { return dropMatchesKind(d, kindFilter); });
+          if (kindFilter && !filteredDrops.length) return;
+          var actorName = actorDisplayName(resolveBossActor(e));
+          var cardHay = bossSearchHay(e, filteredDrops.map(function (d) {
+            return [d.label, d.comp, d.itempool, d.kind, d.category, d.rarity].join(' ');
+          }).concat(actorName ? [actorName] : []).concat(resolveBossActor(e) ? [resolveBossActor(e)] : []));
+          if (term && !searchMatchesTerm(cardHay, term)) return;
+          poolShown++;
+          var card = document.createElement('div');
+          card.className = 'card';
+          var drops = filteredDrops.map(dropLine).join('');
+          var pills = '';
+          if (e.is_true_boss) pills += '<span class="pill">True Boss</span>';
+          if (e.has_boss_row) pills += '<span class="pill">Named boss</span>';
+          if (e.shiny_drop_count) pills += '<span class="pill pill--shiny">' + e.shiny_drop_count + ' shiny</span>';
+          pills += '<span class="pill">' + (kindFilter ? filteredDrops.length : e.drop_count) + ' drop' + ((kindFilter ? filteredDrops.length : e.drop_count) === 1 ? '' : 's') + '</span>';
+          card.innerHTML =
+            formatBossHeading(e, { pills: pills, showPool: true }) +
+            (isTechnical() && actorName && actorName !== e.display_name
+              ? '<p class="card-blurb subtle">Actor display: ' + esc(actorName) + '</p>'
+              : '<p class="card-blurb">Click a drop for details.</p>') +
+            (drops ? '<ul class="drop-list">' + drops + '</ul>' : '<p class="sub">No loot entries parsed for this boss.</p>');
+          allEnemyCards.appendChild(card);
+        });
+        bindCopy(allEnemyCards);
+
+        var rarityShown = 0;
+        if (rarityData && rarityCards) {
+          var tierFilter = rarityTierFilter ? rarityTierFilter.value : '';
+          var catFilter = rarityCatFilter ? rarityCatFilter.value : '';
+          var needComp = rarityHasComp && rarityHasComp.checked;
+          (rarityData.pools || []).forEach(function (p) {
+            if (tierFilter && p.tier !== tierFilter) return;
+            if (catFilter && p.category !== catFilter) return;
+            if (needComp && !(p.inv_comps && p.inv_comps.length)) return;
+            var cardHay = hay([p.itempool, p.tier, p.category, (p.child_pools || []).join(' ')]);
+            (p.inv_comps || []).forEach(function (c) { cardHay += ' ' + hay([c.comp, c.label]); });
+            if (term && !searchMatchesTerm(cardHay, term)) return;
+            rarityShown++;
+            var card = document.createElement('div');
+            card.className = 'card';
+            var compLines = (p.inv_comps || []).map(function (c) {
+              return '<li>' + kindPillWithIcon(c.tier || p.tier, p.category, { kind: c.tier || p.tier, category: p.category, comp: c.comp, itempool: p.itempool, label: c.label }) + '<strong class="txt-name">' + esc(c.label) + '</strong> ' + codeCell(c.comp, 'Item ID') + '</li>';
+            }).join('');
+            var childLines = (p.child_pools || []).slice(0, 8).map(function (cp) {
+              return '<code>' + esc(cp) + '</code>';
+            }).join(' ');
+            card.innerHTML =
+              '<h3>' + poolHeaderIcon(p) + tierPill(p.tier) + ' <code>' + esc(p.itempool) + '</code> <span class="pill">' + esc(categoryLabel(p.category)) + '</span></h3>' +
+              (childLines ? '<div class="sub">Child pools: ' + childLines + (p.child_pools.length > 8 ? ' …' : '') + '</div>' : '') +
+              (compLines ? '<ul class="drop-list">' + compLines + '</ul>' : '<p class="sub">Aggregate pool — see child pools for item IDs.</p>');
+            rarityCards.appendChild(card);
+          });
+          bindCopy(rarityCards);
+          if (!rarityShown && rarityCards) {
+            rarityCards.innerHTML = '<p class="note">No rarity pools match filters. Clear search/filters or run <code>node scripts/build-loot-rarity-pools-data.mjs</code>.</p>';
+          }
+        }
+
+        var chestShown = 0;
+        if (chestData && chestCards) {
+          (chestData.containers || []).forEach(function (c) {
+            var cardHay = hay([c.id, c.display_name]);
+            (c.configurations || []).forEach(function (cfg) {
+              cardHay += ' ' + hay([cfg.name, (cfg.itempools || []).join(' '), (cfg.inv_refs || []).join(' '), (cfg.preset_refs || []).join(' ')]);
+            });
+            if (term && !searchMatchesTerm(cardHay, term)) return;
+            chestShown++;
+            var card = document.createElement('div');
+            card.className = 'card';
+            var cfgHtml = (c.configurations || []).map(function (cfg) {
+              var filter = cfg.drop_filter || ((cfg.preset_summaries || []).map(function (p) { return p.summary; }).filter(Boolean).join(' · '));
+              filter = friendlyNote(filter);
+              var pools = (cfg.itempools || []).slice(0, 10).map(function (p) { return '<code>' + esc(p) + '</code>'; }).join(' ');
+              var presets = (cfg.preset_refs || []).slice(0, 6).map(function (p) {
+                return '<code>' + esc(p) + '</code>';
+              }).join(' ');
+              var invs = (cfg.inv_refs || []).slice(0, 6).map(function (inv) {
+                return '<code class="copyable" data-copy-label="Inv">' + esc(inv) + '</code>';
+              }).join(' ');
+              return '<li><strong>' + esc(cfg.name) + '</strong>' +
+                (filter ? '<div class="sub" style="margin-top:4px;">Drop filter: ' + esc(filter) + '</div>' : '') +
+                (pools ? '<div class="sub" style="margin-top:4px;">Pools: ' + pools + '</div>' : '') +
+                (presets && !filter ? '<div class="sub" style="margin-top:4px;">Presets: ' + presets + '</div>' : '') +
+                (invs ? '<div class="subtle" style="margin-top:4px;">Examples: ' + invs + '</div>' : '') +
+                (!filter && !pools && !presets && !invs ? '<div class="subtle" style="margin-top:4px;">No drop details in export.</div>' : '') +
+                '</li>';
+            }).join('');
+            card.innerHTML =
+              '<h3><span class="pill pill--chest">Container</span> ' + esc(c.display_name) + ' <code>' + esc(c.id) + '</code></h3>' +
+              '<ul class="drop-list">' + cfgHtml + '</ul>';
+            chestCards.appendChild(card);
+          });
+          bindCopy(chestCards);
+          if (!chestShown && chestCards) {
+            chestCards.innerHTML = '<p class="note">No loot containers match the current search. Clear the search box or run <code>node scripts/build-loot-config-data.mjs</code>.</p>';
+          }
+        }
+
+        var rewardShown = 0;
+        if (rewardsData && rewardCards) {
+          (rewardsData.rewards || []).forEach(function (r) {
+            var cardHay = hay([
+              r.id, r.display_name, r.kind,
+              (r.itempools || []).join(' '),
+              (r.rarity_tags || []).join(' '),
+              (r.unlockables || []).join(' '),
+              (r.package_refs || []).join(' '),
+              (r.currencies || []).join(' ')
+            ]);
+            if (term && !searchMatchesTerm(cardHay, term)) return;
+            // Hide empty XP/shell rows unless searching — keep unlockable/package/pool rewards visible.
+            if (!term && r.has_content === false) return;
+            rewardShown++;
+            var card = document.createElement('div');
+            card.className = 'card';
+            var tags = (r.rarity_tags || []).map(function (t) { return tierPill(t); }).join(' ');
+            var pools = (r.itempools || []).map(function (p) { return '<code>' + esc(p) + '</code>'; }).join(' ');
+            var structs = (r.struct_types || []).map(function (t) {
+              return '<span class="pill pill--reward">' + esc(String(t).replace(/_/g, ' ')) + '</span>';
+            }).join(' ');
+            var unlocks = (r.unlockables || []).slice(0, 8).map(function (u) {
+              return '<code class="copyable" data-copy-label="Unlockable">' + esc(u) + '</code>';
+            }).join(' ');
+            var pkgs = (r.package_refs || []).slice(0, 4).map(function (p) {
+              return '<code>' + esc(p) + '</code>';
+            }).join(' ');
+            var currency = (r.currencies || []).slice(0, 4).map(function (c) {
+              return '<span class="pill pill--chest">' + esc(c) + '</span>';
+            }).join(' ');
+            var invs = (r.inv_refs || []).slice(0, 8).map(function (inv) {
+              return '<code class="copyable" data-copy-label="Inv">' + esc(inv) + '</code>';
+            }).join(' ');
+            var kindLabel = friendlyNote(String(r.kind || 'reward').replace(/_/g, ' '));
+            card.innerHTML =
+              '<h3><span class="pill pill--reward">' + esc(kindLabel) + '</span> ' + esc(r.display_name) + '</h3>' +
+              '<div class="sub"><code>' + esc(r.id) + '</code></div>' +
+              (structs ? '<div style="margin-top:6px;">' + structs + '</div>' : '') +
+              (tags ? '<div style="margin-top:6px;">' + tags + '</div>' : '') +
+              (currency ? '<div style="margin-top:6px;">' + currency + '</div>' : '') +
+              (unlocks ? '<div class="sub" style="margin-top:6px;">Unlocks: ' + unlocks + '</div>' : '') +
+              (pkgs ? '<div class="sub" style="margin-top:6px;">Packages: ' + pkgs + '</div>' : '') +
+              (pools ? '<div class="sub" style="margin-top:6px;">Pools: ' + pools + '</div>' : '') +
+              (invs ? '<div class="subtle" style="margin-top:6px;">Example comps: ' + invs + '</div>' : '');
+            rewardCards.appendChild(card);
+          });
+          bindCopy(rewardCards);
+          if (!rewardShown && rewardCards) {
+            rewardCards.innerHTML = '<p class="note">No rewards match the current search. Clear the search box or run <code>node scripts/build-rewards-data.mjs</code>.</p>';
+          }
+        }
+
+        if (skinData && skinBody && activeTab === 'skins') {
+          var skinKind = skinKindFilter ? skinKindFilter.value : '';
+          var sortMode = skinSortMode ? skinSortMode.value : 'catalog';
+          var needSkinSerial = skinHasSerial && skinHasSerial.checked;
+          var skinSort = window.LootSkinSort;
+          var pool = [];
+          (skinData.skins || []).forEach(function (s) {
+            if (skinKind && s.kind !== skinKind) return;
+            if (needSkinSerial && !s.base85_serial) return;
+            var rowHay = hay([
+              s.display_name, s.kind, s.cosmetic, s.internal_tail, s.camo_token, s.skin_code, s.yaml_key,
+              s.unlockable, s.comp, s.base85_serial, s.spawn_hint, s.drop_source, s.loot_link,
+            ]);
+            if (term && !searchMatchesTerm(rowHay, term)) return;
+            pool.push(s);
+          });
+          if (skinSort && skinSort.compareCosmeticRows) {
+            pool.sort(function (a, b) { return skinSort.compareCosmeticRows(a, b, sortMode); });
+          }
+          var showSections = !skinKind && sortMode === 'catalog' && skinSort;
+          var sectionCounts = {};
+          if (showSections) {
+            pool.forEach(function (s) {
+              sectionCounts[s.kind] = (sectionCounts[s.kind] || 0) + 1;
+            });
+          }
+          var lastSectionKind = null;
+          pool.forEach(function (s) {
+            if (showSections && s.kind !== lastSectionKind) {
+              lastSectionKind = s.kind;
+              appendSkinSectionRow(
+                skinSort.skinKindSectionTitle(s.kind),
+                sectionCounts[s.kind]
+              );
+            }
+            skinShown++;
+            appendSkinRow(s);
+          });
+          bindCopy(skinBody);
+          if (skinSectionStat) {
+            skinSectionStat.textContent = skinShown + ' shown' + (skinShown !== skinTotal ? ' of ' + skinTotal : '');
+          }
+          if (!skinShown) {
+            skinBody.innerHTML = '<tr><td colspan="8" class="note">No skins match. Try clearing filters or run <code>node scripts/build-skin-list-data.mjs</code>.</td></tr>';
+          }
+        }
+
+        if (gearCards && activeTab === 'gear' && gearCatalogRows.length) {
+          var gearTier = gearTierFilter ? gearTierFilter.value : '';
+          var gearCat = gearCatFilter ? gearCatFilter.value : '';
+          var phosOnly = gearPhospheneOnly && gearPhospheneOnly.checked;
+          renderGearTierBar(gearTier);
+          gearCatalogRows.forEach(function (row) {
+            if (gearTier && row.tier !== gearTier) return;
+            if (gearCat && row.category !== gearCat) return;
+            if (phosOnly && !row.phosphene) return;
+            var rowHay = hay([
+              row.label, row.comp, row.tier, row.category, row.itempool, row.phosphene,
+              row.manufacturer, row.weapon_label, row.drop_note, row.yaml_key, row.base85_serial,
+              row.skin_code, row.camo, row.itempool_shiny
+            ]);
+            if (term && !searchMatchesTerm(rowHay, term)) return;
+            gearShown++;
+            appendGearCard(row);
+          });
+          bindCopy(gearCards);
+          if (gearSectionStat) {
+            gearSectionStat.textContent = gearShown + ' shown' + (gearShown !== gearCatalogRows.length ? ' of ' + gearCatalogRows.length : '');
+          }
+          if (gearEmpty) gearEmpty.classList.toggle('hidden', gearShown > 0);
+        }
+
+        if (partsCards && activeTab === 'parts' && partsData && Array.isArray(partsData.parts)) {
+          var slotWant = partsSlotFilter ? partsSlotFilter.value : 'underbarrel';
+          var manWant = partsManFilter ? String(partsManFilter.value || '').trim().toLowerCase() : '';
+          var wtWant = partsWeaponFilter ? String(partsWeaponFilter.value || '').trim().toLowerCase() : '';
+          var sortMode = partsSortFilter ? partsSortFilter.value : 'damage';
+          var viewMode = partsViewFilter ? partsViewFilter.value : 'cards';
+          var dmgOnly = !!(partsDamageOnly && partsDamageOnly.checked);
+          renderPartsSlotBar(slotWant);
+          var pool = partsData.parts.filter(function (p) {
+            if (slotWant && p.slot !== slotWant) return false;
+            if (manWant && String(p.manufacturer || '').trim().toLowerCase() !== manWant) return false;
+            if (wtWant && String(p.weapon_type || '').trim().toLowerCase() !== wtWant) return false;
+            if (dmgOnly && p.damage == null && p.damage_product == null) return false;
+            var rowHay = hay([
+              p.name, p.part_name, p.game_name, p.code, p.slot, p.slot_label, p.manufacturer, p.weapon_type, p.part_type, p.id_raw,
+              (p.stat_lines || []).join(' ')
+            ]);
+            if (term && !searchMatchesTerm(rowHay, term)) return false;
+            return true;
+          });
+          pool.sort(function (a, b) {
+            if (sortMode === 'name') return partGameName(a).localeCompare(partGameName(b));
+            if (sortMode === 'part') return partPartName(a).localeCompare(partPartName(b));
+            if (sortMode === 'code') return String(a.code || '').localeCompare(String(b.code || ''));
+            var as = Number(a.sort_score) || 0;
+            var bs = Number(b.sort_score) || 0;
+            if (bs !== as) return bs - as;
+            return partGameName(a).localeCompare(partGameName(b));
+          });
+          renderPartsTopStrip(pool);
+          var showTable = viewMode === 'table';
+          if (partsCards) partsCards.classList.toggle('hidden', showTable);
+          if (partsTableWrap) partsTableWrap.classList.toggle('hidden', !showTable);
+          pool.forEach(function (p) {
+            partsShown++;
+            if (showTable) appendPartTableRow(p);
+            else appendPartCard(p);
+          });
+          bindCopy(partsCards);
+          bindCopy(partsTableWrap);
+          if (partsSectionStat) {
+            partsSectionStat.textContent = partsShown + ' shown' + (partsShown !== partsData.parts.length ? ' of ' + partsData.parts.length : '');
+          }
+          if (partsEmpty) partsEmpty.classList.toggle('hidden', partsShown > 0);
+        }
+
+        var normalStats = { summaryShown: 0, tierShown: 0, actorShown: 0 };
+        if (activeTab === 'tiers' && renderNormalEnemies) {
+          normalStats = renderNormalEnemies(term);
+        }
+
+        if (activeTab === 'guns') resultCount.textContent = (phosShown + poolDefShown + catalogPhosShown) + ' phosphenes shown';
+        else if (activeTab === 'pearls') resultCount.textContent = (pearlPhosShown + pearlOnlyShown) + ' pearlescents shown';
+        else if (activeTab === 'enemies') resultCount.textContent = enemyShown + ' bosses shown';
+        else if (activeTab === 'all') resultCount.textContent = poolShown + ' bosses shown';
+        else if (activeTab === 'skins') resultCount.textContent = skinShown + ' cosmetics shown';
+        else if (activeTab === 'tiers') {
+          resultCount.textContent = normalStats.tierShown + ' tiers · ' + normalStats.actorShown + ' mobs';
+        }
+        else if (activeTab === 'gear') resultCount.textContent = gearShown + ' items shown';
+        else if (activeTab === 'parts') resultCount.textContent = partsShown + ' parts shown';
+        else if (activeTab === 'rarities') resultCount.textContent = rarityShown + ' rarity pools shown';
+        else if (activeTab === 'chests') resultCount.textContent = chestShown + ' containers shown';
+        else if (activeTab === 'rewards') resultCount.textContent = rewardShown + ' rewards shown';
+        else resultCount.textContent = '';
+      }
+
+      function esc(s) {
+        return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+      }
+
+      document.querySelectorAll('.tabs button').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          switchTab(btn.getAttribute('data-tab'));
+        });
+      });
+
+      [bossOnly, withDrops, hasSerial, hasSerialPearl, bossDropOnly, worldDropOnly, pearlPhosOnly, pearlNoPhosOnly, dropKindFilter, rarityTierFilter, rarityCatFilter, rarityHasComp, combatOnly, hideBossRank, showTechnical, skinKindFilter, skinSortMode, skinHasSerial, gearTierFilter, gearCatFilter, gearPhospheneOnly, partsSlotFilter, partsManFilter, partsWeaponFilter, partsSortFilter, partsViewFilter, partsDamageOnly, dropUvhLevel, dropShowCompare].forEach(function (el) {
+        if (el) el.addEventListener('change', function () {
+          if (el === pearlPhosOnly && pearlPhosOnly.checked && pearlNoPhosOnly) pearlNoPhosOnly.checked = false;
+          if (el === pearlNoPhosOnly && pearlNoPhosOnly.checked && pearlPhosOnly) pearlPhosOnly.checked = false;
+          applyTechnicalMode();
+          syncDropScaleCtx();
+          render();
+        });
+      });
+      if (dropUvhLevel) {
+        dropUvhLevel.addEventListener('input', function () {
+          syncDropScaleCtx();
+          render();
+        });
+      }
+
+      q.addEventListener('input', render);
+      applyTechnicalMode();
+
+      function gotoLootFromSkin(term, preferPearls) {
+        var t = String(term || '').trim();
+        var wantPearls = !!preferPearls;
+        if (!wantPearls && t) {
+          var needle = normalizeSearchHay(t);
+          wantPearls = (data.shiny_guns || []).some(function (g) {
+            if (!isPearl(g)) return false;
+            return searchMatchesTerm(rowHayForGun(g, true, ''), needle) ||
+              normalizeSearchHay([g.display_name, g.comp, g.slug, g.skin_part, g.skin_code].join(' ')).indexOf(needle) >= 0;
+          });
+        }
+        switchTab(wantPearls ? 'pearls' : 'guns');
+        q.value = t;
+        render();
+      }
+      if (skinBody) {
+        skinBody.addEventListener('click', function (ev) {
+          var btn = ev.target.closest('.skin-goto-loot');
+          if (!btn) return;
+          ev.preventDefault();
+          gotoLootFromSkin(btn.getAttribute('data-q') || '', btn.getAttribute('data-tab') === 'pearls');
+        });
+      }
+      if (gearCards) {
+        gearCards.addEventListener('click', function (ev) {
+          var btn = ev.target.closest('.skin-goto-loot');
+          if (!btn) return;
+          ev.preventDefault();
+          gotoLootFromSkin(btn.getAttribute('data-q') || '', false);
+        });
+      }
+
+      var hashTab = (location.hash || '').replace(/^#/, '');
+      if (hashTab === 'normal') hashTab = 'tiers';
+      try { populatePartsManFilter(); } catch (_pm) {}
+      if (hashTab && document.querySelector('.tabs button[data-tab="' + hashTab + '"]')) {
+        switchTab(hashTab);
+      } else {
+        render();
+      }
+    })();
+  </script>
+<script src="./js/stx-i18n.js?v=78s" defer></script>
+</body>
+</html>

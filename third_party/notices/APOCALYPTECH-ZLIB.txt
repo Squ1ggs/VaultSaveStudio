@@ -1,0 +1,7 @@
+Protobuf message definitions and generated *_pb2.py modules for Borderlands 3 /
+Tiny Tina's Wonderlands originate from apocalyptech's bl3-cli-saveedit /
+ttwl-cli-saveedit (and ultimately Gibbed's protobuf definitions).
+
+License: zlib/libpng (see original project). The build uses format bindings and the vendored item libraries. See BL3SAVE.txt and TTWLSAVE.txt.
+Vault Save Studio's editor UI, safety workflow, and engines are original code.
+Altered use: vendored under third_party/ for offline builds.

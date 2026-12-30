@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<script src="./js/cc-browser-compat.js"></script>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="dark" name="color-scheme"/>
+<title>Save / YAML — Scooter's Toolbox</title>
+<meta content="index,follow" name="robots"/>
+<link href="https://scooterstoolbox.com/assets/stx-save-yaml-full.html" rel="canonical"/>
+<meta content="https://scooterstoolbox.com/track.php" name="stx-analytics-endpoint"/>
+<meta content="https://scooterstoolbox.com/counter_v2.php" name="stx-counter-url"/>
+<meta content="https://scooterstoolbox.com/items-bump.php" name="stx-items-bump-url"/>
+<meta content="Kh5diS5ddIEi//uGVWFeyKlkOpFcFGLedyg0OZwcfTo=" name="stx-analytics-track-key"/>
+<meta content="wdA7kGwfbKBd5XFKH0dlsCxUwUmNW/UIt6sT5jptc1s=" name="stx-counter-key"/>
+<meta content="u0M3YoF4teWu6dpnne8kirI/bE9sVuWSNT1noWS45bY=" name="stx-items-bump-key"/>
+<link href="./favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="./favicon.ico" rel="icon" sizes="any" type="image/x-icon"/>
+<link href="./favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="./favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="./apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="./css/cc-build-stats-panel.css" rel="stylesheet"/>
+<style>
+:root {
+  color-scheme: dark;
+  --bg-base: #060a12;
+  --bg-panel: rgba(5, 12, 24, 0.75);
+  --accent-cyan: #00f3ff;
+  --accent-cyan-dim: rgba(0, 243, 255, 0.7);
+  --accent-pink: #ff00c8;
+  --accent-pink-dim: rgba(255, 0, 200, 0.7);
+  --text-primary: rgba(255, 255, 255, 0.92);
+  --text-secondary: rgba(255, 255, 255, 0.72);
+  --text-muted: rgba(255, 255, 255, 0.6);
+  --radius-panel: 10px;
+  --radius-btn: 8px;
+  --glow-mix: 0 0 16px rgba(0, 243, 255, 0.25), 0 0 12px rgba(255, 0, 200, 0.2);
+  --shadow-depth: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --transition-fast: 120ms ease;
+  --line-soft: rgba(0, 243, 255, 0.12);
+}
+textarea.stx-yaml-drop-target.stx-yaml-drop-hover {
+  outline: 2px dashed rgba(0, 243, 255, 0.55);
+  outline-offset: 2px;
+  background: rgba(0, 40, 70, 0.35);
+}
+.stx-sav-load-btn-with-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.stx-sav-load-btn-with-icon img {
+  flex-shrink: 0;
+  opacity: 0.92;
+}
+.stx-vh-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  position: relative;
+  z-index: 1;
+}
+.stx-vh-btn__icon {
+  width: 28px;
+  height: 28px;
+  object-fit: cover;
+  object-position: center top;
+  flex-shrink: 0;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 243, 255, 0.35);
+  background: rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+}
+#ccProfileYamlTools .yaml-profile-vc-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #00c8ff;
+  font-size: 0.88em;
+  margin-bottom: 4px;
+  line-height: 1.3;
+  min-width: 0;
+}
+#ccProfileYamlTools .yaml-profile-vc-label > span {
+  min-width: 0;
+  flex: 1 1 auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+#ccProfileYamlTools .yaml-profile-vc-icon {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: brightness(0) saturate(100%) invert(27%) sepia(95%) saturate(5000%) hue-rotate(343deg) brightness(1.02) contrast(1.05);
+}
+.stx-vc4-update-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 0;
+  padding: 10px 16px;
+  font-size: 0.92em;
+  font-weight: 700;
+  color: rgba(255, 220, 240, 0.96);
+  background: linear-gradient(90deg, rgba(255, 0, 200, 0.12) 0%, rgba(0, 243, 255, 0.1) 50%, rgba(255, 0, 200, 0.12) 100%);
+  border-bottom: 1px solid rgba(255, 0, 200, 0.35);
+  box-shadow: 0 1px 0 rgba(0, 243, 255, 0.12);
+}
+.stx-vc4-update-banner img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+#ccProfileYamlTools .yaml-profile-vc-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  align-items: stretch;
+}
+#ccProfileYamlTools .yaml-profile-vc-card {
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 200, 255, 0.22);
+  background: rgba(0, 12, 24, 0.45);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+#ccProfileYamlTools .yaml-profile-vc-card-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #7dfff0;
+  font-weight: 800;
+  font-size: 0.88em;
+  line-height: 1.2;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(0, 200, 255, 0.15);
+}
+#ccProfileYamlTools .yaml-profile-vc-card-head img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+#ccProfileYamlTools .yaml-profile-vc-section-title {
+  color: #7dfff0;
+  font-weight: 700;
+  font-size: 0.9em;
+  margin: 12px 0 8px;
+}
+#ccProfileYamlTools .yaml-profile-vc-grid > div {
+  min-width: 0;
+}
+#ccProfileYamlTools .yaml-profile-vc-grid input[type="number"] {
+  width: 100%;
+  box-sizing: border-box;
+  min-width: 0;
+}
+#ccProfileProgressionTools .cc-prog-details > summary::-webkit-details-marker { display: none; }
+#ccProfileProgressionTools .cc-prog-details > summary::before {
+  content: "▸ ";
+  opacity: 0.75;
+}
+#ccProfileProgressionTools .cc-prog-details[open] > summary::before {
+  content: "▾ ";
+}
+#ccMissionsEditor select,
+#ccExtraYamlEditors select {
+  color-scheme: dark;
+  background: #1a2332 !important;
+  color: #b8e6f0 !important;
+  border-color: rgba(0, 243, 255, 0.45) !important;
+}
+#ccMissionsEditor select option,
+#ccExtraYamlEditors select option {
+  background: #1a2332;
+  color: #b8e6f0;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --transition-fast: 0ms; }
+  .btn:hover { transform: none; }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  font: 13px/1.45 system-ui, Segoe UI, Roboto, sans-serif;
+  color: var(--text-primary);
+  color-scheme: dark;
+}
+.editor-page {
+  position: relative;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 120% 80% at 70% 10%, rgba(0, 100, 200, 0.2) 0%, transparent 50%),
+    radial-gradient(ellipse 80% 60% at 20% 90%, rgba(255, 0, 200, 0.12) 0%, transparent 45%),
+    radial-gradient(ellipse 60% 80% at 90% 50%, rgba(0, 243, 255, 0.08) 0%, transparent 40%),
+    linear-gradient(165deg, #050a14 0%, #080d18 35%, #060a12 100%);
+}
+.app-shell {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 16px 16px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.header-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  background: linear-gradient(135deg, rgba(0, 243, 255, 0.06) 0%, rgba(255, 0, 200, 0.04) 100%);
+  border: 1px solid rgba(0, 243, 255, 0.2);
+  border-radius: var(--radius-panel);
+  box-shadow: var(--shadow-depth), 0 0 20px rgba(255, 0, 200, 0.08);
+}
+.header-icon {
+  flex-shrink: 0;
+  display: block;
+  width: 48px;
+  height: 48px;
+  filter: drop-shadow(0 0 12px rgba(0, 243, 255, 0.4)) drop-shadow(0 0 8px rgba(255, 0, 200, 0.25));
+}
+.header-main { flex: 1; min-width: 200px; }
+.header-title {
+  margin: 0 0 6px;
+  font-size: clamp(1.15rem, 2.5vw, 1.45rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--accent-cyan);
+  text-shadow: 0 0 12px rgba(0, 243, 255, 0.35), 0 0 8px rgba(255, 0, 200, 0.2);
+}
+.header-bar p {
+  margin: 0;
+  max-width: 900px;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+}
+a { color: var(--accent-cyan-dim); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.bv-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex: 1;
+  min-width: min(100%, 220px);
+}
+.stx-saveyaml-panel {
+  background: var(--bg-panel);
+  border: 1px solid rgba(0, 243, 255, 0.15);
+  border-radius: var(--radius-panel);
+  box-shadow: var(--shadow-depth), 0 0 20px rgba(255, 0, 200, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  padding: 12px 14px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  min-height: 34px;
+  border-radius: var(--radius-btn);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast), transform var(--transition-fast);
+}
+.btn:hover {
+  background: linear-gradient(135deg, rgba(0, 243, 255, 0.12) 0%, rgba(255, 0, 200, 0.08) 100%);
+  border-color: rgba(255, 0, 200, 0.4);
+  box-shadow: var(--glow-mix);
+  transform: translateY(-1px);
+}
+.btn:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 2px; }
+.btn--brand {
+  border-color: rgba(255, 0, 200, 0.5);
+  background: linear-gradient(135deg, rgba(0, 243, 255, 0.25) 0%, rgba(0, 140, 255, 0.15) 50%, rgba(255, 0, 200, 0.2) 100%);
+  color: #fff;
+}
+.btn--brand:hover {
+  border-color: var(--accent-pink-dim);
+  box-shadow: 0 0 18px rgba(0, 243, 255, 0.4), 0 0 14px rgba(255, 0, 200, 0.3);
+}
+.btn-Firmware {
+  background: linear-gradient(135deg, rgba(0,243,255,0.18) 0%, rgba(255,0,200,0.12) 100%);
+  border: 1px solid rgba(255,0,200,0.45);
+  color: #00f3ff;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 12px;
+}
+.btn-Firmware:hover {
+  background: linear-gradient(135deg, rgba(0,243,255,0.28) 0%, rgba(255,0,200,0.18) 100%);
+  box-shadow: var(--glow-mix);
+}
+#presetButtonsExtra button.btn[data-requires]:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+  filter: grayscale(0.28);
+  box-shadow: none;
+}
+#ccYamlKindBanner {
+  margin: 0 0 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(0, 0, 0, 0.28);
+  font-size: 13px;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.82);
+}
+#yaml-stats-section .yaml-stat-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #00c8ff;
+  font-size: 0.9em;
+  margin-bottom: 5px;
+}
+#yaml-stats-section .yaml-stat-label img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.btn-primary, .primary-save-gradient {
+  border-color: rgba(0,200,255,0.5);
+  background: linear-gradient(135deg, rgba(0,150,255,0.35), rgba(0,255,200,0.2));
+  color: #fff;
+}
+.info-box {
+  margin: 12px 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 243, 255, 0.25);
+  background: rgba(0, 243, 255, 0.06);
+  font-size: 0.9em;
+  color: var(--text-secondary);
+}
+.stx-counter-menu[open] { z-index: 10040; }
+.stx-counter-menu__panel {
+  min-width: min(288px, 92vw);
+  max-width: min(320px, 94vw);
+  padding: 12px 14px;
+  gap: 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+.stx-counter-menu__panel h4 {
+  margin: 0 0 8px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-cyan);
+}
+.stx-counter-menu__panel .stx-counter-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin: 5px 0;
+}
+.stx-counter-menu__panel .stx-counter-val {
+  font-weight: 700;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 10px rgba(0, 243, 255, 0.2);
+}
+.stx-counter-menu__panel .stx-counter-note {
+  margin: 10px 0 0;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+.stx-counter-menu__panel .stx-counter-note code {
+  font-size: 0.85em;
+  color: var(--accent-cyan-dim);
+}
+.stx-counter-menu__panel hr.stx-counter-hr {
+  border: none;
+  border-top: 1px solid rgba(0, 243, 255, 0.16);
+  margin: 12px 0;
+}
+.support-menu {
+  position: relative;
+  display: inline-block;
+}
+.support-menu > summary {
+  list-style: none;
+  cursor: pointer;
+}
+.support-menu > summary::-webkit-details-marker { display: none; }
+.support-menu.instructions-menu[open] {
+  z-index: 10050;
+}
+.support-menu__panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 240px;
+  z-index: 90;
+  display: grid;
+  gap: 6px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 243, 255, 0.28);
+  background: linear-gradient(145deg, rgba(5,12,24,0.94) 0%, rgba(10,8,22,0.9) 100%);
+  box-shadow: var(--shadow-depth), 0 0 18px rgba(0, 243, 255, 0.14);
+}
+.instructions-menu__panel {
+  min-width: min(920px, 92vw);
+  max-width: min(920px, 94vw);
+  max-height: min(85vh, calc(100dvh - 88px));
+  overflow-x: hidden;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+.instructions-menu__text {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+  font: 12px/1.45 ui-monospace, Consolas, monospace;
+  color: var(--text-secondary);
+}
+.stx-site-stats-hidden { display: none !important; }
+.instructions-menu__embed {
+  width: 100%;
+  min-height: 280px;
+  height: min(70vh, 640px);
+  border: 0;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+.instructions-menu__hint {
+  margin: 8px 0 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+</style>
+<link href="./css/stx-section-borders.css" rel="stylesheet"/>
+</head>
+<body class="editor-page">
+<div class="app-shell">
+<header class="header-bar" role="banner">
+<img alt="" aria-hidden="true" class="header-icon" height="48" src="./favicon.ico" width="48"/>
+<div class="header-main">
+<h1 class="header-title">Save / YAML</h1>
+<p>Full-page editor — same tools as the <strong>Save / YAML</strong> slide-out on the main toolbox. Use this when you want more room for large saves, YAML edits, and serial lists.</p>
+</div>
+<div class="bv-header-actions">
+<a class='btn btn--brand' href='../index.html'>← Full toolbox</a>
+<a class='btn btn--brand' href='../legacy/legit-builder.html' rel='noopener noreferrer' target='_blank'>Legit Builder</a>
+<a class='btn btn--brand' href='./parts-stats-catalog.html' rel='noopener noreferrer' target='_blank' title='Human-readable part stats catalog with deep per-part engine rows'>Parts stats catalog</a>
+<a class='btn btn--brand' href='../legacy/prefix-lookup.html' rel='noopener noreferrer' target='_blank' title='Enhancement prefix lookup and stat bucket index'>Prefix Lookup</a>
+<a class='btn btn--brand' href='./loot-reference.html' rel='noopener noreferrer' target='_blank' title='Boss drops, parts browser, skins, enemy tiers'>Loot reference</a>
+<a class='btn btn--brand' href='./bulk-serial-validator.html' rel='noopener noreferrer' target='_blank'>Bulk serial validator</a>
+<a class='btn btn--brand' href='../legacy/bl4-bulk-decoder.html' rel='noopener noreferrer' target='_blank'>Bulk decoder</a>
+<details class="support-menu stx-counter-menu stx-site-stats-hidden" data-stx-stats-dev="1" id="stxPublicCounterMenu">
+<summary class="btn btn--brand" title="Site visits &amp; craft tallies">📊 Stats</summary>
+<div aria-label="Toolbox stats" class="support-menu__panel stx-counter-menu__panel" role="region">
+<h4>Site (server)</h4>
+<div class="stx-counter-row"><span>Page views</span><span class="stx-counter-val" id="stx-counter-server-total">—</span></div>
+<div class="stx-counter-row"><span>Unique visitors</span><span class="stx-counter-val" id="stx-counter-server-unique">—</span></div>
+<div class="stx-counter-row"><span>Items crafted (world)</span><span class="stx-counter-val" id="stx-counter-server-items">—</span></div>
+<p class="stx-counter-note" id="stx-counter-server-hint" style="display:none;">Stats unavailable.</p>
+<hr class="stx-counter-hr"/>
+<h4>Your browser</h4>
+<div class="stx-counter-row"><span>Items crafted (local)</span><span class="stx-counter-val" id="stx-counter-local-total">0</span></div>
+<p class="stx-counter-note" id="stx-counter-local-breakdown">Simple 0 · Guided 0 · Legit 0</p>
+</div>
+</details>
+<details class="support-menu instructions-menu" id="stxInstructionsMenuYaml">
+<summary class="btn btn--brand" title="Expand to read SCOOTERS_TOOLBOX_USER_GUIDE.txt">Scooter's Toolbox User Guide</summary>
+<div aria-label="Scooter's Toolbox user guide" class="support-menu__panel instructions-menu__panel" role="region">
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+<button class="btn btn--brand active" id="stxInstructionsExpandedBtnYaml" style="padding:6px 10px;" type="button">Expanded</button>
+<button class="btn btn--brand" id="stxInstructionsSimpleBtnYaml" style="padding:6px 10px;" type="button">Simple</button>
+</div>
+<pre class="instructions-menu__text" id="stxInstructionsTextYaml">Loading instructions...</pre>
+<iframe class="instructions-menu__embed" id="stxInstructionsFrameYaml" style="display:none;width:100%;min-height:420px;border:1px solid #2a2f3a;border-radius:8px;background:#0b1020;" title="Scooter's Toolbox instructions"></iframe>
+</div>
+</details>
+</div>
+</header>
+<div class="stx-vc4-update-banner" id="stxVc4UpdateBanner" role="status">
+<img alt="" decoding="async" height="24" loading="lazy" src="./img/ui/ico_ui_art_currency_vc4.png" width="24"/>
+<span>Updated for Loveless</span>
+</div>
+<script>
+(function () {
+  var menu = document.getElementById('stxInstructionsMenuYaml');
+  var out = document.getElementById('stxInstructionsTextYaml');
+  var frame = document.getElementById('stxInstructionsFrameYaml');
+  var expandedBtn = document.getElementById('stxInstructionsExpandedBtnYaml');
+  var simpleBtn = document.getElementById('stxInstructionsSimpleBtnYaml');
+  var loaded = { expanded: false, simple: false };
+  var cache = { expanded: '', simple: '' };
+  var mode = 'expanded';
+  if (!menu || !out) return;
+  function setMode(nextMode) {
+    mode = nextMode;
+    if (expandedBtn) expandedBtn.classList.toggle('active', mode === 'expanded');
+    if (simpleBtn) simpleBtn.classList.toggle('active', mode === 'simple');
+  }
+  function loadText(nextMode) {
+    var url = nextMode === 'simple'
+      ? 'SCOOTERS_TOOLBOX_USER_GUIDE_SIMPLE.txt'
+      : 'SCOOTERS_TOOLBOX_USER_GUIDE.txt';
+    if (location && location.protocol === 'file:') {
+      if (frame) frame.style.display = 'none';
+      if (out) out.style.display = 'block';
+      if (loaded[nextMode]) {
+        out.textContent = cache[nextMode] || 'Could not load instructions file.';
+        return;
+      }
+      var localTxt = typeof window.stxLoadLocalTextSync === 'function' ? window.stxLoadLocalTextSync(url) : '';
+      loaded[nextMode] = true;
+      cache[nextMode] = localTxt || ('Could not load instructions from ' + url + '. Run a local web server (e.g. npx serve) for the full guide.');
+      if (mode === nextMode) out.textContent = cache[nextMode];
+      return;
+    }
+    if (frame) frame.style.display = 'none';
+    if (out) out.style.display = 'block';
+    if (loaded[nextMode]) {
+      out.textContent = cache[nextMode] || 'Could not load instructions file.';
+      return;
+    }
+    out.textContent = 'Loading instructions...';
+    fetch(url)
+      .then(function (resp) { if (!resp.ok) throw new Error('HTTP ' + resp.status); return resp.text(); })
+      .then(function (txt) {
+        loaded[nextMode] = true;
+        cache[nextMode] = txt;
+        if (mode === nextMode) out.textContent = txt;
+      })
+      .catch(function () {
+        loaded[nextMode] = true;
+        cache[nextMode] = 'Could not load instructions file.';
+        if (mode === nextMode) out.textContent = cache[nextMode];
+      });
+  }
+  if (expandedBtn) expandedBtn.addEventListener('click', function () {
+    setMode('expanded');
+    if (menu.open) loadText('expanded');
+  });
+  if (simpleBtn) simpleBtn.addEventListener('click', function () {
+    setMode('simple');
+    if (menu.open) loadText('simple');
+  });
+  menu.addEventListener('toggle', function () {
+    if (!menu.open) return;
+    loadText(mode);
+  });
+})();
+(function () {
+  var stats = document.getElementById('stxPublicCounterMenu');
+  if (!stats || stats.getAttribute('data-stx-stats-dev') !== '1') return;
+  var hdr = document.querySelector('.header-bar, .legit-header, .bl4-bulk-topbar[role="banner"], header.stx-page-topbar, header.stx-topbar');
+  var logo = hdr && hdr.querySelector('img');
+  try {
+    if (sessionStorage.getItem('stx-stats-dev-visible') === '1') stats.classList.remove('stx-site-stats-hidden');
+  } catch (e1) {}
+  if (!logo) return;
+  logo.addEventListener('click', function (e) {
+    if (!(e.shiftKey || e.ctrlKey)) return;
+    e.preventDefault();
+    e.stopPropagation();
+    stats.classList.toggle('stx-site-stats-hidden');
+    var on = !stats.classList.contains('stx-site-stats-hidden');
+    stats.open = on;
+    try {
+      if (on) sessionStorage.setItem('stx-stats-dev-visible', '1');
+      else sessionStorage.removeItem('stx-stats-dev-visible');
+    } catch (e2) {}
+  });
+})();
+</script>
+<div class="stx-saveyaml-panel stx-accent-yaml">
+<p role="note" style="margin:0 0 12px 0;padding:10px 12px;border-radius:8px;border:1px solid rgba(255,170,90,0.5);background:rgba(255,120,40,0.14);color:rgba(255,235,210,0.96);font-size:0.88em;line-height:1.45;box-sizing:border-box;"><span aria-hidden="true" style="margin-right:6px;">💾</span>Always backup your original save and <strong>profile.sav</strong> before making changes.</p>
+<div id="rp-saveyaml-drawer-body">
+<details id="saveYamlDetails" open="" style="margin-top:10px;">
+<summary style="color:#00f3ff;font-weight:700;">Save and YAML section</summary>
+<div style="margin-top:10px;">
+<div class="paste-section" style="margin-bottom: 20px;">
+<div id="paste-section-content" style="margin-top: 15px; display: block; overflow: hidden; transition: max-height 0.3s ease-in-out;">
+<div id="deserializer-status" style="margin-top: 10px; color: #00c8ff; font-size: 0.9em; display: none;"></div>
+</div>
+</div>
+<div id="legit-section" style="margin-top: 0; display: block; overflow: visible; padding: 14px; border-radius: 10px; border: 1px solid rgba(0, 243, 255, 0.28); background: linear-gradient(135deg, rgba(0, 243, 255, 0.08) 0%, rgba(255, 0, 200, 0.05) 100%);">
+<div style="color: #00f3ff; font-weight: 700; font-size: 0.95em; margin-bottom: 6px;">Data validation (Legit Builder)</div>
+<p style="color: rgba(255,255,255,0.72); font-size: 0.88em; margin: 0 0 12px 0; line-height: 1.45;">Same <code>legit-builder-core</code> checks as the standalone pages — open in a new tab.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px;">
+<a class='btn btn--brand' href='../legacy/legit-builder.html' rel='noopener noreferrer' target='_blank'>Legit Builder</a>
+<a class='btn btn--brand' href='./bulk-serial-validator.html' rel='noopener noreferrer' target='_blank'>Bulk serial validator</a>
+<a class='btn' href='../legacy/bl4-bulk-decoder.html' rel='noopener noreferrer' target='_blank'>Bulk decoder</a>
+</div>
+</div>
+<div class="info-box"><strong>YAML Backpack Editor:</strong> Import, edit, and export backpack items from YAML files.</div>
+<div style="margin-top: 15px; padding: 15px; background: rgba(0, 107, 255, 0.1); border-radius: 8px; border: 1px solid #006bff;">
+<label for="steamIdInput" style="color: #00bfff; font-size: 0.95em; display: block; margin-bottom: 8px;"><strong>Steam/Epic ID (Required for Save File Operations):</strong></label>
+<input aria-label="Steam or Epic account ID" id="steamIdInput" maxlength="40" name="steamIdInput" placeholder="76561198012345678 or Epic ID" style="width: 100%; padding: 10px; background: #2a2a2a; border: 2px solid #006bff; border-radius: 8px; color: #00bfff; font-size: 1em; font-family: monospace;" type="text"/>
+<p style="color: #a0c4ff; font-size: 0.85em; margin-top: 8px; margin-bottom: 0;">Same store as the save: Steam PC → 17-digit SteamID64; Epic PC → Epic id (often hex). Remembered locally for next time.</p>
+</div>
+<div class="gradient-panel aqua-blue-panel" style="margin-top: 15px;">
+<strong style="color: #70e5ff; display: block; margin-bottom: 12px; font-size: 1.1em;">Save File Operations:</strong>
+<p style="color: #c7e9ff; font-size: 0.9em; margin: 0 0 15px 0; line-height: 1.5;">Select and convert .sav files to YAML. Character and <strong>profile.sav</strong> use the same encryption; pick the matching file then <strong>Convert .sav to YAML</strong>.</p>
+<div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">
+<input accept=".sav" aria-label="Upload save file" id="savFileInput" name="savFileInput" style="display: none;" type="file"/>
+<input accept=".sav" aria-label="Upload profile save file" id="profileSavFileInput" name="profileSavFileInput" style="display: none;" type="file"/>
+<input accept=".yaml,.yml" aria-label="Upload YAML file" id="yamlFileInput" name="yamlFileInput" style="display: none;" type="file"/>
+<div style="display:flex; gap:10px; width:100%; margin-top:10px; flex-wrap: wrap;">
+<button class="btn btn-Firmware sav-load-btn stx-sav-load-btn-with-icon" onclick="document.getElementById('yamlFileInput').click()" style="flex: 1; min-width: 150px;" title="Open a .yaml / .yml file into the editor" type="button"><img alt="" decoding="async" height="20" loading="lazy" src="./favicon.svg" width="20"/><span>Load YAML file</span></button>
+<button class="btn btn-Firmware sav-load-btn stx-sav-load-btn-with-icon" onclick="document.getElementById('savFileInput').click()" style="flex: 1; min-width: 150px;" title="Pick a character .sav — decrypts into the editor automatically" type="button"><img alt="" decoding="async" height="20" loading="lazy" src="./favicon.svg" width="20" style="filter:hue-rotate(-38deg) saturate(1.2);"/><span>Load .sav file</span></button>
+<button class="btn btn-Firmware sav-load-btn stx-sav-load-btn-with-icon" onclick="document.getElementById('profileSavFileInput').click()" style="flex: 1; min-width: 150px;" title="Pick profile.sav — decrypts into the editor automatically" type="button"><img alt="" decoding="async" height="20" loading="lazy" src="./favicon.svg" width="20" style="filter:hue-rotate(115deg) saturate(1.15);"/><span>Load profile.sav</span></button>
+<button class="btn btn-Firmware sav-convert-btn pinkblue-convert-btn" id="convertSAVToYAMLBtn" style="flex: 1; min-width: 150px;" type="button">Convert .sav to YAML</button>
+</div>
+<div id="sav-file-info" style="margin-top: 0; padding: 12px; width: 100%; background: linear-gradient(90deg, rgba(255, 0, 150, 0.25), rgba(0, 255, 200, 0.35), rgba(0, 150, 255, 0.25)), rgba(0, 0, 0, 0.35); border-radius: 0 0 8px 8px; color: #fff; font-size: 1.05em; font-weight: 700; display: none; text-align: center;">Loaded - now click convert to YAML</div>
+<div style="display:flex; gap:10px; width:100%; margin-top:10px;">
+<button class="btn btn-primary" id="saveYAMLToSAVBtn" style="flex: 1;" type="button">Save YAML</button>
+<button class="btn btn-primary primary-save-gradient pinkblue-convert-btn" id="convertYAMLToSAVBtn" style="flex: 1; min-width: 150px;" type="button">Convert to .sav</button>
+</div>
+</div>
+</div>
+<textarea aria-label="YAML editor" class="stx-yaml-drop-target" id="yamlInput" name="yamlInput" placeholder="Paste YAML here, use Load YAML / .sav above, or drag-drop a .yaml / .yml / .sav file (decrypts .sav into this editor)." style="width: 100%; min-height: 300px; padding: 15px; border: 2px solid rgba(0,255,200,0.4); border-radius: 8px; font-size: 1em; background: #1a2332; color: #b8e6f0; font-family: 'Courier New', monospace; resize: vertical;"></textarea>
+<div id="stx-yaml-kind-strip" role="status" style="margin-top:8px;padding:8px 12px;border-radius:8px;font-size:0.88em;line-height:1.4;color:rgba(0,243,255,0.92);background:rgba(0,40,80,0.35);border:1px solid rgba(0,243,255,0.28);">Detected: — paste or load YAML to classify this editor.</div>
+<div id="yaml-items-count-top" role="status" style="margin-top:8px;padding:8px 12px;border-radius:8px;font-size:0.9em;line-height:1.4;color:#b8e6f0;background:rgba(0,30,50,0.4);border:1px solid rgba(0,200,255,0.3);">Items in this save: <strong id="yaml-serial-count-top" style="color:#00f3ff;">0</strong><span id="yaml-serials-source-badge-top" style="font-weight:600;opacity:0.9;margin-left:6px;"></span></div>
+<div id="yaml-stats-section" style="margin-top: 15px; padding: 15px; background: rgba(255, 215, 0, 0.1); border-radius: 8px; border: 1px solid #00f3ff;">
+<div aria-level="3" role="heading" style="color: #00f3ff; font-size: 0.95em; display: block; margin-bottom: 10px;"><strong>Character Stats Editor (Lines 5-13):</strong></div>
+<div style="display: grid; grid-template-columns: 1fr; gap: 15px;">
+<div>
+<label for="yaml-char-name" style="color: #00c8ff; font-size: 0.9em; display: block; margin-bottom: 5px;">Character Name:</label>
+<input data-requires="character" aria-label="YAML character name" id="yaml-char-name" name="yaml-char-name" placeholder="Vexen" style="width: 100%; padding: 8px; background: #2a2a2a; border: 2px solid #00f3ff; border-radius: 8px; color: #00f3ff; font-size: 1em;" type="text"/>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px;">
+<button class="btn btn-Firmware" data-action="apply-stats" data-requires="character" style="flex: 1; min-width: 140px;" type="button">Apply Stats Changes</button>
+<button class="btn btn-primary" id="saveYAMLToSAVBtnTop" style="flex: 1; min-width: 120px;" type="button">Save YAML</button>
+<button class="btn btn-primary primary-save-gradient pinkblue-convert-btn" id="convertYAMLToSAVBtnTop" style="flex: 1; min-width: 140px;" type="button">Convert to .sav</button>
+</div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px;">
+<button class="btn btn-Firmware stx-vh-btn" data-action="set-character" data-requires="character" data-value="Paladin" style="flex: 1; min-width: 160px;" type="button"><img alt="" class="stx-vh-btn__icon" decoding="async" loading="lazy" src="./img/vault-hunters/player_class_paladin.png"/><span>Set Amon (Forge Knight)</span></button>
+<button class="btn btn-Firmware stx-vh-btn" data-action="set-character" data-requires="character" data-value="DarkSiren" style="flex: 1; min-width: 160px;" type="button"><img alt="" class="stx-vh-btn__icon" decoding="async" loading="lazy" src="./img/vault-hunters/player_class_dark_siren.png"/><span>Set Vex (Siren)</span></button>
+<button class="btn btn-Firmware stx-vh-btn" data-action="set-character" data-requires="character" data-value="Gravitar" style="flex: 1; min-width: 160px;" type="button"><img alt="" class="stx-vh-btn__icon" decoding="async" loading="lazy" src="./img/vault-hunters/player_class_gravitar.png"/><span>Set Harlowe (Gravitar)</span></button>
+<button class="btn btn-Firmware stx-vh-btn" data-action="set-character" data-requires="character" data-value="ExoSoldier" style="flex: 1; min-width: 160px;" type="button"><img alt="" class="stx-vh-btn__icon" decoding="async" loading="lazy" src="./img/vault-hunters/player_class_exo_soldier.png"/><span>Set Rafa (Exo-Soldier)</span></button>
+<button class="btn btn-Firmware stx-vh-btn" data-action="set-character" data-requires="character" data-value="RoboDealer" style="flex: 1; min-width: 160px;" title="YAML class: Char_RoboDealer (internal Robodealer)" type="button"><img alt="" class="stx-vh-btn__icon" decoding="async" loading="lazy" src="./img/vault-hunters/player_robodealer.png"/><span>C4sh</span></button>
+<button class="btn btn-Firmware stx-vh-btn" data-action="set-character" data-requires="character" data-value="CorpoHacker" style="flex: 1; min-width: 160px;" title="YAML class: Char_CorpoHacker (Loveless / The Hacker)" type="button"><img alt="" class="stx-vh-btn__icon" decoding="async" loading="lazy" src="./img/vault-hunters/player_corpohacker.png"/><span>Set Loveless (The Hacker)</span></button>
+</div>
+<div style="margin-top: 10px;">
+<div style="color: #00c8ff; font-size: 0.9em; display: block; margin-bottom: 5px;">Difficulty:</div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap;">
+<button class="btn btn-Firmware" data-action="set-difficulty" data-requires="character" data-value="easy" style="flex: 1; min-width: 160px;" type="button">Set Easy</button>
+<button class="btn btn-Firmware" data-action="set-difficulty" data-requires="character" data-value="normal" style="flex: 1; min-width: 160px;" type="button">Set Normal</button>
+<button class="btn btn-Firmware" data-action="set-difficulty" data-requires="character" data-value="hard" style="flex: 1; min-width: 160px;" type="button">Set Hard</button>
+</div>
+</div>
+<div id="presetButtonsExtra" style="margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.12);">
+<div id="ccRuntimeStatus" style="margin:10px 0 10px; padding:10px 12px; border-radius:12px; border:1px solid rgba(255,255,255,0.14); background: rgba(0,0,0,0.25); font-size:13px;">
+<div id="ccRuntimeStatusHeader" style="font-weight:900; margin-bottom:6px; display:flex; align-items:center; justify-content:space-between; gap:10px; cursor:pointer; user-select:none;"><span>Runtime status</span><span id="ccRuntimeStatusChevron" style="opacity:0.85; font-size:12px;">&gt;</span></div>
+<div id="ccRuntimeStatusBody" style="opacity:0.92; line-height:1.5; display:none;">Loading...</div>
+</div>
+<div id="ccYamlKindBanner" role="status">Load or paste YAML — preset rows enable by save type (character vs profile).</div>
+<div aria-live="polite" id="ccPresetActionStatus" style="display:none;margin-bottom:10px;padding:8px 10px;border-radius:8px;font-size:13px;font-weight:600;"></div>
+<div style="font-weight:700;margin:14px 0 8px;">Profile Only</div>
+<div class="btnRow" style="display:flex;flex-wrap:wrap;gap:8px;">
+<button class="btn btn-Firmware" data-action="call" data-fn="unlockNewGameShortcuts" data-requires="profile" title="Unlocks new game shortcuts (requires full toolbox)" type="button">Unlock New Game Shortcuts</button>
+<button class="btn btn-Firmware" data-action="call" data-fn="unlockAllCosmetics" data-requires="profile" title="Unlocks all cosmetics (requires full toolbox)" type="button">Unlock All Cosmetics</button>
+</div>
+<div id="ccProfileYamlTools" style="display:none;margin-top:14px;padding:12px;border-radius:12px;border:1px solid rgba(0,200,255,0.35);background:rgba(0,25,45,0.35);">
+<div style="color:#7dfff0;font-weight:800;margin-bottom:8px;font-size:0.95em;">Profile save tools</div>
+<p id="yaml-profile-bank-summary" style="color:#b8e6f0;font-size:0.85em;line-height:1.45;margin:0 0 10px;">Load a profile YAML to see shared bank stats.</p>
+<button class="btn btn-Firmware" id="ccProfileScrollBankSerialsBtn" style="margin-bottom:12px;padding:8px 12px;" type="button">Scroll to bank serial list</button>
+<p style="color:#8ac;font-size:0.78em;margin:0 0 12px;line-height:1.4;">Useful paths: <code style="font-size:0.95em;">domains.local.shared.inventory.items.bank</code>, root <code style="font-size:0.95em;">globals</code>, <code style="font-size:0.95em;">domains.local.shared.currencies</code>, Vault Card rows under <code style="font-size:0.95em;">domains.local.shared.experience</code>, echo pool <code style="font-size:0.95em;">domains.local.progression_shared.point_pools.echotokenprogresspoints</code>.</p>
+<div style="display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));">
+<div>
+<label for="yaml-profile-vh-unlocked" style="color:#00c8ff;font-size:0.88em;display:block;margin-bottom:4px;">Highest unlocked VH (<code>globals</code>)</label>
+<input id="yaml-profile-vh-unlocked" max="7" min="0" name="yaml-profile-vh-unlocked" placeholder="e.g. 7" style="width:100%;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;" type="number"/>
+</div>
+<div>
+<label for="yaml-profile-vh-current" style="color:#00c8ff;font-size:0.88em;display:block;margin-bottom:4px;">Current VH level (<code>globals</code>)</label>
+<input id="yaml-profile-vh-current" max="7" min="0" name="yaml-profile-vh-current" placeholder="e.g. 7" style="width:100%;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;" type="number"/>
+</div>
+</div>
+<div class="yaml-profile-vc-section">
+<div class="yaml-profile-vc-section-title">Vault Cards</div>
+<div class="yaml-profile-vc-grid">
+<div class="yaml-profile-vc-card">
+<div class="yaml-profile-vc-card-head"><img alt="" decoding="async" height="24" loading="lazy" src="./img/ui/ico_vault_card_01.png" width="24"/><span>Vault Card 1</span></div>
+<label class="yaml-profile-vc-label" for="yaml-profile-vaultcard01-tokens" title="domains.local.shared.currencies.vaultcard01_tokens"><span>Tokens</span></label>
+<input id="yaml-profile-vaultcard01-tokens" min="0" name="yaml-profile-vaultcard01-tokens" placeholder="vaultcard01_tokens" style="width:100%;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;" type="number"/>
+<label class="yaml-profile-vc-label" for="yaml-profile-vc01-level" title="VaultCard01_Experience"><span>Level</span></label>
+<input id="yaml-profile-vc01-level" min="0" name="yaml-profile-vc01-level" style="width:100%;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;" type="number"/>
+</div>
+<div class="yaml-profile-vc-card">
+<div class="yaml-profile-vc-card-head"><img alt="" decoding="async" height="24" loading="lazy" src="./img/ui/ico_vault_card_02.png" width="24"/><span>Vault Card 2</span></div>
+<label class="yaml-profile-vc-label" for="yaml-profile-vaultcard02-tokens" title="domains.local.shared.currencies.vaultcard02_tokens"><span>Tokens</span></label>
+<input id="yaml-profile-vaultcard02-tokens" min="0" name="yaml-profile-vaultcard02-tokens" placeholder="vaultcard02_tokens" style="width:100%;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;" type="number"/>
+<label class="yaml-profile-vc-label" for="yaml-profile-vc02-level" title="VaultCard02_Experience"><span>Level</span></label>
+<input id="yaml-profile-vc02-level" min="0" name="yaml-profile-vc02-level" style="width:100%;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;" type="number"/>
+</div>
+<div class="yaml-profile-vc-card">
+<div class="yaml-profile-vc-card-head"><img alt="" decoding="async" height="24" loading="lazy" src="./img/ui/ico_ui_art_currency_vc3.png" width="24"/><span>Vault Card 3</span></div>
+<label class="yaml-profile-vc-label" for="yaml-profile-vaultcard03-tokens" title="domains.local.shared.currencies.vaultcard03_tokens"><span>Tokens</span></label>
+<input id="yaml-profile-vaultcard03-tokens" min="0" name="yaml-profile-vaultcard03-tokens" placeholder="vaultcard03_tokens" style="width:100%;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;" type="number"/>
+<label class="yaml-profile-vc-label" for="yaml-profile-vc03-level" title="VaultCard03_Experience"><span>Level</span></label>
+<input id="yaml-profile-vc03-level" min="0" name="yaml-profile-vc03-level" style="width:100%;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;" type="number"/>
+</div>
+<div class="yaml-profile-vc-card">
+<div class="yaml-profile-vc-card-head"><img alt="" decoding="async" height="24" loading="lazy" src="./img/ui/ico_ui_art_currency_vc4.png" width="24"/><span>Vault Card 4</span></div>
+<label class="yaml-profile-vc-label" for="yaml-profile-vaultcard04-tokens" title="domains.local.shared.currencies.vaultcard04_tokens"><span>Tokens</span></label>
+<input id="yaml-profile-vaultcard04-tokens" min="0" name="yaml-profile-vaultcard04-tokens" placeholder="vaultcard04_tokens" style="width:100%;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;" type="number"/>
+<label class="yaml-profile-vc-label" for="yaml-profile-vc04-level" title="VaultCard04_Experience"><span>Level</span></label>
+<input id="yaml-profile-vc04-level" min="0" name="yaml-profile-vc04-level" style="width:100%;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;" type="number"/>
+</div>
+<div class="yaml-profile-vc-card">
+<div class="yaml-profile-vc-card-head"><img alt="" decoding="async" height="24" loading="lazy" src="./img/ui/ico_ui_art_currency_vc4.png" width="24"/><span>Vault Card 5</span></div>
+<label class="yaml-profile-vc-label" for="yaml-profile-vaultcard05-tokens" title="domains.local.shared.currencies.vaultcard05_tokens"><span>Tokens</span></label>
+<input id="yaml-profile-vaultcard05-tokens" min="0" name="yaml-profile-vaultcard05-tokens" placeholder="vaultcard05_tokens" style="width:100%;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;" type="number"/>
+<label class="yaml-profile-vc-label" for="yaml-profile-vc05-level" title="VaultCard05_Experience"><span>Level</span></label>
+<input id="yaml-profile-vc05-level" min="0" name="yaml-profile-vc05-level" style="width:100%;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;" type="number"/>
+</div>
+</div>
+</div>
+<div style="margin-top:10px;">
+<label for="yaml-profile-echotoken-points" style="color:#00c8ff;font-size:0.88em;display:block;margin-bottom:4px;">Echo token progress points</label>
+<input id="yaml-profile-echotoken-points" min="0" name="yaml-profile-echotoken-points" style="width:100%;max-width:360px;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;" type="number"/>
+</div>
+<div id="ccProfileProgressionTools" style="margin-top:16px;padding-top:14px;border-top:1px solid rgba(0,200,255,0.28);">
+<div style="color:#7dfff0;font-weight:800;margin-bottom:4px;font-size:0.96em;">Account progression workshop</div>
+<p style="color:#9bc;font-size:0.74em;margin:0 0 12px;line-height:1.45;">Profile-only editors for <code>domains.local.unlockables</code>, discovery pins (<code>gbx_discovery_pg.dlblob</code>), and shared SDU graphs. Changes land in YAML when you click each section’s action buttons — same flow as the rest of Scooter’s profile tools.</p>
+<details class="cc-prog-details" id="ccUnlockLedgerDetails" open style="margin-bottom:10px;padding:10px;border-radius:10px;border:1px solid rgba(0,220,255,0.25);background:rgba(0,18,32,0.45);">
+<summary style="color:#00e8ff;font-weight:700;cursor:pointer;user-select:none;">Account unlock ledger</summary>
+<div style="margin-top:10px;">
+<p style="color:rgba(255,255,255,0.68);font-size:0.78em;margin:0 0 8px;line-height:1.4;">Story flags, activity account rewards, and echo-log challenge unlocks. Rows already on this profile are highlighted green. Pick rows, then stage or remove them.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px;align-items:center;">
+<input id="ccUnlockLedgerSearch" placeholder="Filter ledger…" style="flex:1;min-width:160px;padding:8px 10px;background:#141a22;border:1px solid rgba(0,243,255,0.35);border-radius:8px;color:#b8e6f0;font-size:0.88em;" type="search"/>
+<select id="ccUnlockLedgerFilter" style="padding:8px 10px;background:#141a22;border:1px solid rgba(0,243,255,0.35);border-radius:8px;color:#00f3ff;font-size:0.88em;">
+<option value="all">All families</option>
+<option value="story">Story flags</option>
+<option value="activities">Activity rewards</option>
+<option value="echo_logs">Echo log rewards</option>
+<option value="on_profile">On this profile only</option>
+</select>
+</div>
+<div id="ccUnlockLedgerMeta" style="color:rgba(0,243,255,0.8);font-size:0.78em;margin-bottom:6px;"></div>
+<div id="ccUnlockLedgerList" style="max-height:200px;overflow:auto;padding:4px 6px;background:rgba(0,0,0,0.28);border-radius:8px;border:1px solid rgba(0,200,255,0.15);"></div>
+<div style="display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;">
+<button class="btn btn-Firmware" id="ccUnlockLedgerStageBtn" type="button">Stage checked</button>
+<button class="btn btn-Firmware" id="ccUnlockLedgerRemoveBtn" type="button">Remove checked</button>
+<button class="btn btn-Firmware" id="ccUnlockLedgerAllBtn" type="button">Merge full ledger</button>
+<button class="btn" id="ccUnlockLedgerClearBtn" type="button">Clear echo/shared buckets</button>
+</div>
+<div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+<input id="ccUnlockLedgerManual" placeholder="Manual id — shared_progress.story_completed" style="flex:1;min-width:200px;padding:8px 10px;background:#141a22;border:1px solid rgba(0,243,255,0.35);border-radius:8px;color:#b8e6f0;font-family:Consolas,monospace;font-size:0.82em;" type="text"/>
+<button class="btn" id="ccUnlockLedgerManualBtn" type="button">Stage id</button>
+</div>
+<div id="ccUnlockLedgerStatus" style="margin-top:8px;font-size:0.8em;min-height:1.2em;"></div>
+</div>
+</details>
+<details class="cc-prog-details" id="ccPinRegistryDetails" style="margin-bottom:10px;padding:10px;border-radius:10px;border:1px solid rgba(120,255,200,0.22);background:rgba(0,24,20,0.4);">
+<summary style="color:#7dffb8;font-weight:700;cursor:pointer;user-select:none;">World pin registry</summary>
+<div style="margin-top:10px;">
+<p style="color:rgba(255,255,255,0.68);font-size:0.78em;margin:0 0 8px;line-height:1.4;">Bundles map discovery tokens by activity/region. <strong>Reveal</strong> adds a group to <code>dlblob</code>; <strong>Hide</strong> strips that group from the profile blob.</p>
+<div id="ccPinRegistryMeta" style="color:rgba(0,243,255,0.8);font-size:0.78em;margin-bottom:8px;"></div>
+<div id="ccPinRegistryGroups" style="display:grid;gap:8px;max-height:280px;overflow:auto;"></div>
+<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;">
+<button class="btn btn-Firmware" id="ccPinRegistryAllBtn" type="button">Reveal every catalog pin</button>
+<button class="btn" id="ccPinRegistryStripBtn" type="button">Strip discovery blob</button>
+</div>
+<div id="ccPinRegistryStatus" style="margin-top:8px;font-size:0.8em;min-height:1.2em;"></div>
+</div>
+</details>
+<details class="cc-prog-details" id="ccSduTracksDetails" style="margin-bottom:4px;padding:10px;border-radius:10px;border:1px solid rgba(255,200,120,0.22);background:rgba(32,20,8,0.35);">
+<summary style="color:#ffd898;font-weight:700;cursor:pointer;user-select:none;">Echo upgrade tracks</summary>
+<div style="margin-top:10px;">
+<p style="color:rgba(255,255,255,0.68);font-size:0.78em;margin:0 0 8px;line-height:1.4;">Set per-track tiers (0 = none). Writes the <code>sdu_upgrades</code> graph under <code>domains.local.progression_shared</code> and bumps echo token points if needed. Use the echo token field above to force a higher token pool.</p>
+<div id="ccSduTrackGrid"></div>
+<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;">
+<button class="btn btn-Firmware" id="ccSduTracksApplyBtn" type="button">Write tiers to profile</button>
+<button class="btn btn-Firmware" id="ccSduTracksMaxBtn" type="button">Max every track</button>
+</div>
+<div id="ccSduTracksStatus" style="margin-top:8px;font-size:0.8em;min-height:1.2em;"></div>
+</div>
+</details>
+</div>
+<datalist id="ccBlackMarketCompDatalist"></datalist>
+<div style="margin-top:14px;padding-top:12px;border-top:1px solid rgba(0,200,255,0.22);">
+<div style="color:#7dfff0;font-weight:800;margin-bottom:6px;font-size:0.95em;">Black market (two rotator slots)</div>
+<p style="color:#9bc;font-size:0.75em;margin:0 0 10px;line-height:1.4;">Reads/writes <code>blackmarket_items</code> (two entries), <code>blackmarket_usedpools</code>, and <code>blackmarket_trackerstate</code> on the same object as your save’s <code>profile:</code> block (or root if those keys are at the top). <strong>Item type</strong> is the short code (e.g. <code>DAD_SM</code>). <strong>Item comp</strong> is the full component path (legendary <code>*.comp_05_legendary_*</code> or pearl <code>*.comp_06_pearl_*</code>) — pick from suggestions or paste from a decoder. <strong>Used pools</strong> is internal vendor rotation state (often starts with a large value such as <code>2147483648</code>); only change it if you know you need to; leave all three boxes empty when applying to leave pools untouched in YAML.</p>
+<p id="yaml-profile-cosmetics-preset-line" style="color:#8cf;font-size:0.78em;margin:0 0 10px;line-height:1.35;"><strong>Unlock All Cosmetics</strong> preset: <strong id="yaml-profile-cosmetics-preset-count">—</strong> unlock IDs across <strong id="yaml-profile-cosmetics-preset-cats">—</strong> bundled lists (excludes <code>shared_progress</code>).</p>
+<div style="display:grid;gap:10px;margin-bottom:10px;">
+<div style="color:#00c8ff;font-weight:700;font-size:0.88em;">Slot 1</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;align-items:end;">
+<div><label for="yaml-bm-slot1-type" style="color:#00c8ff;font-size:0.8em;display:block;margin-bottom:3px;">Item type</label><input id="yaml-bm-slot1-type" autocomplete="off" placeholder="DAD_SM" style="width:100%;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;" type="text"/></div>
+<div style="grid-column:1/-1;"><label for="yaml-bm-slot1-comp" style="color:#00c8ff;font-size:0.8em;display:block;margin-bottom:3px;">Item comp</label><input id="yaml-bm-slot1-comp" autocomplete="off" list="ccBlackMarketCompDatalist" placeholder="DAD_SM.comp_05_legendary_Luty" style="width:100%;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;font-family:Consolas,monospace;font-size:0.85em;" type="text"/></div>
+<div><label for="yaml-bm-slot1-stage" style="color:#00c8ff;font-size:0.8em;display:block;margin-bottom:3px;">Game stage</label><input id="yaml-bm-slot1-stage" max="999" min="0" style="width:100%;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;" type="number" value="50"/></div>
+</div>
+<div style="color:#00c8ff;font-weight:700;font-size:0.88em;margin-top:4px;">Slot 2</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;align-items:end;">
+<div><label for="yaml-bm-slot2-type" style="color:#00c8ff;font-size:0.8em;display:block;margin-bottom:3px;">Item type</label><input id="yaml-bm-slot2-type" autocomplete="off" placeholder="TOR_AR" style="width:100%;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;" type="text"/></div>
+<div style="grid-column:1/-1;"><label for="yaml-bm-slot2-comp" style="color:#00c8ff;font-size:0.8em;display:block;margin-bottom:3px;">Item comp</label><input id="yaml-bm-slot2-comp" autocomplete="off" list="ccBlackMarketCompDatalist" placeholder="TOR_AR.comp_05_legendary_PotatoThrower" style="width:100%;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;font-family:Consolas,monospace;font-size:0.85em;" type="text"/></div>
+<div><label for="yaml-bm-slot2-stage" style="color:#00c8ff;font-size:0.8em;display:block;margin-bottom:3px;">Game stage</label><input id="yaml-bm-slot2-stage" max="999" min="0" style="width:100%;padding:8px 10px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.5);border-radius:8px;color:#00f3ff;" type="number" value="50"/></div>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:8px;align-items:end;margin-bottom:10px;">
+<div style="grid-column:1/-1;color:#00c8ff;font-size:0.8em;font-weight:600;">Used pools (optional — blank = do not change)</div>
+<div><label for="yaml-bm-pool0" style="color:#00c8ff;font-size:0.75em;display:block;margin-bottom:2px;">[0]</label><input id="yaml-bm-pool0" style="width:100%;padding:8px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.45);border-radius:8px;color:#00f3ff;" type="text" inputmode="numeric"/></div>
+<div><label for="yaml-bm-pool1" style="color:#00c8ff;font-size:0.75em;display:block;margin-bottom:2px;">[1]</label><input id="yaml-bm-pool1" style="width:100%;padding:8px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.45);border-radius:8px;color:#00f3ff;" type="text" inputmode="numeric"/></div>
+<div><label for="yaml-bm-pool2" style="color:#00c8ff;font-size:0.75em;display:block;margin-bottom:2px;">[2]</label><input id="yaml-bm-pool2" style="width:100%;padding:8px;background:#1f1f1f;border:1px solid rgba(0,243,255,0.45);border-radius:8px;color:#00f3ff;" type="text" inputmode="numeric"/></div>
+</div>
+<label style="display:flex;align-items:center;gap:8px;color:#00c8ff;font-size:0.88em;cursor:pointer;margin-bottom:4px;"><input id="yaml-bm-tracker" type="checkbox"/> Black market tracker complete (<code>blackmarket_trackerstate</code>)</label>
+</div>
+<details style="margin-top:12px;border-top:1px solid rgba(0,200,255,0.18);padding-top:10px;">
+<summary style="color:#7dfff0;font-weight:700;cursor:pointer;font-size:0.9em;user-select:none;">Challenge / achievement counts (<code>stats.achievements</code>)</summary>
+<div style="margin-top:8px;">
+<p style="color:#9bc;font-size:0.72em;margin:0 0 8px;line-height:1.35;">One <code>key: number</code> per line. Nested keys: <code>parent.child: 1</code>. Leave the box empty to leave YAML unchanged. <strong>Insert bundled max lines</strong> fills the toolbox preset; edit numbers, then use <strong>Apply profile field edits</strong>. UVH / mission challenge flags under top-level <code>stats</code> are set by <strong>Complete All Challenges</strong> (enabled for profile too).</p>
+<div style="margin-bottom:6px;"><button class="btn btn-Firmware" id="yaml-profile-ach-fill-preset" style="padding:6px 10px;font-size:0.85em;" type="button">Insert bundled max lines</button></div>
+<textarea id="yaml-profile-stats-achievements-text" aria-label="Achievement and challenge counter lines for stats.achievements" rows="5" spellcheck="false" style="width:100%;box-sizing:border-box;padding:8px;background:#141a22;border:1px solid rgba(0,243,255,0.45);border-radius:8px;color:#c4f0ff;font-family:Consolas,monospace;font-size:11px;line-height:1.35;resize:vertical;" wrap="off" placeholder="# e.g. 04_cosmetics_collect: 60"></textarea>
+</div>
+</details>
+<button class="btn btn-Firmware" data-action="apply-profile-fields" data-requires="profile" style="margin-top:14px;padding:10px;width:100%;max-width:420px;" type="button">Apply profile field edits</button>
+<p style="color:#9bc;font-size:0.75em;margin:10px 0 0;line-height:1.35;">Shared backpack/bank SDU graphs live under <code>domains.local.progression_shared.graphs</code> (Oak2 backpack nodes, etc.); edit in YAML if you need those. Unlock flags such as <code>shared_progress.vault_hunter_level</code> are under <code>domains.local.unlockables</code> — use the Account progression workshop above, the preset buttons, or the raw editor.</p>
+</div>
+<div style="font-weight: 700; margin-bottom: 8px;">World / Missions</div>
+<div class="btnRow" style="display: flex; flex-wrap: wrap; gap: 8px;">
+<button class="btn btn-Firmware" data-action="call" data-fn="clearMapFog" data-requires="character" title="Reveals maps / clears fog where supported" type="button">Remove Map Fog</button>
+<button class="btn btn-Firmware" data-action="call" data-fn="discoverAllLocations" data-requires="character" title="Marks all locations discovered (where supported)" type="button">Discover All Locations</button>
+<button class="btn btn-Firmware" data-action="call" data-fn="completeAllSafehouseMissions" data-requires="character" title="Completes safehouse/silo mission sets (where supported)" type="button">Unlock All Safehouses</button>
+<button class="btn btn-Firmware" data-action="call" data-fn="completeAllStoryMissions" data-requires="character" title="Completes story missions (where supported)" type="button">Skip Story Missions</button>
+<button class="btn btn-Firmware" data-action="call" data-fn="completeAllMissions" data-requires="character" title="Completes all missions (where supported)" type="button">Skip All Missions</button>
+<button class="btn btn-Firmware" data-action="call" data-fn="unlockPostgame" data-requires="character" title="Unlocks postgame/UVHM flags (minimal)" type="button">Unlock UVHM / Postgame</button>
+</div>
+<div style="font-weight:700;margin:14px 0 8px;">Character / Progression</div>
+<div class="btnRow" style="display:flex;flex-wrap:wrap;gap:8px;">
+<button class="btn btn-Firmware" data-action="call" data-fn="setCharacterToMaxLevel" data-requires="character" title="Sets character level to 70 with matching XP" type="button">Max Level (70)</button>
+<button class="btn btn-Firmware" data-action="call" data-fn="setMaxSDU" data-requires="character" title="Maxes SDU upgrades" type="button">Max SDU</button>
+<button class="btn btn-Firmware" data-action="call" data-fn="unlockVaultPowers" data-requires="character" title="Unlocks all vault powers" type="button">Unlock All Vault Powers</button>
+<button class="btn btn-Firmware" data-action="call" data-fn="unlockAllHoverDrives" data-requires="character" title="Unlocks all hover drives" type="button">Unlock All Hover Drives</button>
+<button class="btn btn-Firmware" data-action="call" data-fn="unlockAllSpecialization" data-requires="character" title="Unlocks + maxes specializations" type="button">Unlock All Specializations</button>
+<button class="btn btn-Firmware" data-action="call" data-fn="maxCurrency" data-requires="character" title="Sets cash+eridium to max" type="button">Max Currency</button>
+<button class="btn btn-Firmware" data-action="call" data-fn="maxAmmo" data-requires="character" title="Sets ammo pools to max" type="button">Max Ammo</button>
+<button class="btn btn-Firmware" data-action="call" data-fn="unlockMaxEverything" data-requires="both" title="Character: max level, SDU, currency, ammo, vault powers, hover drives, spec, map, missions, collectibles, challenges, achievements, shiny gear, item levels. Profile: map, collectibles, challenges, achievements, UVHM, max SDU, vault powers, cosmetics, new-game shortcuts, hover drives, shiny gear, shared bank item levels." type="button">Full Unlock</button>
+</div>
+<div style="font-weight:700;margin:14px 0 8px;">World / Challenges</div>
+<div class="btnRow" style="display:flex;flex-wrap:wrap;gap:8px;">
+<button class="btn btn-Firmware" data-action="call" data-fn="completeAllCollectibles" data-requires="character" title="Unlocks all collectibles (requires full toolbox)" type="button">Unlock All Collectibles</button>
+<button class="btn btn-Firmware" data-action="call" data-fn="completeAllChallenges" data-requires="both" title="UVH flags on stats + zone missions (character or profile when stats present; requires full toolbox)" type="button">Complete All Challenges</button>
+<button class="btn btn-Firmware" data-action="call" data-fn="completeAllAchievements" data-requires="both" title="stats.achievements max preset (character or profile; requires full toolbox)" type="button">Complete All Achievements</button>
+</div>
+<div style="font-weight:700;margin:14px 0 8px;">Items</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px;">
+<label style="color:#00c8ff;font-size:0.88em;display:flex;align-items:center;gap:8px;margin:0;">Target item level
+                      <input aria-label="Target item level for all serials" id="yaml-items-target-level" max="70" min="1" name="yaml-items-target-level" style="width:4.2rem;padding:6px 8px;background:#2a2a2a;border:2px solid #00f3ff;border-radius:8px;color:#00f3ff;font-size:1em;" type="number" value="70"/>
+</label>
+</div>
+<div class="btnRow" style="display:flex;flex-wrap:wrap;gap:8px;">
+<button class="btn btn-Firmware" data-action="call" data-fn="updateAllSerialLevels" data-requires="both" title="Character: backpack/equipped/bank. Profile: shared bank only. Uses character level or level cap when no character XP block." type="button">Set All Items to Character Level</button>
+<button class="btn btn-Firmware" data-action="call" data-fn="setAllItemsToSpecificLevel" data-requires="both" title="Character: all slot maps under state.inventory.items (backpack, equipped, lost loot, etc.) + profile bank when present. Profile: shared bank only." type="button">Set All Items to Target Level</button>
+<button class="btn btn-Firmware" data-action="call" data-fn="showAddItemsPopup" data-requires="both" title="Character: backpack. Profile: shared bank." type="button">Add Item Serials</button>
+</div>
+<div class="info-box" style="margin-top:14px;padding:10px 12px;font-size:0.85em;opacity:0.9;">
+<strong>Two YAML types:</strong> (1) <strong>Character</strong> — begins with <code>state:</code> (e.g. inventory under <code>state.inventory</code>). Character / Items buttons apply here. (2) <strong>Profile</strong> — includes <code>domains.local.unlockables</code> (often below <code>inputprefs</code> / UI). Profile Only buttons merge into that tree; missing <code>domains</code> / <code>unlockables</code> paths are created if needed.
+                  </div>
+</div>
+</div>
+<div>
+<label for="yaml-char-level" style="color: #00c8ff; font-size: 0.9em; display: block; margin-bottom: 5px;">Character Level:</label>
+<input data-requires="character" aria-label="YAML character level" id="yaml-char-level" max="70" min="1" name="yaml-char-level" placeholder="70" style="width: 100%; padding: 8px; background: #2a2a2a; border: 2px solid #00f3ff; border-radius: 8px; color: #00f3ff; font-size: 1em;" type="number"/>
+</div>
+<div>
+<label for="yaml-char-xp" style="color: #00c8ff; font-size: 0.9em; display: flex; align-items: center; gap: 8px; margin-bottom: 5px;"><img alt="" decoding="async" height="22" loading="lazy" src="./img/reward-icons/ico_reward_exp.png" width="22"/>Experience Points:</label>
+<input data-requires="character" aria-label="YAML character experience" id="yaml-char-xp" min="0" name="yaml-char-xp" placeholder="6352462" style="width: 100%; padding: 8px; background: #2a2a2a; border: 2px solid #00f3ff; border-radius: 8px; color: #00f3ff; font-size: 1em;" title="Cumulative character XP; max level 70" type="number"/>
+</div>
+<div>
+<label for="yaml-spec-level" style="color: #00c8ff; font-size: 0.9em; display: block; margin-bottom: 5px;">Specialization Level:</label>
+<input data-requires="character" aria-label="YAML specialization level" id="yaml-spec-level" min="1" name="yaml-spec-level" placeholder="701" style="width: 100%; padding: 8px; background: #2a2a2a; border: 2px solid #00f3ff; border-radius: 8px; color: #00f3ff; font-size: 1em;" type="number"/>
+</div>
+<div>
+<label for="yaml-spec-points" style="color: #00c8ff; font-size: 0.9em; display: block; margin-bottom: 5px;">Specialization Points:</label>
+<input data-requires="character" aria-label="YAML specialization points" id="yaml-spec-points" min="0" name="yaml-spec-points" placeholder="123456789" style="width: 100%; padding: 8px; background: #2a2a2a; border: 2px solid #00f3ff; border-radius: 8px; color: #00f3ff; font-size: 1em;" type="number"/>
+</div>
+</div>
+<div>
+<label class="yaml-stat-label" for="yaml-cash"><img alt="" decoding="async" height="22" loading="lazy" src="./img/ui/cash.png" width="22"/>Cash:</label>
+<input data-requires="character" aria-label="YAML cash" id="yaml-cash" min="0" name="yaml-cash" placeholder="e.g. 15000" style="width: 100%; padding: 12px; background: #1f1f1f; border: 1px solid rgba(0,243,255,0.5); border-radius: 8px; color: #00f3ff; font-size: 1em;" type="number"/>
+</div>
+<div>
+<label class="yaml-stat-label" for="yaml-eridium"><img alt="" decoding="async" height="22" loading="lazy" src="./img/ui/eridium.png" width="22"/>Eridium:</label>
+<input data-requires="character" aria-label="YAML eridium" id="yaml-eridium" min="0" name="yaml-eridium" placeholder="e.g. 25" style="width: 100%; padding: 12px; background: #1f1f1f; border: 1px solid rgba(0,243,255,0.5); border-radius: 8px; color: #00f3ff; font-size: 1em;" type="number"/>
+</div>
+<div id="ccExtraYamlEditors" style="margin-top: 12px; padding: 12px; border-radius: 12px; border: 1px solid rgba(0,255,200,0.28); background: rgba(0,0,0,0.18);">
+<div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+<div style="color:#00c8ff; font-weight:900; font-size:0.95em;">Advanced YAML Edits</div>
+<button class="btn btn-Firmware" id="ccSafeNormalizeBtn" style="padding:8px 10px; min-width:210px;" type="button">Normalize YAML (safe)</button>
+</div>
+<div style="margin-top:10px;">
+<label for="yaml-vh-level-unlocked" style="color:#00c8ff; font-size:0.9em; display:block; margin-bottom:5px;">Highest unlocked Vault Hunter level (root <code>globals</code>) — syncs with Profile save tools when a profile YAML is loaded:</label>
+<input id="yaml-vh-level-unlocked" max="7" min="0" name="yaml-vh-level-unlocked" placeholder="e.g. 7" style="width:100%; padding:10px 12px; background:#1f1f1f; border:1px solid rgba(0,243,255,0.5); border-radius:8px; color:#00f3ff; font-size:1em;" type="number"/>
+</div>
+<div style="margin-top:10px;">
+<label for="yaml-mayhem-level-unlocked" style="color:#00c8ff; font-size:0.9em; display:block; margin-bottom:5px;">Highest unlocked Mayhem level (<code>globals.highest_unlocked_mayhem_level</code>):</label>
+<input id="yaml-mayhem-level-unlocked" max="20" min="0" name="yaml-mayhem-level-unlocked" placeholder="e.g. 5" style="width:100%; padding:10px 12px; background:#1f1f1f; border:1px solid rgba(0,243,255,0.5); border-radius:8px; color:#00f3ff; font-size:1em;" type="number"/>
+</div>
+<div style="margin-top:12px;">
+<div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+<div style="color:#00c8ff; font-weight:800;">Ammo</div>
+<div style="color:#00c8ff; opacity:0.75; font-size:12px;">Auto-detects repkit / repairkit and preserves formatting</div>
+</div>
+<div id="ccAmmoList" style="margin-top:8px; display:flex; flex-direction:column; gap:8px;">
+<div style="color:#00c8ff; opacity:0.75; font-size:12px;">(Load YAML to list ammo keys)</div>
+</div>
+</div>
+<div style="margin-top:12px;">
+<div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+<div style="color:#00c8ff; font-weight:800;">Shiny Gear Unlocks</div>
+<div style="display:flex; gap:8px; flex-wrap:wrap;">
+<button class="btn btn-Firmware" id="ccShinyAllOnBtn" style="padding:8px 10px; min-width:140px;" type="button">Unlock all (set to 1)</button>
+<button class="btn btn-Firmware" id="ccShinyAllOffBtn" style="padding:8px 10px; min-width:140px;" type="button">Lock all (set to 0)</button>
+</div>
+</div>
+<div id="ccShinyGearList" style="margin-top:8px; max-height: 220px; overflow:auto; padding-right:4px;">
+<div style="color:#00c8ff; opacity:0.75; font-size:12px;">(Load YAML to list shiny gear flags)</div>
+</div>
+</div>
+<div id="ccExtraYamlMsg" style="margin-top:10px; color:#00c8ff; font-size:0.9em; opacity:0.95; display:none;"></div>
+</div>
+<button class="btn btn-Firmware" data-action="apply-stats" data-requires="character" style="margin-top: 10px; padding: 10px; width: 100%;" type="button">Apply Stats Changes</button>
+<div id="yaml-status" style="margin-top: 10px; color: #00c8ff; font-size: 0.9em; display: none;"></div>
+<div id="stxSavDecryptErrorPanel" style="display: none; margin-top: 12px; padding: 12px; border-radius: 10px; border: 1px solid rgba(255, 120, 100, 0.55); background: rgba(45, 12, 12, 0.5);">
+<div style="color: #ffb8b0; font-weight: 800; margin-bottom: 8px; font-size: 0.95em;">.sav decrypt failed — full details (select all or use Copy)</div>
+<textarea id="stxSavDecryptErrorText" readonly rows="10" style="width: 100%; box-sizing: border-box; font-family: Consolas, 'Courier New', monospace; font-size: 12px; color: #f5f5f5; background: #1a0a0a; border: 1px solid rgba(255, 150, 120, 0.45); border-radius: 6px; padding: 8px; resize: vertical; user-select: text;"></textarea>
+<button class="btn btn-Firmware" id="stxSavDecryptErrorCopyBtn" style="margin-top: 8px;" type="button">Copy details to clipboard</button>
+</div>
+<div id="ccMissionsEditor" style="margin-top: 12px; padding: 12px; border-radius: 12px; border: 1px solid rgba(0,255,200,0.35); background: rgba(0,0,0,0.22);">
+<div style="display:flex; align-items:center; justify-content:space-between; gap:10px;">
+<div style="color:#00c8ff; font-weight:900; font-size:0.95em;">Missions</div>
+<div id="ccMissionsFoundMeta" style="color:#00c8ff; opacity:0.8; font-size:12px;"></div>
+</div>
+<div style="display:flex; gap:10px; margin-top:10px; flex-wrap:wrap; align-items:end;">
+<div style="flex:1; min-width:240px;">
+<label for="ccMissionScopeSelect" style="color:#00c8ff; font-size:0.9em; display:block; margin-bottom:5px;">Scope:</label>
+<select id="ccMissionScopeSelect" name="ccMissionScopeSelect" data-native-select="yes" style="width:100%; padding:10px 12px; background:#1f1f1f; border:1px solid rgba(0,243,255,0.5); border-radius:8px; color:#00f3ff; font-size:0.95em;">
+<option value="all">All status nodes</option>
+<option value="missionset">Mission sets only</option>
+<option value="mission">Missions only</option>
+<option value="objective">Objectives only</option>
+</select>
+</div>
+<button class="btn btn-Firmware" id="ccStripUiFlagsBtn" style="padding:10px; min-width:220px; align-self:end;" type="button">Strip ui_flags</button>
+<button class="btn btn-Firmware" id="ccAddUiFlagsBtn" style="padding:10px; min-width:220px; align-self:end;" type="button">Add ui_flags = 1</button>
+</div>
+<div style="display:grid; grid-template-columns: 1fr 220px; gap:10px; margin-top:10px; align-items:end;">
+<div>
+<label for="ccMissionNodeSelect" style="color:#00c8ff; font-size:0.9em; display:block; margin-bottom:5px;">Found mission entry:</label>
+<select id="ccMissionNodeSelect" name="ccMissionNodeSelect" data-native-select="yes" style="width:100%; padding:10px 12px; background:#1f1f1f; border:1px solid rgba(0,243,255,0.5); border-radius:8px; color:#00f3ff; font-size:0.95em;">
+<option value="">(Load YAML to list missions)</option>
+</select>
+</div>
+<div>
+<label for="ccMissionStatusSelect" style="color:#00c8ff; font-size:0.9em; display:block; margin-bottom:5px;">Status:</label>
+<select id="ccMissionStatusSelect" name="ccMissionStatusSelect" data-native-select="yes" style="width:100%; padding:10px 12px; background:#1f1f1f; border:1px solid rgba(0,243,255,0.5); border-radius:8px; color:#00f3ff; font-size:0.95em;"></select>
+</div>
+</div>
+<div style="display:flex; gap:10px; margin-top:10px; flex-wrap:wrap;">
+<button class="btn btn-Firmware" id="ccApplyMissionStatusBtn" style="padding:10px; min-width:220px;" type="button">Apply Mission Status</button>
+<div id="ccMissionsStatusMsg" style="color:#00c8ff; font-size:0.9em; opacity:0.9; display:none; align-self:center;"></div>
+</div>
+<div style="margin-top:8px; color:#00c8ff; opacity:0.75; font-size:12px; line-height:1.35;">Edits are format-preserving: only the selected status: line is changed.</div>
+</div>
+</div>
+<div id="yaml-serials-list" style="margin-top: 15px; overflow-y: auto;">
+<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
+<span aria-level="3" role="heading" style="color: #00c8ff; font-size: 0.95em;">Found Serials (<span id="yaml-serial-count">0</span>)<span id="yaml-serials-source-badge" style="font-weight:600;opacity:0.9;"></span>:</span>
+<input accept=".json" id="loadDecodedResultsInput" name="loadDecodedResultsInput" style="display:none" type="file"/>
+<button class="btn btn-Firmware" id="loadDecodedResultsBtn" title="Load bulk decoder export (stx-decoded-results.json) for correct names/levels. Decode your serials in the bulk decoder first, export JSON, then load here." type="button">Load decoded results</button>
+<span id="decodedResultsStatus" style="font-size:0.8em;color:rgba(0,243,255,0.8);"></span>
+<span class="decoded-results-hint" style="font-size:0.75em;color:rgba(0,243,255,0.55);">— Load for names, levels &amp; deserialized codes</span>
+</div>
+<div class="yaml-serials-pagination-row" id="yaml-serials-pagination" style="display:none;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
+<button class="btn yaml-serials-page-btn" data-yaml-serials-dir="prev" style="padding:6px 12px;font-size:0.85em;" type="button">Previous 50</button>
+<button class="btn yaml-serials-page-btn" data-yaml-serials-dir="next" style="padding:6px 12px;font-size:0.85em;" type="button">Next 50</button>
+<span class="yaml-serials-page-info" id="yaml-serials-page-info" style="font-size:0.85em;color:rgba(0,243,255,0.85);"></span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px;">
+<button class="btn btn-Firmware" id="yaml-serials-open-bulk-btn" title="Sends found serials to the bulk decoder and starts decoding." type="button">Open serials in bulk decoder</button>
+<button class="btn" id="yaml-serials-open-bulk-yaml-btn" title="Sends this YAML to the bulk decoder (max ~4MB)." type="button">Open full YAML in bulk decoder</button>
+<button class="btn btn-Firmware" id="yaml-serials-open-validator-btn" title="Sends found serials to the bulk serial validator (Legit Builder checks)." type="button">Validate serials in bulk</button>
+<button class="btn" id="yaml-serials-open-validator-yaml-btn" title="Sends this YAML to the bulk serial validator (max ~4MB)." type="button">Validate full YAML in bulk</button>
+</div>
+<div id="yaml-dup-section" style="margin: 0 0 12px 0; padding: 12px; background: rgba(0,255,200,0.12); border-radius: 8px; border: 1px solid rgba(0,255,200,0.35);">
+<div aria-level="3" role="heading" style="color: #00c8ff; font-size: 0.9em; margin-bottom: 8px;">Duplicate backpack or bank</div>
+<p style="color: rgba(255,255,255,0.78); font-size: 0.84em; margin: 0 0 10px 0; line-height: 1.45;">Copies every filled slot into new slots. Set a level first if you use the “at level” buttons.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px;">
+<label for="yamlDupTargetLevel" style="color: #00c8ff; font-size: 0.85em; display: flex; align-items: center; gap: 8px;">Level for copies <input id="yamlDupTargetLevel" inputmode="numeric" max="999" min="1" placeholder="e.g. 70" style="width: 76px; padding: 6px 8px; border-radius: 8px; border: 1px solid rgba(0,255,200,0.45); background: #1a2332; color: #b8e6f0; box-sizing: border-box;" type="number"/></label>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
+<button class="btn btn-Firmware" disabled="" id="yamlDupBackpackBtn" title="Load a character save YAML (root state:) first." type="button">Duplicate backpack (as-is)</button>
+<button class="btn btn-Firmware" disabled="" id="yamlDupBackpackLevelBtn" title="Load a character save YAML (root state:) first." type="button">Duplicate backpack at level</button>
+<button class="btn btn-Firmware" disabled="" id="yamlDupBankBtn" title="Load profile .sav or YAML first." type="button">Duplicate bank (as-is)</button>
+<button class="btn btn-Firmware" disabled="" id="yamlDupBankLevelBtn" title="Load profile .sav or YAML first." type="button">Duplicate bank at level</button>
+</div>
+</div>
+<div id="yaml-dedupe-section" style="margin: 0 0 12px 0; padding: 12px; background: rgba(255,180,60,0.10); border-radius: 8px; border: 1px solid rgba(255,180,60,0.35);">
+<div aria-level="3" role="heading" style="color: #00c8ff; font-size: 0.9em; margin-bottom: 8px;">De-dupe serials</div>
+<p style="color: rgba(255,255,255,0.78); font-size: 0.84em; margin: 0 0 10px 0; line-height: 1.45;">Removes duplicate serial strings from this save (character → backpack, profile → bank). Keeps the first copy of each serial and renumbers slots contiguously (<code>slot_0</code>…).</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
+<button class="btn btn-Firmware" disabled="" id="yamlDedupeSerialsBtn" title="Load a character or profile YAML in the editor first." type="button">De-dupe serials</button>
+</div>
+</div>
+<div id="yaml-merge-section" style="margin: 0 0 12px 0; padding: 12px; background: rgba(0,150,255,0.12); border-radius: 8px; border: 1px solid rgba(0,200,255,0.35);">
+<div aria-level="3" role="heading" style="color: #00c8ff; font-size: 0.9em; margin-bottom: 8px;">Merge items from another YAML</div>
+<p style="color: rgba(255,255,255,0.78); font-size: 0.84em; margin: 0 0 10px 0; line-height: 1.45;">Appends items from another YAML into this save (character → backpack, profile → bank). Your current editor text stays the base.</p>
+<input accept=".yaml,.yml" aria-label="YAML file to merge items from" id="yamlMergeFileInput" name="yamlMergeFileInput" style="display: none;" type="file"/>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px;">
+<label for="yamlMergeTargetLevel" style="color: #00c8ff; font-size: 0.85em; display: flex; align-items: center; gap: 8px;">Level for imports <input id="yamlMergeTargetLevel" inputmode="numeric" max="999" min="1" placeholder="e.g. 70" style="width: 76px; padding: 6px 8px; border-radius: 8px; border: 1px solid rgba(0,200,255,0.45); background: #1a2332; color: #b8e6f0; box-sizing: border-box;" type="number"/></label>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
+<button class="btn btn-Firmware" disabled="" id="yamlMergeAsIsBtn" title="Load a character or profile YAML in the editor first." type="button">Merge from YAML (as-is)</button>
+<button class="btn btn-Firmware" disabled="" id="yamlMergeLevelBtn" title="Load a character or profile YAML in the editor first." type="button">Merge from YAML at level</button>
+</div>
+</div>
+<p id="yaml-serials-bulk-hint" style="display:none;margin:0 0 10px 0;font-size:0.78em;line-height:1.35;color:rgba(0,243,255,0.65);max-width:900px;">Huge lists? Only the visible page is decoded for names. Use <strong>Open serials in bulk decoder</strong>, then optionally <strong>Load decoded results</strong> if you need every name at once.</p>
+<div id="yaml-serials-container" style="display: flex; flex-direction: column; gap: 8px;"></div>
+<div class="yaml-serials-pagination-row" id="yaml-serials-pagination-bottom" style="display:none;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px;">
+<button class="btn yaml-serials-page-btn" data-yaml-serials-dir="prev" style="padding:6px 12px;font-size:0.85em;" type="button">Previous 50</button>
+<button class="btn yaml-serials-page-btn" data-yaml-serials-dir="next" style="padding:6px 12px;font-size:0.85em;" type="button">Next 50</button>
+<span class="yaml-serials-page-info" id="yaml-serials-page-info-bottom" style="font-size:0.85em;color:rgba(0,243,255,0.85);"></span>
+</div>
+</div>
+<details id="rebuildPasteCodeDetails" open="" style="margin-top: 16px; padding: 14px 16px; border: 1px solid rgba(0,243,255,0.28); border-radius: 12px; background: rgba(0,243,255,0.05);">
+<summary style="cursor: pointer; color: #00f3ff; font-weight: 700;">Builder import buffer</summary>
+<p style="color: rgba(233,254,255,0.78); font-size: 0.88em; margin: 10px 0; line-height: 1.45;">Serial search <strong>Add Selected to Editor</strong> and each backpack row’s <strong>Import</strong> fill this area (Base85 is converted to deserialized when possible). Copy into the <a href='../index.html' style='color:#7dd3fc;'>full toolbox</a> paste/import box, or use <strong>Append to Add serials</strong> below.</p>
+<label for="importBox" style="color:#00c8ff;font-size:0.85em;display:block;margin-top:8px;">Deserialized / import buffer</label>
+<textarea id="importBox" name="importBox" placeholder="Imported code appears here…" rows="6" style="width:100%;box-sizing:border-box;padding:10px;margin-top:6px;background:#1a2332;border:1px solid rgba(0,243,255,0.35);border-radius:8px;color:#b8e6f0;font-family:ui-monospace,Consolas,monospace;font-size:12px;resize:vertical;"></textarea>
+<textarea aria-hidden="true" id="outCode" name="outCode" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none;" tabindex="-1"></textarea>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;">
+<button class="btn btn-Firmware" id="stxSaveyamlCopyImportBtn" type="button">Copy buffer</button>
+<button class="btn" id="stxSaveyamlAppendToYamlAddBtn" title="Append buffer lines to Add New Item to YAML" type="button">Append to "Add serials" box</button>
+</div>
+</details>
+<div id="serial-search-section" style="margin-top: 15px; padding: 15px; background: rgba(0,150,255,0.12); border-radius: 8px; border: 1px solid rgba(0,200,255,0.35);">
+<div aria-level="3" role="heading" style="color: #00c8ff; font-size: 0.95em; display: block; margin-bottom: 10px;"><strong>Serial Search &amp; Library</strong></div>
+<p style="color: rgba(255,255,255,0.8); font-size: 0.9em; margin: 0 0 12px 0;">Type a name or ID to browse the catalog. Select items, then add them to YAML, bank, or the editor.</p>
+<details style="margin-bottom:10px;"><summary style="cursor:pointer;color:#00c8ff;font-size:0.9em;">Paste serials (YAML/TXT/JSON)</summary>
+<textarea id="serialLibraryPasteArea" name="serialLibraryPasteArea" placeholder="Paste YAML, TXT, or JSON here, then click Load from Paste" style="width:100%;min-height:80px;padding:10px;margin-top:8px;background:#1a2332;border:1px solid rgba(0,243,255,0.3);border-radius:8px;color:#b8e6f0;font-size:0.9em;font-family:monospace;resize:vertical;"></textarea>
+</details>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 12px;">
+<input accept=".txt,.yaml,.yml,.json,.log,.save" aria-label="Load serial file" id="serialLibraryFileInput" name="serialLibraryFileInput" style="display: none;" type="file"/>
+<button class="btn btn-Firmware" onclick="document.getElementById('serialLibraryFileInput').click()" type="button">Load Serial File</button>
+<button class="btn btn-Firmware" id="serialLibraryPasteBtn" type="button">Load from Paste</button>
+<input aria-label="Search serials by name or ID" id="serialSearchInput" name="serialSearchInput" placeholder="Search by item name or ID (e.g. 254:10)…" style="flex: 1; min-width: 200px; padding: 8px 12px; background: #1a2332; border: 1px solid rgba(0,243,255,0.4); border-radius: 8px; color: #b8e6f0; font-size: 0.95em;" type="text"/>
+<button class="btn btn-Firmware" id="serialSearchSelectAllBtn" type="button">Select All</button>
+<button class="btn btn-Firmware" id="serialSearchClearBtn" type="button">Clear</button>
+</div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; align-items: center;">
+<label for="serialSearchInjectCopies" style="color: rgba(0,200,255,0.9); font-size: 0.85em; display: inline-flex; align-items: center; gap: 6px;">Copies each
+<input id="serialSearchInjectCopies" max="999" min="1" name="serialSearchInjectCopies" style="width: 52px; padding: 6px 8px; border-radius: 8px; border: 1px solid rgba(0,243,255,0.4); background: #1a2332; color: #b8e6f0;" type="number" value="1"/></label>
+<button class="btn btn-primary primary-save-gradient" disabled="" id="serialSearchAddToYamlBtn" title="Load a character save YAML (root state:) first." type="button">Add Selected to YAML</button>
+<button class="btn btn-primary primary-save-gradient" disabled="" id="serialSearchAddToBankBtn" title="Load profile .sav or YAML first." type="button">Add Selected to bank</button>
+<button class="btn btn-primary primary-save-gradient" id="serialSearchAddToEditorBtn" title="Import selected serials into the paste/import editor" type="button">Add Selected to Editor</button>
+</div>
+<div id="serial-search-status" style="color: rgba(0,200,255,0.9); font-size: 0.85em; margin-bottom: 8px;"></div>
+<div id="serial-search-results" style="max-height: 320px; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; padding: 8px; background: rgba(0,0,0,0.25); border-radius: 8px; border: 1px solid rgba(0,200,255,0.2);">
+<div style="color: rgba(255,255,255,0.6); font-size: 0.9em;">Loading catalog…</div>
+</div>
+</div>
+<div id="yaml-add-section" style="margin-top: 15px; padding: 15px; background: rgba(0,255,200,0.4); border-radius: 8px; border: 1px solid rgba(0,255,200,0.4);">
+<div aria-level="3" role="heading" style="color: #00c8ff; font-size: 0.95em; display: block; margin-bottom: 8px;">Add New Item to YAML:</div>
+<p style="color: rgba(255,255,255,0.82); font-size: 0.86em; margin: 0 0 10px 0; line-height: 1.45;">Paste @U serials (one per line) or JSON with a <code>serial</code> field. Character saves → backpack; profile saves → bank.</p>
+<label for="yamlAddSerialsInput" style="color: #00c8ff; font-size: 0.9em; display: block; margin-bottom: 6px;">Serial(s) to add</label>
+<textarea aria-label="Serials to add to YAML backpack or profile bank" id="yamlAddSerialsInput" name="yamlAddSerialsInput" placeholder="One @U serial per line — or paste JSON:
+[{&quot;id&quot;:&quot;lockjaw&quot;,&quot;serial&quot;:&quot;@Ugv4...&quot;}, ...]" style="width: 100%; min-height: 100px; padding: 10px; border-radius: 8px; border: 1px solid rgba(0,255,200,0.55); background: #1a2332; color: #b8e6f0; font-family: 'Courier New', monospace; font-size: 0.9em; resize: vertical; box-sizing: border-box;"></textarea>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 10px;">
+<label for="yamlAddSerialsCount" style="color: rgba(0,200,255,0.9); font-size: 0.85em; display: inline-flex; align-items: center; gap: 6px;">Copies / line
+<input id="yamlAddSerialsCount" max="999" min="1" name="yamlAddSerialsCount" style="width: 52px; padding: 6px 8px; border-radius: 8px; border: 1px solid rgba(0,255,200,0.45); background: #1a2332; color: #b8e6f0;" type="number" value="1"/></label>
+<button class="btn btn-Firmware" disabled="" id="yamlAddSerialsBtn" title="Load a character save YAML (root state:) first." type="button">Add to backpack</button>
+<button class="btn btn-Firmware" disabled="" id="yamlAddSerialsBankBtn" title="Load profile .sav or YAML first." type="button">Add to bank</button>
+<button class="btn" id="yamlAddSerialsClearBtn" type="button">Clear box</button>
+<span style="color: rgba(255,255,255,0.55); font-size: 0.8em;">Ctrl+Enter in the box also adds</span>
+</div>
+<div id="yaml-add-serials-status" role="status" style="display: none; margin-top: 10px; font-size: 0.88em; line-height: 1.35;"></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; align-items: stretch; margin-top: 14px;">
+<div id="yaml-auto-slot-info" style="grid-column: 1 / -1; color: #00c8ff; font-size: 0.75em; margin-top: 2px; text-align: center; line-height: 1.2;">Next available slot:</div>
+<button class="btn btn-primary primary-save-gradient" id="btnExportYaml" style="grid-column: 1 / -1; width: 100%; padding: 10px;" type="button">Export Updated YAML</button>
+<button class="btn btn-primary primary-save-gradient" id="btnExportSav" style="grid-column: 1 / -1; width: 100%; padding: 10px;" type="button">Export .sav</button>
+</div>
+</div>
+<details class="rebuild-details cc-build-stats-panel" id="rebuildBuildStatsSection" open="" style="margin-top:16px;">
+<summary>Build stats (core snapshot)</summary>
+<div id="buildStatsCoreEstimates" style="margin-top:0;padding:14px 16px;border:1px solid rgba(255,255,255,0.12);border-radius:10px;background:rgba(255,255,255,0.04);overflow:visible;">
+<div style="font-weight:700;color:#fff;margin-bottom:4px;">Core Snapshot</div>
+<div id="buildStatsCoreSubtitle" style="font-size:12px;margin-bottom:10px;">Model estimate — coarse buckets, not in-game DPS. Uses YAML, import buffer, and add-serials text. Full lines and per-bucket breakdown below.</div>
+<div class="cc-core-snapshot-grid" id="buildStatsCoreGrid" style="min-height:60px;"></div>
+<div aria-live="polite" class="cc-full-stats-wrap" id="buildStatsFullStats"></div>
+<div aria-live="polite" class="cc-bucket-wrap" id="buildStatsBucketBreakdown"></div>
+<details class="rebuild-details" id="buildStatsDebugDetails" style="margin-top:10px;">
+<summary style="cursor:pointer;color:#00f3ff;font-size:11px;">Debug</summary>
+<div id="buildStatsDebugBody" style="margin-top:8px;font-size:11px;font-family:ui-monospace,monospace;max-height:280px;overflow:auto;padding:8px;border-radius:6px;background:rgba(0,0,0,0.3);color:rgba(255,255,255,0.9);"></div>
+</details>
+</div>
+</details>
+<div class="button-group">
+<button class="btn btn-Firmware" id="goBackFromYAMLBtn" type="button">Back to Editor</button>
+</div>
+</div>
+</details>
+</div>
+</div>
+</div>
+<script src="js/cc-toolbox-analytics.js"></script>
+<script src="js/cc-toolbox-items-made.js"></script>
+<script src="js/cc-toolbox-public-counter.js"></script>
+<script>
+window.STX_BULK_DECODER_PAGE = '../legacy/bl4-bulk-decoder.html';
+window.STX_DECODER_IFRAME_URL = '../legacy/bl4-bulk-decoder.html';
+</script>
+<script src="data/stx_dataset.js"></script>
+<script src="data/stx_dataset_supplement.js"></script>
+<script src="data/stx_raid2_supplement.js"></script>
+<script src="data/part_display_overrides.js"></script>
+<script src="data/part_ref_meta.js"></script>
+<script src="data/weapon_stats_data.js"></script>
+<script src="data/parts_stats_data.js"></script>
+<script src="data/serials_data.js"></script>
+<script src="vendor/cryptojs-inline.js"></script>
+<script src="vendor/pako-inline.js"></script>
+<script src="vendor/jsyaml-inline.js"></script>
+<script src="data/preset_data.js"></script>
+<script src="data/profile_progression_catalog.js"></script>
+<script src="data/yaml_save_catalog.js"></script>
+<script src="js/cc-preset-data-rebuild.js"></script>
+<script src="js/cc-base85-rebuild.js"></script>
+<script src="js/stx-nicnl-serial-pack.js"></script>
+<script src="js/cc-sav-crypto-rebuild.js?v=80v"></script>
+<script src="js/cc-yaml-save-rebuild.js?v=80g"></script>
+<script src="js/cc-preset-rebuild.js?v=80v"></script>
+<script src="js/cc-stx-decoder-bridge.js?v=77r"></script>
+<script src="js/cc-yaml-extras-rebuild.js"></script>
+<script src="js/cc-missions-rebuild.js"></script>
+<script src="js/cc-profile-progression-tools-rebuild.js?v=80v"></script>
+<script src="js/cc-yaml-drawer-wiring-rebuild.js?v=80v"></script>
+<script src="js/cc-build-stats-rebuild.js?v=77j"></script>
+<script src="js/rebuild-presets-random.js?v=77m"></script>
+<script>
+(function () {
+  function byId(id) { return document.getElementById(id); }
+  var yamlFile = byId('yamlFileInput');
+  if (yamlFile && yamlFile.dataset.stxWired !== '1') {
+    yamlFile.dataset.stxWired = '1';
+    yamlFile.addEventListener('change', function () {
+      var f = yamlFile.files && yamlFile.files[0];
+      if (!f) return;
+      var r = new FileReader();
+      r.onload = function () {
+        if (typeof window.setYamlText === 'function') window.setYamlText(r.result);
+        else {
+          var ta = byId('yamlInput');
+          if (ta) ta.value = r.result;
+        }
+        if (typeof window.scheduleParseYAMLBackpack === 'function') window.scheduleParseYAMLBackpack(50);
+        if (typeof window.scheduleSyncYamlToFields === 'function') window.scheduleSyncYamlToFields(80);
+        else if (typeof window.syncYamlToFields === 'function') window.syncYamlToFields();
+        if (typeof window.__updatePresetButtonsAvailability === 'function') window.__updatePresetButtonsAvailability();
+        if (typeof window.__ccRenderRuntimeStatus === 'function') window.__ccRenderRuntimeStatus();
+      };
+      r.readAsText(f);
+      yamlFile.value = '';
+    });
+  }
+  var savInput = byId('savFileInput');
+  if (savInput && savInput.dataset.stxWired !== '1') {
+    savInput.dataset.stxWired = '1';
+    savInput.addEventListener('change', function (e) {
+      var f = savInput.files && savInput.files[0];
+      if (f && typeof window.handleSaveFileSelect === 'function') {
+        window.handleSaveFileSelect(e);
+        savInput.value = '';
+      }
+    });
+  }
+  function wireBtn(id, fnName) {
+    var b = byId(id);
+    if (!b || b.dataset.stxWired === '1') return;
+    b.dataset.stxWired = '1';
+    b.addEventListener('click', function () {
+      var fn = window[fnName];
+      if (typeof fn === 'function') fn();
+      else alert(fnName + ' not loaded.');
+    });
+  }
+  wireBtn('convertSAVToYAMLBtn', 'convertSAVToYAML');
+  wireBtn('convertYAMLToSAVBtn', 'convertYAMLToSAV');
+  wireBtn('saveYAMLToSAVBtn', 'saveYAMLToSAV');
+  wireBtn('convertYAMLToSAVBtnTop', 'convertYAMLToSAV');
+  wireBtn('saveYAMLToSAVBtnTop', 'saveYAMLToSAV');
+  var back = byId('goBackFromYAMLBtn');
+  if (back) {
+    back.textContent = 'Open full toolbox';
+    back.addEventListener('click', function () { window.location.href = '../index.html'; });
+  }
+  var importBox = byId('importBox');
+  var outCode = byId('outCode');
+  if (importBox && outCode) {
+    function syncImportOut() { outCode.value = importBox.value; }
+    importBox.addEventListener('input', syncImportOut);
+    importBox.addEventListener('change', syncImportOut);
+    syncImportOut();
+  }
+  var cpyImp = byId('stxSaveyamlCopyImportBtn');
+  if (cpyImp && importBox) {
+    cpyImp.addEventListener('click', function () {
+      var t = (importBox.value || '').trim();
+      if (!t) return;
+      try {
+        navigator.clipboard.writeText(t);
+        var prev = cpyImp.textContent;
+        cpyImp.textContent = 'Copied';
+        setTimeout(function () { cpyImp.textContent = prev; }, 1400);
+      } catch (_) {}
+    });
+  }
+  var apYaml = byId('stxSaveyamlAppendToYamlAddBtn');
+  var yamlAdd = byId('yamlAddSerialsInput');
+  if (apYaml && importBox && yamlAdd) {
+    apYaml.addEventListener('click', function () {
+      var t = (importBox.value || '').trim();
+      if (!t) return;
+      var cur = (yamlAdd.value || '').trim();
+      yamlAdd.value = cur ? (cur + '\n' + t) : t;
+    });
+  }
+})();
+</script>
+<script src="./js/stx-i18n.js?v=78s" defer></script>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,24 @@
+Vault Save Studio | Freeware licence
+Copyright © 2026 Squ1ggs. All rights reserved in original Studio material.
+
+You may download, install and use the official application free of charge
+for personal, non-commercial purposes. You may make private backup copies
+and share links to the official release. You may view and fork the public
+documentation on GitHub and share unaltered screenshots with attribution.
+
+No permission is granted to redistribute the application, sell it, publish
+modified builds or reuse proprietary code or branding without prior written
+permission. These restrictions apply only to the extent allowed by law.
+You retain your rights in your own files. This licence does not grant rights
+in any game, platform, trademark or third-party content.
+
+Separate licences govern third-party components and separately licensed
+works, including XSave Bridge and Scooter's Toolbox. Those terms take
+precedence for their respective materials. See THIRD_PARTY_NOTICES.md
+and the accompanying licence files for details.
+
+The application is provided as is, without warranties of any kind to the
+extent permitted by law. Keep independent backups before editing saves.
+To the extent permitted by law, the author disclaims liability for loss
+of data or other damage arising from use of the application. Nothing here
+limits rights or liabilities that cannot legally be excluded.

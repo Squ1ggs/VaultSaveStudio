@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <title>Vault Save Studio</title>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32" />
+  <link rel="icon" type="image/png" href="/icon.png" sizes="512x512" />
+  <link rel="stylesheet" href="/css/studio.css" />
+  <link rel="stylesheet" href="/css/polish.css" />
+</head>
+<body>
+  <dialog id="licences" aria-labelledby="licTitle">
+    <form method="dialog"><h2 id="licTitle">Credits and licences</h2><button class="btn cyan">Close</button></form>
+    <select class="input" id="licList" aria-label="Component"></select>
+    <pre tabindex="0" id="licText"></pre>
+  </dialog>
+  <div class="atmosphere" aria-hidden="true"></div>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-mark" src="/icon.png" alt="" width="42" height="42" />
+        <div>
+          <h1>Vault Save Studio</h1>
+          <p class="brand-sub">Open · Edit · Review · Install</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <span id="workBadge" class="badge badge-idle">Nothing open</span>
+        <label class="soft-edit-label" for="softEditMode" title="All edits allows everything. Everyday blocks the biggest changes, such as maximum money. Vanilla also blocks mass gear changes and adding item codes.">
+          <span class="muted tiny">Edit limits</span>
+          <select id="softEditMode" class="input soft-edit-select" aria-label="Edit limits">
+            <option value="sandbox">All edits</option>
+            <option value="qol">Everyday</option>
+            <option value="legit">Vanilla</option>
+          </select>
+        </label>
+        <button type="button" class="btn ghost" id="btnTopUndo" disabled title="Undo the last working-copy change">Undo</button>
+        <button type="button" class="btn ghost" id="btnTopRedo" disabled title="Redo the last undone change">Redo</button>
+        <button type="button" class="btn ghost" id="btnReview" title="Undo history, Backup Vault, recipes, Party Sync, Timeline">Review</button>
+        <button type="button" class="btn ghost" id="btnHelp" title="Open the Studio steps for local saves, Xbox cloud, items, and Install">Help</button>
+        <button type="button" class="btn cyan" id="btnOpen" title="Open this save for editing. Your live file stays untouched until Install.">Open to edit</button>
+        <button type="button" class="btn pink" id="btnInstall" title="Write your edits to the live save (Studio backs it up first)">Install</button>
+      </div>
+    </header>
+
+    <nav class="quick-actions" aria-label="Save shortcuts">
+      <button id="btnXbox" title="Download Xbox cloud saves, edit a local copy, then upload separately"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18a5 5 0 1 1 .6-10 6.5 6.5 0 0 1 12.5 2A4 4 0 0 1 19 18Z"/></svg>Xbox Cloud Saves</button>
+      <span id="xboxBlockedNote" class="xbox-blocked-note hidden" hidden>Xbox cloud is not available for Borderlands 4 yet.</span>
+      <button id="btnOpenFile" title="Open one save file from this PC">Browse save</button>
+      <button id="btnAddSave" title="Add a local save, PlayStation package or Xbox download">Add save…</button>
+      <span class="quick-divider"></span>
+      <button data-edit="character" title="Open the selected character and edit level, cash, and progression">Character</button>
+      <button data-edit="gear" title="Open the selected character Items tab to inspect gear or Add gear from the catalog">Items</button>
+      <button data-edit="profile" id="quickProfile" title="Open the account profile for rank, keys, and shared settings">Badass Rank &amp; Profile</button>
+      <button id="quickHybrid" hidden title="Make a hybrid copy of a character on this PC. To send it to Xbox, use Xbox Cloud Saves.">Make hybrid copy</button>
+    </nav>
+    <div id="cloudHost" class="cloud-host" aria-live="polite"></div>
+    <div id="safetyHost" class="safety-host" aria-live="polite"></div>
+
+    <main class="layout shell-layout">
+      <aside class="rail panel">
+        <div class="panel-label">Games</div>
+        <div id="gameRail" class="game-rail"></div>
+        <div class="rail-foot">
+          <button type="button" class="btn ghost block" id="btnScan" title="Find this game's usual save folder on this PC">Scan defaults</button>
+          <button type="button" class="btn ghost block" id="btnFolder" title="Pick a save folder yourself">Choose folder</button>
+          <p id="folderPath" class="muted tiny path-clip">No folder</p>
+        </div>
+      </aside>
+
+      <section class="library panel" id="libraryDrawer">
+        <div class="panel-head">
+          <div class="library-head-row">
+            <div>
+              <div class="panel-label">Save Library</div>
+              <div id="libCount" class="muted tiny"></div>
+            </div>
+            <button type="button" class="btn ghost" id="btnToggleLibrary" aria-pressed="true" title="Hide the Save Library">Hide</button>
+          </div>
+          <input id="libSearch" aria-label="Search saves (Ctrl+F)" title="Search by name, type or path (Ctrl+F)" class="input" type="search" placeholder="Search saves…" />
+          <select class="input" id="libKind" aria-label="Filter save type">
+            <option value="">All saves</option><option value="character">Characters</option><option value="profile">Profiles &amp; ranks</option>
+          </select>
+        </div>
+        <div id="libCards" class="card-list"></div>
+      </section>
+
+      <section class="editor panel workspace-shell" id="workspaceHost"></section>
+    </main>
+
+    <footer class="statusline">
+      <span id="statusText" role="status">Ready</span>
+      <span id="versionText" class="muted"></span>
+    </footer>
+  </div>
+
+  <dialog id="saveSources" aria-labelledby="sourceTitle">
+    <form method="dialog"><h2 id="sourceTitle">Add a save</h2><button class="btn ghost">Close</button></form>
+    <p class="muted" id="sourceNote"></p>
+    <div class="source-list">
+      <button data-source="file"><strong>Character, profile or Xbox 360 save</strong><span>Browse a supported file. Select Open to edit to create a working copy.</span></button>
+      <button data-source="new"><strong>New character</strong><span>Choose a class and name. Save a level-one character in an unused local slot.</span></button>
+      <button data-source="library"><strong>Save folder</strong><span>Use a local folder as this game’s Save Library.</span></button>
+      <button data-source="psfile"><strong>PlayStation file or ZIP</strong><span>Open a supported PS3 package or decrypted PS4 save. Sealed PS4 packages stay closed.</span></button>
+      <button data-source="psfolder"><strong>PS3 package folder</strong><span>Choose the folder containing PARAM.SFO and PARAM.PFD. Install produces a separate package.</span></button>
+      <button data-source="xbox"><strong>Xbox Cloud Saves</strong><span>Open a local download or connect to download. Upload requires a separate review.</span></button>
+      <button data-source="duplicate"><strong>Duplicate current character</strong><span>Export to an unused local slot. Keep the original.</span></button>
+    </div>
+    <p class="muted tiny" id="platformLimits"></p>
+  </dialog>
+  <!-- Shared Modal Prompt / Confirm -->
+  <dialog id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <h2 id="modalTitle">Prompt</h2>
+      <p id="modalBody" class="muted"></p>
+      <textarea class="input area" id="modalInput" rows="4"></textarea>
+      <select class="input hidden" id="modalSelect" aria-label="Choose option"></select>
+      <div class="modal-actions">
+        <button type="button" class="btn ghost" id="showLicences" hidden>Credits and licences</button>
+        <button type="button" class="btn ghost" id="modalCancel">Cancel</button>
+        <button type="button" class="btn cyan" id="modalOk">OK</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Shared Review / Undo / Export Dialog -->
+  <dialog id="reviewDrawer" class="parts-dialog review-dialog" aria-label="Review and Undo"></dialog>
+
+  <!-- Shared Item / Part Builder Dialog -->
+  <dialog id="partsDialog" class="parts-dialog" aria-labelledby="partsTitle">
+    <form id="partsForm">
+      <header class="parts-header">
+        <div><p id="partsGame" class="muted tiny"></p><h2 id="partsTitle">Edit item</h2></div>
+        <button id="partsClose" type="button" class="btn ghost" aria-label="Close item editor">Close</button>
+      </header>
+      <div class="parts-scroll">
+        <p id="partsHelp" class="lede"></p>
+        <div id="partsFields" class="form-grid"></div>
+        <div id="guidedParts"></div>
+        <div id="partsGroups"></div>
+      </div>
+      <aside id="bl1GearPreview" class="gear-preview hidden" aria-labelledby="bl1GearPreviewTitle">
+        <h3 id="bl1GearPreviewTitle">Live Stat Card</h3>
+        <p id="bl1GearPreviewStatus" class="muted tiny" role="status"></p>
+        <div id="bl1GearPreviewCard"></div>
+      </aside>
+      <footer class="parts-footer">
+        <span id="partsError" role="alert"></span>
+        <button id="partsCreate" type="submit" class="btn ghost">Save as new item</button>
+        <button id="partsApply" type="submit" class="btn cyan">Apply item changes</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Shared Offline Item Catalog Browser Dialog -->
+  <dialog id="gearLibrary" class="parts-dialog" aria-labelledby="gearLibraryTitle">
+    <form id="gearForm">
+      <header class="parts-header">
+        <div><p class="muted tiny" id="gearLibrarySource"></p><h2 id="gearLibraryTitle">Item catalog</h2></div>
+        <button id="gearClose" type="button" class="btn ghost" title="Close the item catalog">Close</button>
+      </header>
+      <div class="parts-scroll">
+        <p id="gearDest" class="muted tiny">Adds to Backpack. Install when ready.</p>
+        <input id="gearSearch" class="input" type="search" aria-label="Search gear" placeholder="Search by gear name…" />
+        <div class="gear-filters">
+          <select id="gearType" class="input" aria-label="Filter by type"><option value="">All types</option></select>
+          <button type="button" id="gearReset" class="btn ghost" title="Clear the search, type and rarity filters. Keep selected items.">Reset filters</button>
+          <select id="gearRarity" class="input" aria-label="Filter by rarity"><option value="">All rarities</option></select>
+        </div>
+        <label class="hidden" id="gearLevelField">Import at level (optional)
+          <input id="gearLevel" class="input" type="number" min="1" max="90" placeholder="Keep catalog level" />
+        </label>
+        <div class="gear-navigation">
+          <span id="gearCount" class="muted tiny"></span>
+          <button type="button" id="gearPrev" class="btn ghost" title="Show the previous catalog page">Previous</button>
+          <button type="button" id="gearNext" class="btn ghost" title="Show the next catalog page">Next</button>
+        </div>
+        <div id="gearResults" class="gear-results"></div>
+      </div>
+      <footer class="parts-footer">
+        <span id="gearStatus" role="status"></span>
+        <button id="gearAdd" type="submit" class="btn cyan" disabled title="Add the selected catalog items to this save">Add selected gear</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Core & Campaign Modules -->
+  <script src="/js/core/studio-api.js"></script>
+  <script src="/js/bl1-campaign.js"></script>
+  <script src="/js/gear-art.js"></script>
+  <script src="/js/bl1-gear-preview.js"></script>
+  <script src="/js/willow-gear-preview.js"></script>
+  <script src="/js/gear-shapes.js"></script>
+  <script src="/js/willow-campaign.js"></script>
+  <!-- Shared UI Primitives -->
+  <script src="/js/ui/item-card.js"></script>
+  <script src="/js/ui/bl4-decode-tools.js"></script>
+  <script src="/js/ui/weapon-fit.js"></script>
+  <script src="/js/sqbt/client.js"></script>
+  <script src="/js/ui/advanced.js"></script>
+  <script src="/js/ui/gear-workbench.js"></script>
+  <script src="/js/ui/vault-shelf.js"></script>
+  <script src="/js/ui/provenance-guard.js"></script>
+  <script src="/js/ui/world-atlas.js"></script>
+  <script src="/js/ui/convert-wizard.js"></script>
+  <script src="/js/ui/fusion-panel.js"></script>
+  <script src="/js/ui/hybrid-builder.js"></script>
+  <script src="/js/ui/xp-runs.js"></script>
+  <script src="/js/ui/studio-workflows.js"></script>
+  <script src="/js/ui/starter-library.js"></script>
+  <script src="/js/ui/visage-panel.js"></script>
+  <script src="/js/ui/platform-playbooks.js"></script>
+  <script src="/js/ui/code-companion.js"></script>
+  <script src="/js/ui/profile-cards.js"></script>
+  <script src="/js/ui/safety-strip.js"></script>
+  <script src="/js/ui/review-drawer.js"></script>
+  <!-- Dedicated Per-Game Workspaces -->
+  <script src="/js/workspaces/bl1.js"></script>
+  <script src="/js/workspaces/bl2.js"></script>
+  <script src="/js/workspaces/aodk.js"></script>
+  <script src="/js/workspaces/tps.js"></script>
+  <script src="/js/workspaces/bl3.js"></script>
+  <script src="/js/workspaces/ttwl.js"></script>
+  <script src="/js/workspaces/bl4.js"></script>
+  <!-- Studio Shell Boot -->
+  <script src="/js/core/xbox.js"></script>
+  <script src="/js/core/shell.js"></script>
+  <script src="/js/ui/ui-polish.js"></script>
+  <script src="/js/ui/help-tips.js"></script>
+</body>
+</html>
+

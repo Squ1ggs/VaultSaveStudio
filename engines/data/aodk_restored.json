@@ -1,0 +1,46 @@
+{
+  "source": "Installed Pawpaw Startup asset libraries and unique part lists",
+  "unavailable": [],
+  "items": [
+    {
+      "name": "Creeper",
+      "gear": "Creeper",
+      "type": "Tediore Pistol",
+      "level": 35,
+      "code": "BL2(hwAAAABtHACDpwVADjEaycNghdETYwHG/38JGBsw/v/TxPj/nxTj)",
+      "rarity": "Rare",
+      "manufacturer": "Tediore",
+      "note": "Built from installed Assault on Dragon Keep asset IDs and part lists."
+    },
+    {
+      "name": "Cluster Fun",
+      "gear": "Cluster Fun",
+      "type": "Bandit Launcher",
+      "level": 35,
+      "code": "BL2(hwAAAAD9QQBDp4M/AjEaAaAAQ6GLIgCFGgoJFBwo/v/fovj/H4zi)",
+      "rarity": "Rare",
+      "manufacturer": "Bandit",
+      "note": "Built from installed Assault on Dragon Keep asset IDs and part lists."
+    },
+    {
+      "name": "Bigg Thumppr",
+      "gear": "Bigg Thumppr",
+      "type": "Shield Roid 05 Legendary",
+      "level": 35,
+      "code": "BL2(BwAAAACfNQAjEXigIxCjUWpEVsRoBG7E/////////39mxP9/b8Q=)",
+      "rarity": "Legendary",
+      "manufacturer": "Bandit",
+      "note": "Built from installed Assault on Dragon Keep asset IDs and part lists."
+    },
+    {
+      "name": "Stray Kite",
+      "gear": "Stray Kite",
+      "type": "Shield Spike Stray Kite",
+      "level": 35,
+      "code": "BL2(BwAAAAA+KgAmEaKhAxGjkQGEBMQHBHDE/////////39YxP9/cMQ=)",
+      "rarity": "Legendary",
+      "manufacturer": "Maliwan",
+      "note": "Built from installed Assault on Dragon Keep asset IDs and part lists."
+    }
+  ]
+}

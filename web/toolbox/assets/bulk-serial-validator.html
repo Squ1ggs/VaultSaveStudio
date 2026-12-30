@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<script src="./js/cc-browser-compat.js"></script>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="dark" name="color-scheme">
+<meta content="https://scooterstoolbox.com/track.php" name="stx-analytics-endpoint"/>
+<meta content="https://scooterstoolbox.com/counter_v2.php" name="stx-counter-url"/>
+<meta content="https://scooterstoolbox.com/items-bump.php" name="stx-items-bump-url"/>
+<meta content="Kh5diS5ddIEi//uGVWFeyKlkOpFcFGLedyg0OZwcfTo=" name="stx-analytics-track-key"/>
+<meta content="wdA7kGwfbKBd5XFKH0dlsCxUwUmNW/UIt6sT5jptc1s=" name="stx-counter-key"/>
+<meta content="u0M3YoF4teWu6dpnne8kirI/bE9sVuWSNT1noWS45bY=" name="stx-items-bump-key"/>
+<title>Bulk serial validator — Scooter's Toolbox</title>
+<meta content="index,follow" name="robots"/>
+<link href="https://scooterstoolbox.com/assets/bulk-serial-validator.html" rel="canonical"/>
+<link href="./favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="./favicon.ico" rel="icon" sizes="any" type="image/x-icon"/>
+<link href="./favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="./favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="./apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="./css/cc-build-stats-panel.css" rel="stylesheet"/>
+<link href="./css/stx-section-borders.css" rel="stylesheet"/>
+<style>
+:root {
+  color-scheme: dark;
+  --bg-base: #060a12;
+  --bg-panel: rgba(5, 12, 24, 0.75);
+  --bg-panel-border: rgba(255, 255, 255, 0.08);
+  --accent-cyan: #00f3ff;
+  --accent-cyan-dim: rgba(0, 243, 255, 0.7);
+  --accent-blue: #008cff;
+  --accent-pink: #ff00c8;
+  --accent-pink-dim: rgba(255, 0, 200, 0.7);
+  --text-primary: rgba(255, 255, 255, 0.92);
+  --text-secondary: rgba(255, 255, 255, 0.72);
+  --text-muted: rgba(255, 255, 255, 0.6);
+  --radius-panel: 10px;
+  --radius-btn: 8px;
+  --radius-pill: 999px;
+  --glow-mix: 0 0 16px rgba(0, 243, 255, 0.25), 0 0 12px rgba(255, 0, 200, 0.2);
+  --shadow-depth: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --transition-fast: 120ms ease;
+  --line-soft: rgba(0, 243, 255, 0.12);
+  --ok: #6ee7a8;
+  --warn: #f5d07a;
+  --bad: #ff8a8a;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --transition-fast: 0ms; }
+  .btn:hover { transform: none; }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  font: 13px/1.45 system-ui, Segoe UI, Roboto, sans-serif;
+  color: var(--text-primary);
+  color-scheme: dark;
+}
+.editor-page {
+  position: relative;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 120% 80% at 70% 10%, rgba(0, 100, 200, 0.2) 0%, transparent 50%),
+    radial-gradient(ellipse 80% 60% at 20% 90%, rgba(255, 0, 200, 0.12) 0%, transparent 45%),
+    radial-gradient(ellipse 60% 80% at 90% 50%, rgba(0, 243, 255, 0.08) 0%, transparent 40%),
+    linear-gradient(165deg, #050a14 0%, #080d18 35%, #060a12 100%);
+}
+.app-shell {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 16px 16px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.header-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  background: linear-gradient(135deg, rgba(0, 243, 255, 0.06) 0%, rgba(255, 0, 200, 0.04) 100%);
+  border: 1px solid rgba(0, 243, 255, 0.2);
+  border-radius: var(--radius-panel);
+  box-shadow: var(--shadow-depth), 0 0 20px rgba(255, 0, 200, 0.08);
+}
+.header-icon {
+  flex-shrink: 0;
+  display: block;
+  width: 48px;
+  height: 48px;
+  filter: drop-shadow(0 0 12px rgba(0, 243, 255, 0.4)) drop-shadow(0 0 8px rgba(255, 0, 200, 0.25));
+}
+.header-main { flex: 1; min-width: 200px; }
+.header-title {
+  margin: 0 0 6px;
+  font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--accent-cyan);
+  text-shadow: 0 0 12px rgba(0, 243, 255, 0.35), 0 0 8px rgba(255, 0, 200, 0.2);
+}
+.header-bar p {
+  margin: 0;
+  max-width: 900px;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+}
+a { color: var(--accent-cyan-dim); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.layout {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr 300px;
+}
+@media (max-width: 1020px) { .layout { grid-template-columns: 1fr; } }
+.panel {
+  background: var(--bg-panel);
+  border: 1px solid rgba(0, 243, 255, 0.15);
+  border-radius: var(--radius-panel);
+  box-shadow: var(--shadow-depth), 0 0 20px rgba(255, 0, 200, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  padding: 12px 14px;
+}
+.panel__title {
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--accent-cyan);
+  text-shadow: 0 0 8px rgba(0, 243, 255, 0.3), 0 0 4px rgba(255, 0, 200, 0.2);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid rgba(255, 0, 200, 0.15);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  min-height: 34px;
+  border-radius: var(--radius-btn);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast), transform var(--transition-fast);
+}
+.btn:hover {
+  background: linear-gradient(135deg, rgba(0, 243, 255, 0.12) 0%, rgba(255, 0, 200, 0.08) 100%);
+  border-color: rgba(255, 0, 200, 0.4);
+  box-shadow: var(--glow-mix);
+  transform: translateY(-1px);
+}
+.btn:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 2px; }
+.btn--brand {
+  border-color: rgba(255, 0, 200, 0.5);
+  background: linear-gradient(135deg, rgba(0, 243, 255, 0.25) 0%, rgba(0, 140, 255, 0.15) 50%, rgba(255, 0, 200, 0.2) 100%);
+  color: #fff;
+}
+.btn--brand:hover {
+  border-color: var(--accent-pink-dim);
+  box-shadow: 0 0 18px rgba(0, 243, 255, 0.4), 0 0 14px rgba(255, 0, 200, 0.3);
+}
+.btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+.dropzone {
+  border: 1px dashed rgba(0, 243, 255, 0.28);
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 12px;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.2);
+}
+.dropzone strong { color: var(--text-primary); }
+textarea#bv-input {
+  width: 100%;
+  min-height: 200px;
+  resize: vertical;
+  font: 12px/1.4 ui-monospace, Consolas, monospace;
+  padding: 12px;
+  border-radius: var(--radius-btn);
+  border: 1px solid var(--line-soft);
+  background: rgba(4, 8, 16, 0.85);
+  color: var(--text-primary);
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+label { font-size: 0.85rem; color: var(--text-muted); }
+select, input[type="number"], input[type="file"] {
+  font: inherit;
+  padding: 6px 10px;
+  border-radius: var(--radius-btn);
+  border: 1px solid var(--line-soft);
+  background: rgba(4, 8, 16, 0.85);
+  color: var(--text-primary);
+}
+.bv-status { min-height: 22px; font-size: 0.88rem; margin-top: 10px; color: var(--text-muted); flex: 1; min-width: 0; }
+.bv-status.ok { color: var(--ok); }
+.bv-status.warn { color: var(--warn); }
+.bv-status.bad { color: var(--bad); }
+.bv-inv-tag-badge {
+  font-size: 0.75rem;
+  color: var(--accent-cyan-dim);
+  flex-shrink: 0;
+}
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+@media (max-width: 1100px) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .kpis { grid-template-columns: repeat(2, 1fr); } }
+.kpi {
+  background: rgba(4, 8, 16, 0.65);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-btn);
+  padding: 10px 12px;
+}
+.kpi span { display: block; font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+.kpi strong { font-size: 1.25rem; font-weight: 700; color: var(--text-primary); }
+.table-wrap {
+  overflow: auto;
+  max-height: min(72vh, 900px);
+  border: 1px solid rgba(0, 243, 255, 0.12);
+  border-radius: var(--radius-panel);
+  background: rgba(0, 0, 0, 0.15);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+th, td { padding: 10px 8px; border-bottom: 1px solid rgba(0, 243, 255, 0.08); text-align: left; vertical-align: top; }
+th {
+  position: sticky;
+  top: 0;
+  background: rgba(8, 12, 22, 0.97);
+  z-index: 1;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+tr:hover td { background: rgba(0, 243, 255, 0.04); }
+code { font-family: ui-monospace, Consolas, monospace; font-size: 0.78rem; word-break: break-all; color: var(--accent-cyan-dim); }
+.tag { font-size: 0.72rem; padding: 2px 8px; border-radius: var(--radius-pill); font-weight: 700; }
+.tag.ok { background: rgba(110, 231, 168, 0.15); color: var(--ok); }
+.tag.bad { background: rgba(255, 138, 138, 0.15); color: var(--bad); }
+.bv-firmware { margin-top: 4px; font-weight: 650; }
+.bv-more { margin-top: 6px; }
+.bv-more summary { cursor: pointer; color: var(--accent-cyan-dim); }
+.legit-ok { color: var(--ok); font-weight: 600; }
+.legit-warn, .legit-nomap, .legit-idle { color: var(--warn); }
+.legit-nomanifest { color: var(--warn); }
+.legit-err, .legit-decode { color: var(--bad); }
+.bv-badtoken { color: var(--bad); font-weight: 800; }
+.bv-reason-bad { color: var(--bad); font-weight: 800; }
+.mono { font-family: ui-monospace, Consolas, monospace; }
+.small { font-size: 0.78rem; color: var(--text-secondary); }
+.muted { color: var(--text-muted); }
+aside ul { margin: 0; padding-left: 18px; color: var(--text-secondary); font-size: 0.88rem; }
+aside li { margin-bottom: 6px; }
+.bv-back-link { white-space: nowrap; align-self: center; }
+.bv-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex: 1;
+  min-width: min(100%, 220px);
+}
+.stx-counter-menu[open] { z-index: 10040; }
+.stx-counter-menu__panel {
+  min-width: min(288px, 92vw);
+  max-width: min(320px, 94vw);
+  padding: 12px 14px;
+  gap: 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+.stx-counter-menu__panel h4 {
+  margin: 0 0 8px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-cyan);
+}
+.stx-counter-menu__panel .stx-counter-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin: 5px 0;
+}
+.stx-counter-menu__panel .stx-counter-val {
+  font-weight: 700;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 10px rgba(0, 243, 255, 0.2);
+}
+.stx-counter-menu__panel .stx-counter-note {
+  margin: 10px 0 0;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+.stx-counter-menu__panel .stx-counter-note code {
+  font-size: 0.85em;
+  color: var(--accent-cyan-dim);
+}
+.stx-counter-menu__panel hr.stx-counter-hr {
+  border: none;
+  border-top: 1px solid rgba(0, 243, 255, 0.16);
+  margin: 12px 0;
+}
+.support-menu {
+  position: relative;
+  display: inline-block;
+}
+.support-menu > summary {
+  list-style: none;
+  cursor: pointer;
+}
+.support-menu > summary::-webkit-details-marker { display: none; }
+.support-menu.instructions-menu[open] {
+  z-index: 10050;
+}
+.support-menu__panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 240px;
+  z-index: 90;
+  display: grid;
+  gap: 6px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 243, 255, 0.28);
+  background: linear-gradient(145deg, rgba(5,12,24,0.94) 0%, rgba(10,8,22,0.9) 100%);
+  box-shadow: var(--shadow-depth), 0 0 18px rgba(0, 243, 255, 0.14);
+}
+.support-menu__link {
+  display: block;
+  padding: 7px 9px;
+  border-radius: 8px;
+  color: var(--text-primary);
+  text-decoration: none;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.02);
+  font-size: 0.86rem;
+}
+.support-menu__link:hover {
+  text-decoration: none;
+  border-color: rgba(0,243,255,0.35);
+}
+.instructions-menu__panel {
+  min-width: min(920px, 92vw);
+  max-width: min(920px, 94vw);
+  max-height: min(85vh, calc(100dvh - 88px));
+  overflow-x: hidden;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+.instructions-menu__text {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+  font: 12px/1.45 ui-monospace, Consolas, monospace;
+  color: var(--text-secondary);
+}
+.instructions-menu__embed {
+  width: 100%;
+  min-height: 280px;
+  height: min(70vh, 640px);
+  border: 0;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+.instructions-menu__hint {
+  margin: 8px 0 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+.stx-site-stats-hidden { display: none !important; }
+.bv-result-headline { font-size:1.18rem; font-weight:700; line-height:1.5; margin:4px 0 16px; }
+button.kpi { text-align:left; cursor:pointer; font:inherit; color:var(--text-primary); display:flex; flex-direction:column; gap:8px; min-width:0; padding:16px; }
+button.kpi strong { font-size:2.2rem; line-height:1; }
+button.kpi span { font-size:.85rem; text-transform:none; letter-spacing:0; color:var(--text-primary); font-weight:700; }
+button.kpi small { font-size:.74rem; color:var(--text-muted); line-height:1.5; }
+button.kpi[aria-pressed="true"], button.kpi:focus-visible { outline:2px solid var(--accent-cyan-dim); outline-offset:2px; }
+button.kpi:hover { background:rgba(0,243,255,.08); }
+.kpi--bad strong { color:var(--bad); } .kpi--ok strong { color:var(--ok); } .kpi--warn strong { color:var(--warn); }
+.bv-failure-groups { margin-top:18px; padding:14px; border:1px solid var(--line-soft); border-radius:8px; }
+.bv-failure-groups summary { cursor:pointer; font-weight:700; }
+.bv-failure-groups li { margin:8px 0; }
+.bv-source-note { margin:5px 0; font-size:.74rem; color:var(--text-muted); }
+.kpis--primary { grid-template-columns:repeat(3,minmax(0,1fr)); margin-bottom:12px; }
+.kpis--secondary { grid-template-columns:repeat(5,minmax(0,1fr)); }
+.kpis--secondary button.kpi strong { font-size:1.6rem; }
+.kpi--npc strong { color:#c9a9ff; }
+[hidden] { display:none !important; }
+@media(max-width:700px) { .kpis--secondary { grid-template-columns:repeat(2,minmax(0,1fr)); } button.kpi { padding:12px; } }
+.bv-item-name { display:block; font-size:.9rem; line-height:1.4; }
+.bv-item-meta { margin-top:5px; font-size:.74rem; color:var(--text-muted); line-height:1.5; }
+/* A compact starting point, with the full report available on demand. */
+[hidden] { display:none !important; }
+.app-shell { max-width:1120px; }
+.layout { grid-template-columns:minmax(0,1fr); gap:12px; }
+.panel { padding:18px; }
+.panel--bv-input .dropzone { padding:10px; }
+textarea#bv-input { min-height:145px; margin:6px 0 12px; font-size:13px; }
+.bv-input-label { display:block; color:var(--text-primary); font-weight:600; margin-top:12px; }
+.bv-options { border-top:1px solid var(--line-soft); margin:10px 0; padding-top:10px; }
+.bv-options > summary, .bv-help > summary { cursor:pointer; color:var(--text-secondary); font-size:13px; font-weight:600; }
+.bv-options[open] > summary, .bv-help[open] > summary { margin-bottom:12px; }
+.bv-help ul { padding-top:4px; }
+.panel--bv-aside { padding:13px 18px; }
+.kpis--primary .kpi { text-align:left; padding:14px 18px; }
+.kpis--primary .kpi strong { font-size:28px; }
+.table-wrap td { padding:0; }
+.table-wrap td.muted { padding:22px; }
+.bv-result-card { padding:20px; border-left:3px solid var(--line-soft); }
+tr[data-class="ok"] .bv-result-card { border-left-color:var(--ok); }
+tr[data-class="err"] .bv-result-card, tr[data-class="decode"] .bv-result-card { border-left-color:var(--bad); }
+tr[data-usually-unobtainable="true"] .bv-result-card { border-left-color:var(--warn); }
+tr[data-usually-unobtainable="true"] .bv-verdict { color:var(--warn); }
+tr[data-class="warn"] .bv-result-card, tr[data-class="nomap"] .bv-result-card, tr[data-class="order"] .bv-result-card { border-left-color:var(--warn); }
+tr[data-class="order"] .bv-verdict { color:var(--warn); }
+.bv-result-heading { display:flex; justify-content:space-between; gap:16px; align-items:flex-start; }
+.bv-result-heading h2 { margin:0; font-size:17px; line-height:1.35; }
+.bv-verdict { border:1px solid currentColor; border-radius:6px; padding:5px 9px; font-size:12px; white-space:nowrap; }
+.bv-reason { margin:12px 0; color:var(--text-primary); font-size:14px; line-height:1.55; overflow-wrap:anywhere; }
+.bv-serial-line { display:flex; gap:12px; align-items:center; justify-content:space-between; }
+.bv-serial-line code { color:var(--text-muted); overflow-wrap:anywhere; }
+.bv-serial-line code { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden; }
+.bv-copy { padding:5px 10px; min-height:30px; flex-shrink:0; }
+.bv-item-details { margin-top:14px; border-top:1px solid var(--line-soft); padding-top:12px; }
+.bv-item-details > summary { cursor:pointer; color:var(--accent-cyan-dim); font-weight:600; }
+.bv-detail-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; padding-top:10px; }
+.bv-detail-grid h3 { font-size:13px; color:var(--text-primary); margin:12px 0 6px; }
+.bv-parts-list { margin:8px 0; padding:0; list-style:none; }
+.bv-parts-list li { display:grid; grid-template-columns:110px 1fr auto; gap:10px; padding:8px 0; border-bottom:1px solid var(--line-soft); align-items:baseline; }
+.bv-parts-list li > span { color:var(--text-muted); font-size:12px; }
+.bv-parts-list strong { font-weight:500; overflow-wrap:anywhere; }
+.bv-readable { display:block; padding:10px; margin-bottom:8px; border:1px solid var(--line-soft); border-radius:6px; }
+.bv-check-log { padding-left:18px; overflow-wrap:anywhere; }
+.bv-check-log li { margin:7px 0; color:var(--text-secondary); }
+.bv-rule-explanations { margin-top:12px; padding:12px; border:1px solid rgba(255,138,138,.25); border-radius:6px; }
+.bv-rule-explanations h3 { margin:0 0 6px; font-size:13px; }
+.bv-rule-explanations ul { padding-left:18px; margin:0; }
+.bv-rule-explanations li { margin:6px 0; overflow-wrap:anywhere; }
+@media(max-width:650px) {
+  .table-wrap { max-height:none; overflow:visible; }
+  .app-shell { padding:10px; }
+  .panel { padding:14px; }
+  .bv-result-card { padding:14px; }
+  .bv-result-heading { flex-direction:column; gap:9px; }
+  .bv-verdict { white-space:normal; }
+  .bv-detail-grid { grid-template-columns:minmax(0,1fr); gap:4px; }
+  .bv-parts-list li { grid-template-columns:90px 1fr; gap:6px; }
+  .bv-parts-list li code { grid-column:2; }
+  .kpis--primary .kpi { padding:10px; }
+  .kpis--primary .kpi span { font-size:11px; letter-spacing:0; }
+}
+</style>
+</meta></meta></head>
+<body class="editor-page">
+<div class="app-shell">
+<header class="header-bar">
+<img alt="" aria-hidden="true" class="header-icon" height="48" src="./favicon.ico" width="48"/>
+<div class="header-main">
+<h1 class="header-title">Bulk serial validator</h1>
+<p>Check your items for modded parts and impossible rolls. Paste serial codes, YAML, JSON, or decoded item codes, then select <strong>Validate all</strong>.</p>
+</div>
+<div class="bv-header-actions">
+<div id="stxUiLangHost" aria-label="Display language"></div>
+<a class='btn btn--brand bv-back-link' href='../index.html'>Scooter's Toolbox</a>
+<a class='btn btn--brand bv-back-link' href='./stx-save-yaml-full.html'>Save / YAML</a>
+<details class="support-menu stx-counter-menu stx-site-stats-hidden" data-stx-stats-dev="1" id="stxPublicCounterMenu">
+<summary class="btn btn--brand" title="Site visits &amp; craft tallies">📊 Stats</summary>
+<div aria-label="Toolbox stats" class="support-menu__panel stx-counter-menu__panel" role="region">
+<h4>Site (server)</h4>
+<div class="stx-counter-row"><span>Page views</span><span class="stx-counter-val" id="stx-counter-server-total">—</span></div>
+<div class="stx-counter-row"><span>Unique visitors</span><span class="stx-counter-val" id="stx-counter-server-unique">—</span></div>
+<div class="stx-counter-row"><span>Items crafted (world)</span><span class="stx-counter-val" id="stx-counter-server-items">—</span></div>
+<p class="stx-counter-note" id="stx-counter-server-hint" style="display:none;">Stats unavailable.</p>
+<hr class="stx-counter-hr"/>
+<h4>Your browser</h4>
+<div class="stx-counter-row"><span>Items crafted (local)</span><span class="stx-counter-val" id="stx-counter-local-total">0</span></div>
+<p class="stx-counter-note" id="stx-counter-local-breakdown">Simple 0 · Guided 0 · Legit 0</p>
+</div>
+</details>
+<details class="support-menu instructions-menu" id="stxInstructionsMenuBv">
+<summary class="btn btn--brand" title="Expand to read SCOOTERS_TOOLBOX_USER_GUIDE.txt">Scooter's Toolbox User Guide</summary>
+<div aria-label="Scooter's Toolbox user guide" class="support-menu__panel instructions-menu__panel" role="region">
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+<button class="btn btn--brand active" id="stxInstructionsExpandedBtnBv" style="padding:6px 10px;" type="button">Expanded</button>
+<button class="btn btn--brand" id="stxInstructionsSimpleBtnBv" style="padding:6px 10px;" type="button">Simple</button>
+</div>
+<pre class="instructions-menu__text" id="stxInstructionsTextBv">Loading instructions...</pre>
+<iframe class="instructions-menu__embed" id="stxInstructionsFrameBv" style="display:none;width:100%;min-height:420px;border:1px solid #2a2f3a;border-radius:8px;background:#0b1020;" title="Scooter's Toolbox instructions"></iframe>
+</div>
+</details>
+<details class="support-menu">
+<summary class="btn btn--brand" title="Support the project - I wouldn’t be here without you. Every bit of support helps me keep creating, and I appreciate it more than words can say!">🫶 Support / Donate</summary>
+<div aria-label="Support links" class="support-menu__panel" role="menu">
+<a class="support-menu__link" href="https://ko-fi.com/rdpsqu1ggs" rel="noopener noreferrer" role="menuitem" target="_blank">Ko-fi</a>
+<a class="support-menu__link" href="https://buymeacoffee.com/scooterstoolbox" rel="noopener noreferrer" role="menuitem" target="_blank">Buy Me a Coffee</a>
+<a class="support-menu__link" href="https://paypal.me/ScootersToolbox" rel="noopener noreferrer" role="menuitem" target="_blank">PayPal.me</a>
+</div>
+</details>
+</div>
+</header>
+<script>
+(function () {
+  var menu = document.getElementById('stxInstructionsMenuBv');
+  var out = document.getElementById('stxInstructionsTextBv');
+  var frame = document.getElementById('stxInstructionsFrameBv');
+  var expandedBtn = document.getElementById('stxInstructionsExpandedBtnBv');
+  var simpleBtn = document.getElementById('stxInstructionsSimpleBtnBv');
+  var loaded = { expanded: false, simple: false };
+  var cache = { expanded: '', simple: '' };
+  var mode = 'expanded';
+  if (!menu || !out) return;
+  function setMode(nextMode) {
+    mode = nextMode;
+    if (expandedBtn) expandedBtn.classList.toggle('active', mode === 'expanded');
+    if (simpleBtn) simpleBtn.classList.toggle('active', mode === 'simple');
+  }
+  function loadText(nextMode) {
+    var url = nextMode === 'simple'
+      ? 'SCOOTERS_TOOLBOX_USER_GUIDE_SIMPLE.txt'
+      : 'SCOOTERS_TOOLBOX_USER_GUIDE.txt';
+    if (location && location.protocol === 'file:') {
+      if (frame) frame.style.display = 'none';
+      if (out) out.style.display = 'block';
+      if (loaded[nextMode]) {
+        out.textContent = cache[nextMode] || 'Could not load instructions file.';
+        return;
+      }
+      var localTxt = typeof window.stxLoadLocalTextSync === 'function' ? window.stxLoadLocalTextSync(url) : '';
+      loaded[nextMode] = true;
+      cache[nextMode] = localTxt || ('Could not load instructions from ' + url + '. Run a local web server (e.g. npx serve) for the full guide.');
+      if (mode === nextMode) out.textContent = cache[nextMode];
+      return;
+    }
+    if (frame) frame.style.display = 'none';
+    if (out) out.style.display = 'block';
+    if (loaded[nextMode]) {
+      out.textContent = cache[nextMode] || 'Could not load instructions file.';
+      return;
+    }
+    out.textContent = 'Loading instructions...';
+    fetch(url)
+      .then(function (resp) { if (!resp.ok) throw new Error('HTTP ' + resp.status); return resp.text(); })
+      .then(function (txt) {
+        loaded[nextMode] = true;
+        cache[nextMode] = txt;
+        if (mode === nextMode) out.textContent = txt;
+      })
+      .catch(function () {
+        loaded[nextMode] = true;
+        cache[nextMode] = 'Could not load instructions file.';
+        if (mode === nextMode) out.textContent = cache[nextMode];
+      });
+  }
+  if (expandedBtn) expandedBtn.addEventListener('click', function () {
+    setMode('expanded');
+    if (menu.open) loadText('expanded');
+  });
+  if (simpleBtn) simpleBtn.addEventListener('click', function () {
+    setMode('simple');
+    if (menu.open) loadText('simple');
+  });
+  menu.addEventListener('toggle', function () {
+    if (!menu.open) return;
+    loadText(mode);
+  });
+})();
+(function () {
+  var stats = document.getElementById('stxPublicCounterMenu');
+  if (!stats || stats.getAttribute('data-stx-stats-dev') !== '1') return;
+  var hdr = document.querySelector('.header-bar, .legit-header, .bl4-bulk-topbar[role="banner"], header.stx-page-topbar, header.stx-topbar');
+  var logo = hdr && hdr.querySelector('img');
+  try {
+    if (sessionStorage.getItem('stx-stats-dev-visible') === '1') stats.classList.remove('stx-site-stats-hidden');
+  } catch (e1) {}
+  if (!logo) return;
+  logo.addEventListener('click', function (e) {
+    if (!(e.shiftKey || e.ctrlKey)) return;
+    e.preventDefault();
+    e.stopPropagation();
+    stats.classList.toggle('stx-site-stats-hidden');
+    var on = !stats.classList.contains('stx-site-stats-hidden');
+    stats.open = on;
+    try {
+      if (on) sessionStorage.setItem('stx-stats-dev-visible', '1');
+      else sessionStorage.removeItem('stx-stats-dev-visible');
+    } catch (e2) {}
+  });
+})();
+</script>
+<div class="layout">
+<div class="panel panel--bv-input">
+<div class="panel__title">Check your items</div>
+<div class="dropzone" id="bv-dropzone"><strong>Drop a file</strong> here or use the file picker — or paste below.</div>
+<div class="row">
+<input accept=".yaml,.yml,.txt,.json,.log,.save" id="bv-file" name="bv-file" type="file"/>
+</div>
+<details class="bv-options"><summary>Input options</summary><div class="row">
+<label>Format <select id="bv-mode" name="bv-mode">
+<option value="auto">Auto</option>
+<option value="yaml">YAML</option>
+<option value="json">JSON</option>
+<option value="txt">Plain lines</option>
+</select></label>
+<label>Item level <input id="bv-level" max="70" min="1" name="bv-level" style="width:4rem;" type="number" value="70"/></label>
+<label class="small" style="display:inline-flex;align-items:center;gap:6px;max-width:28rem;" title="Default merges identical serial strings so each unique code is validated once.">
+<input id="bv-preserve-dup-lines" name="bv-preserve-dup-lines" type="checkbox"/>
+Keep duplicate lines</label>
+</div><p class="small muted">Auto detects the input format. Item level is a fallback for codes without a decoded level.</p></details>
+<label class="bv-input-label" for="bv-input">Serials to check</label>
+<textarea id="bv-input" name="bv-input" placeholder="Paste YAML (serial: @U…), JSON, or one serial per line…"></textarea>
+<div class="row" style="flex-wrap:wrap;align-items:center;">
+<button class="btn btn--brand" id="bv-run" type="button">Validate all</button>
+<button class="btn" id="bv-clear" type="button">Clear input</button>
+</div>
+<details class="bv-options"><summary>Download results</summary>
+<div class="row">
+<label class="small" style="display:inline-flex;align-items:center;gap:6px;margin-left:4px;">
+<input id="bv-export-filtered" name="bv-export-filtered" type="checkbox">
+        Export only items matching the current result filter
+      </input></label>
+</div>
+<div class="row" style="flex-wrap:wrap;gap:8px;margin-top:8px;">
+<button class="btn btn--brand" id="bv-export-readable" type="button">Readable report (.html)</button>
+<button class="btn" id="bv-export-md" type="button">Text summary (.md)</button>
+<button class="btn" id="bv-export-json" type="button">Technical JSON</button>
+<button class="btn" id="bv-export-csv" type="button">Spreadsheet CSV</button>
+</div>
+<div class="row" style="flex-wrap:wrap;gap:8px;margin-top:8px;align-items:center;">
+<button class="btn btn--brand" id="bv-export-legit-txt" type="button" title="Only items that passed all validation checks.">Export passed serials (.txt)</button>
+<button class="btn" id="bv-export-modded-txt" type="button" title="Modded, unreadable, and unverified items. Not all of these are modded.">Export items needing attention (.txt)</button>
+<button class="btn" id="bv-export-fail-txt" type="button" title="Only items that break a game rule. Unknown and unreadable items are excluded.">Export rule-breaking serials (.txt)</button>
+
+
+</div>
+</details>
+<div class="row" style="align-items:center;gap:10px;flex-wrap:wrap;">
+<div class="bv-status" id="bv-status" role="status" aria-live="polite">Ready. Paste your items and select Validate all.</div>
+<span class="bv-inv-tag-badge" id="bv-inv-tag-badge" style="display:none;" title="add/dependency/exclusion tags + comp basetags from inv extract">Using NCS inv rules</span>
+</div>
+</div>
+<aside class="panel panel--bv-aside">
+<details class="bv-help"><summary>What the results mean</summary>
+<ul>
+<li><strong style="color:var(--ok)">No modded parts found</strong>: Parts and level pass the game-rule checks.</li>
+<li><strong style="color:var(--warn)">Order issue</strong>: The same parts can satisfy the other checks, but they are written in a different order than the item’s slot list. This alone does not show the item was modded. Firmware is not always last; shields can have parts after it, and a packed number block keeps its written order.</li>
+<li><strong style="color:var(--bad)">Modded</strong>: An impossible part combination or level. The reason tells you which rule failed.</li>
+<li><strong style="color:var(--warn)">Usually unobtainable</strong>: NPC, AI or vehicle equipment may be spawnable even when it is not normally available as player loot. Kept separate from modded-only exports.</li>
+<li><strong>Cannot check / verify</strong>: The result names the missing data or unverified exception. These items are kept out of the passed list.</li>
+<li><strong>Invalid serial</strong>: The code could not be read. Paste the complete code again.</li>
+</ul>
+<p class="small">This checks whether a roll is allowed. A legal roll can also be created in an editor, so serials cannot prove who made an item.</p>
+</details>
+</aside>
+<div class="panel panel--bv-summary" style="grid-column: 1 / -1;">
+<div class="panel__title">Summary</div>
+<p class="small muted" style="margin:0 0 12px;line-height:1.45;">Start with the counts below. Select any card to see its items and the reason for each result.</p>
+<p id="bv-result-headline" class="bv-result-headline" role="status" aria-live="polite">Your results will appear here after you select Validate all.</p>
+<div class="kpis kpis--primary" aria-label="Overall results">
+<button type="button" class="kpi " data-result-filter="all" aria-pressed="true"><strong id="k-total">0</strong><span>Total serials</span><small>View all items</small></button>
+<button type="button" class="kpi kpi--ok" data-result-filter="ok" aria-pressed="false"><strong id="k-valid">0</strong><span>Valid</span><small>Passes the checks</small></button>
+<button type="button" class="kpi kpi--warn" data-result-filter="attention" aria-pressed="false"><strong id="k-invalid">0</strong><span>Needs attention</span><small>See each outcome</small></button>
+</div>
+<details class="bv-options"><summary>Result breakdown</summary>
+<div class="kpis kpis--secondary" aria-label="Result breakdown">
+<button type="button" class="kpi kpi--ok" data-result-filter="ok" aria-pressed="false"><strong id="k-ok">0</strong><span>Pass</span><small>View items</small></button>
+<button type="button" class="kpi kpi--warn" data-result-filter="order" aria-pressed="false"><strong id="k-order">0</strong><span>Order issue</span><small>View items</small></button>
+<button type="button" class="kpi kpi--bad" data-result-filter="prerequisite" aria-pressed="false"><strong id="k-prerequisite">0</strong><span>Prerequisite fail</span><small>View items</small></button>
+<button type="button" class="kpi kpi--bad" data-result-filter="balance" aria-pressed="false"><strong id="k-legit-err">0</strong><span>Balance fail (modded)</span><small>View items</small></button>
+<button type="button" class="kpi kpi--npc" data-result-filter="non_obtainable" aria-pressed="false"><strong id="k-non_obtainable">0</strong><span>Usually unobtainable</span><small>May be spawnable</small></button>
+</div>
+</details>
+<div id="bv-extra-results" class="row" hidden>
+<button type="button" class="btn" data-result-filter="warn">Not checked: <strong id="k-warn">0</strong></button>
+<button type="button" class="btn" data-result-filter="decode">Unreadable codes: <strong id="k-decode-fail">0</strong></button>
+</div>
+<details id="bv-failure-groups" class="bv-failure-groups" hidden></details>
+<p class="small muted" id="k-reconcile" style="margin:10px 0 0;line-height:1.5;" title="Each serial is counted in exactly one bucket."></p>
+
+<div class="row" style="margin-top:14px;">
+<label>Show <select id="bv-filter" name="bv-filter">
+<option value="all">All rows</option>
+<option value="ok">No modded parts found only</option>
+<option value="warn">Needs manual check</option>
+<option value="attention">Needs attention</option><option value="invalid">Rule failures and invalid codes</option><option value="balance">Rule failure (modded)</option><option value="order">Order issue</option><option value="prerequisite">Prerequisite fail</option><option value="non_obtainable">Usually unobtainable</option><option value="decode">Invalid serial format</option>
+</select></label>
+<button class="btn" id="bv-prev" type="button">Previous page</button>
+<button class="btn" id="bv-next" type="button">Next page</button>
+<span class="small" id="bv-page"></span>
+</div>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Items and explanations</th>
+</tr>
+</thead>
+<tbody id="bv-tbody">
+<tr><td class="muted">Paste serials and click Validate all.</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<input aria-hidden="true" id="item-level" name="item-level" type="hidden" value="70"/>
+<script>
+window.STX_WASM_URL_OVERRIDE = './wasm/stx-deserializer.wasm';
+window.STX_DECODER_USE_INLINE = true;
+window.STX_BULK_CHEAT_AUDIT = true;
+</script>
+<script src="js/stx-wasm-inline.js"></script>
+<script src="js/stx-bulk-decoder-deps.js"></script>
+<script src="js/cc-base85-rebuild.js?v=81h"></script>
+<script src="js/serial-prefix-evidence.js?v=80s"></script>
+<script src="js/stx-nicnl-serial-pack.js"></script>
+<script src="js/stx-go-wasm-polyfill.js"></script>
+<script src="js/stx-parts-db.js"></script>
+<script src="data/stx_dataset.js?v=80c"></script>
+<script src="data/stx_dataset_supplement.js"></script>
+<script src="data/stx_raid2_supplement.js"></script>
+<script src="data/part_display_overrides.js"></script>
+<script src="data/part_ref_meta.js"></script>
+<script src="js/stx-bulk-decoder-main.js?v=81h"></script>
+<script src="js/stx-bulk-decoder-patch-parts-lookup.js"></script>
+<script src="js/stx-bulk-decoder-patch-dataset.js"></script>
+<script src="js/stx-bulk-decoder-patch-classmod-aliases.js"></script>
+<script src="js/stx-bulk-decoder-patch-gap-fill.js?v=77e"></script>
+<script src="js/stx-decode-bridge-shared.js?v=81h"></script>
+<script src="../legacy/bl4_manifest.js?v=79d"></script>
+<script src="../legacy/ncs_extra.js"></script>
+<script src="../legacy/ncs_slot_map.js"></script>
+<script src="../legacy/ncs_parts.js"></script>
+<script src="data/weapon_stats_data.js"></script>
+<script src="data/parts_stats_data.js"></script>
+<script src="data/enemy_drops_data.js"></script>
+<script src="data/itempoollist_droprows_data.js"></script>
+<script src="data/source_paths_data.js"></script>
+<script src="data/loot_reference_data.js"></script>
+<script src="data/legit_schedule_data.js?v=80k"></script>
+<script src="data/stx_rarities.js"></script>
+<script src="data/stx_rarities_raid2_patch.js"></script>
+<script src="data/stx_rarities_community_pearl_patch.js"></script>
+<script src="data/stx_rarities_supplement_patch.js"></script>
+<script src="data/classmod_manifest_items.js"></script>
+<script src="data/legit_serial_identity_data.js?v=80c"></script>
+<script src="data/exact_roll_data.js?v=80p"></script>
+<script src="js/exact-roll-validation.js?v=80u"></script>
+<script src="js/cc-item-slug.js?v=77j"></script>
+<script src="js/tag-comp-validation.js"></script>
+<script src="data/inv_comp_tag_data.js"></script>
+<script src="data/inv_comp_slot_rules.js?v=77e"></script>
+<script src="data/inventory_item_catalog.js"></script>
+<script src="data/inv_part_layout_rules.js"></script>
+<script src="js/legit-builder-core.js?v=80t"></script>
+<script src="js/legit-decode-validate.js?v=80u"></script>
+<script src="js/rebuild-presets-random.js?v=77m"></script>
+<script src="js/cc-stx-decoder-bridge.js"></script>
+<script src="js/cc-itempool-drop-check.js"></script>
+<script src="js/bulk-serial-input-parse.js?v=81h"></script>
+<script src="js/validator-readable-report.js?v=80u"></script>
+<script src="js/bulk-serial-validator-app.js?v=80u"></script>
+<script src="js/cc-toolbox-analytics.js"></script>
+<script src="js/cc-toolbox-items-made.js"></script>
+<script src="js/cc-toolbox-public-counter.js"></script>
+<script src="./js/stx-i18n.js?v=78s" defer></script>
+</body>
+</html>
+
+
+

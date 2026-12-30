@@ -1,0 +1,284 @@
+{
+ "item_artifacts": {
+  "itemartifacts_comp": [
+   "Textures",
+   13988444,
+   27696,
+   256,
+   256,
+   "54d0b7ceb14d9441e38cea9a3ef722b93de24e22249b3d5665d2b4f42ed8dbf8"
+  ]
+ },
+ "item_co_classmods": {
+  "fragtrap_reader_dif": [
+   "Textures",
+   14172086,
+   461880,
+   1024,
+   1024,
+   "323194a38216d5b6618df904a423219473f53ca3962ae652a1767ff2afd17f7a"
+  ],
+  "fragtrap_reader_mask": [
+   "Textures",
+   14711441,
+   190543,
+   1024,
+   1024,
+   "be1fb041dc2fa8204bc46feac53fd5f009d1afb7b774a7524a8fda27069e4723"
+  ],
+  "gladiator_shoulderpad_dif": [
+   "Textures",
+   14992681,
+   258948,
+   1024,
+   1024,
+   "f95271b542508967afdfc456f5255692fbba06b1d667228033846e876779e1f1"
+  ],
+  "gladiator_shoulderpad_mask": [
+   "Textures",
+   15307179,
+   141227,
+   1024,
+   1024,
+   "1ea0efccb57b33833e6dcb0d39cbaea624827317a4f5393fa08aebd46d8b7333"
+  ],
+  "lawmaker_classmod_dif": [
+   "Textures",
+   15607589,
+   457564,
+   1024,
+   1024,
+   "09c5e17f5c730759479b338c394a9e24b7a31848ee1776309f427389f1eb2d15"
+  ],
+  "lawmaker_classmod_mask": [
+   "Textures",
+   16160217,
+   234740,
+   1024,
+   1024,
+   "5efa03491f8f5328cfe588bd0fb7a273309838d2f7bb63915a6abfb367291f33"
+  ],
+  "wilhelm_powercore_dif": [
+   "Textures",
+   16498527,
+   288158,
+   1024,
+   1024,
+   "8054d8940d4ad442dba6c2d0bf84c0abbab96fb0c4835274c3aaa21ccc435944"
+  ],
+  "wilhelm_powercore_mask": [
+   "Textures",
+   16839995,
+   134335,
+   1024,
+   1024,
+   "ffc8ea8792bb4ac3032529fcf25ea7a20b4a11deb4ced8a7d53b7b9845223586"
+  ]
+ },
+ "item_shields": {
+  "pattern_emiss_legendary_comp": [
+   "Textures",
+   16976053,
+   4570,
+   256,
+   128,
+   "82cca0c9c2019ccb788fe9e312aaabaad8cdd7ec7cb911e6662a8ea38c250155"
+  ],
+  "shield_dif": [
+   "CharTextures",
+   72695287,
+   457226,
+   1024,
+   1024,
+   "8abc681fa0ea7261f6135e4007b1fdd0da687408dc195d7c97cb2ea3294066e9"
+  ]
+ },
+ "prop_co_moonitem": {
+  "moonitem_comp": [
+   "Textures",
+   21785532,
+   252724,
+   1024,
+   1024,
+   "32b2457f3de2ceb1ee6727a6df35a5516828c8e2808bda8abce4042d3b961627"
+  ],
+  "moonitem_diff": [
+   "Textures",
+   23138338,
+   423464,
+   1024,
+   1024,
+   "43896012d6c4bb9d83d5fe5ce9cf8e3a9a9fc1ab561f4aeb58cabd21f9881fca"
+  ]
+ },
+ "weap_ammopickups": {
+  "ammopickups_dif": [
+   "Textures",
+   38988003,
+   457800,
+   1024,
+   1024,
+   "68e4dd862e0b0f2af7512f853be844206e34470f68edc76e772e47c3f8f1dcb9"
+  ],
+  "weap_laser_ammo_dif": [
+   "Textures",
+   39480971,
+   108783,
+   512,
+   512,
+   "3644a7f81b4cf411ae4ee39d15a4877d2c170a8b63aaeac75d1c732467a8dd55"
+  ]
+ },
+ "weap_assaultrifles": {
+  "weap_assaultrifle_comp": [
+   "CharTextures",
+   96185761,
+   316111,
+   1024,
+   1024,
+   "06c118580bb32a95360e4d1e5caec51dbcbf20651d7d209b1d22fdeb9a4e36a4"
+  ],
+  "weap_assaultrifle_nrm": [
+   "CharTextures",
+   97759098,
+   412663,
+   1024,
+   1024,
+   "985ba281f86bd6391301871ced247c61b998f40e6f499c8bcde859d5a2b5e356"
+  ]
+ },
+ "weap_co_lasers": {
+  "weap_alllasers_mask": [
+   "CharTextures",
+   99789256,
+   302665,
+   1024,
+   1024,
+   "26185b6390abaa557c8f7ddca0016163d184e734536e8c91b42fa9e98e7f339a"
+  ],
+  "weap_laser_nrm": [
+   "CharTextures",
+   105462466,
+   369311,
+   1024,
+   1024,
+   "ac99b7b7837b1769bf870cd121432305f334db3b2720a51a6362ccd516b18cda"
+  ]
+ },
+ "weap_grenades": {
+  "captureball_dif": [
+   "Textures",
+   46746355,
+   45250,
+   512,
+   256,
+   "feb10d03ac920a2429c6026dea321d7f919f73aa187cd49c344ed8cf9dbc90e9"
+  ],
+  "grenades_comp": [
+   "CharTextures",
+   115542399,
+   262739,
+   1024,
+   1024,
+   "91cd232fe785c5fa2da187205d93c94f37216f59749c52367c753f6394a6980a"
+  ],
+  "grenades_dif": [
+   "CharTextures",
+   115958666,
+   436073,
+   1024,
+   1024,
+   "c2bf8e12baaa33ad62d793b403bd4b1994226efe1e6b90c7f15523daa6941569"
+  ]
+ },
+ "weap_launchers": {
+  "weap_launchers_comp": [
+   "CharTextures",
+   116654547,
+   305841,
+   1024,
+   1024,
+   "7bc9ed1ec5a54e33d5a4319cbd609e784518fb06b30557aa8bca87ffd39c99ea"
+  ],
+  "weap_launchers_nrm": [
+   "CharTextures",
+   118173934,
+   407415,
+   1024,
+   1024,
+   "88d87d75f76e6f4a471b8f6f3cf25497bad0a623f00fca7f8dcdcfefb4138407"
+  ]
+ },
+ "weap_pistol": {
+  "weap_pistols_comp": [
+   "CharTextures",
+   120189446,
+   320227,
+   1024,
+   1024,
+   "7bb5b09980f92e56c79e53cc0d754186c0324923a64b16a1b95d9b0add757f69"
+  ],
+  "weap_pistols_nrm": [
+   "CharTextures",
+   121767935,
+   416249,
+   1024,
+   1024,
+   "c0c7c1fad04d70afe68c3b07c66362f6a2296da6da4de5a7628433a84d0ebded"
+  ]
+ },
+ "weap_shotguns": {
+  "weap_shotgun_comp": [
+   "CharTextures",
+   123836509,
+   340021,
+   1024,
+   1024,
+   "f1ef71c40276854563a7a3809ac5ef59c40dccb2939c4217bd5385c59d96e289"
+  ],
+  "weap_shotgun_nor": [
+   "CharTextures",
+   125484535,
+   428298,
+   1024,
+   1024,
+   "c2dca7d192509c782c6fdea8ad9244c17eb63b69dc35f7504cb6985d2de59b30"
+  ]
+ },
+ "weap_smg": {
+  "weap_smg_comp": [
+   "CharTextures",
+   127625939,
+   320921,
+   1024,
+   1024,
+   "d4fa24b718427f6975e46117e52aa24a8457b5f3568c8acf5c8790da8e44d3af"
+  ],
+  "weap_smg_nrm": [
+   "CharTextures",
+   129229658,
+   398690,
+   1024,
+   1024,
+   "f8d36c38d5f19916ee39744f8607c4e756b8c25c23a6fc29272467ecabe96909"
+  ]
+ },
+ "weap_sniperrifles": {
+  "weap_sniperrifle_comp": [
+   "CharTextures",
+   131185212,
+   320615,
+   1024,
+   1024,
+   "aa4a6a0b2403e6149afc835993ff6d71382e1c03665072953236f3d109d5910f"
+  ],
+  "weap_sniperrifle_nrm": [
+   "CharTextures",
+   132775398,
+   414783,
+   1024,
+   1024,
+   "19eb29ff9cccb1c9fc8feedc110d789d7dd8b076ff9764dd3afbd4602013280f"
+  ]
+ }
+}

@@ -1,0 +1,3046 @@
+{
+  "_meta": {
+    "totalRootsScanned": 652,
+    "totalRootsKept": 162
+  },
+  "roots": [
+    {
+      "rootKey": "armor_shield",
+      "inv": "Armor_Shield",
+      "baseType": "inv'Shield'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "atl_enhancement",
+      "inv": "ATL_Enhancement",
+      "baseType": "inv'Enhancement'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "body": [
+          "Part_Body_01_Common",
+          "Part_Body_02_Uncommon",
+          "Part_Body_03_Rare",
+          "Part_Body_04_Epic",
+          "Part_Body_05_Legendary"
+        ]
+      }
+    },
+    {
+      "rootKey": "bor_enhancement",
+      "inv": "BOR_Enhancement",
+      "baseType": "inv'Enhancement'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "body": [
+          "Part_Body_01_Common",
+          "Part_Body_02_Uncommon",
+          "Part_Body_03_Rare",
+          "Part_Body_04_Epic",
+          "Part_Body_05_Legendary"
+        ]
+      }
+    },
+    {
+      "rootKey": "bor_hw",
+      "inv": "BOR_HW",
+      "baseType": "inv'heavy_weapon_gadget'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "firmware",
+        "endgame",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": {
+        "barrel": [
+          "part_barrel_02_DiscJockey",
+          "part_barrel_01_Streamer",
+          "part_barrel_02_Draupner",
+          "part_barrel_02_jetset"
+        ]
+      }
+    },
+    {
+      "rootKey": "bor_repair_kit",
+      "inv": "BOR_REPAIR_KIT",
+      "baseType": "inv'repair_kit'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "primary_augment": [
+          "part_augment_unique_hugger",
+          "part_augment_unique_augmenter"
+        ],
+        "secondary_augment": [
+          "part_aug_D_Elemental_Resist_sec",
+          "part_aug_d_Lifesteal_sec",
+          "part_aug_D_Dmg_Reduction_On_Use_sec",
+          "part_aug_u_move_speed_on_use_sec",
+          "part_aug_u_askill_cooldown_on_use_sec",
+          "part_aug_u_gadget_cooldown_on_use_sec",
+          "part_aug_u_AllDmg_on_use_sec",
+          "part_aug_o_melee_boost_on_use_sec",
+          "part_aug_o_fire_rate_on_use_sec",
+          "part_aug_o_reload_speed_on_use_sec",
+          "part_aug_o_elemental_dmg_on_use_sec",
+          "part_aug_o_SplashDmg_on_use_sec"
+        ]
+      }
+    },
+    {
+      "rootKey": "bor_sg",
+      "inv": "BOR_SG",
+      "baseType": "inv'Weapon_SG'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_borg",
+        "magazine_ted_thrown",
+        "body_bolt",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "body_mag",
+        "secondary_ele",
+        "secondary_ammo",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "bor_shield",
+      "inv": "bor_shield",
+      "baseType": "inv'energy_shield'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "element",
+        "primary_augment",
+        "secondary_augment",
+        "body_acc",
+        "firmware",
+        "endgame",
+        "unique"
+      ],
+      "slotAllowlist": {
+        "body": [
+          "part_body_energy_firewall",
+          "part_body_energy_lightning",
+          "part_body_energy_Watts4Dinner",
+          "part_body_energy_OverSwarm"
+        ],
+        "firmware": [
+          "part_firmware_god_killer"
+        ],
+        "Element": [
+          "part_shock"
+        ]
+      }
+    },
+    {
+      "rootKey": "bor_sm",
+      "inv": "BOR_SM",
+      "baseType": "inv'Weapon_SM'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_borg",
+        "magazine_ted_thrown",
+        "body_bolt",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "body_mag",
+        "secondary_ele",
+        "secondary_ammo",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "bor_sr",
+      "inv": "bor_sr",
+      "baseType": "inv'Weapon_SR'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_borg",
+        "magazine_ted_thrown",
+        "body_bolt",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "body_mag",
+        "primary_ele",
+        "secondary_ele",
+        "secondary_ammo",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "bor_terminal_barrier",
+      "inv": "BOR_TERMINAL_BARRIER",
+      "baseType": "inv'terminal_gadget_barrier'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "bor_turret_gadget",
+      "inv": "bor_turret_gadget",
+      "baseType": "inv'turret_gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "borg_grenade_gadget",
+      "inv": "borg_grenade_gadget",
+      "baseType": "inv'grenade_gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "payload": [
+          "part_payload_unique_rubber",
+          "part_payload_unique_transmission",
+          "part_payload_unique_pellet",
+          "part_payload_unique_buoy"
+        ],
+        "element": [
+          "part_corrosive",
+          "part_cryo",
+          "part_fire",
+          "part_radiation",
+          "part_shock"
+        ],
+        "firmware": [
+          "part_firmware_god_killer"
+        ],
+        "stat_augment": [
+          "part_stat_01_extra_charge",
+          "part_stat_02_cooldown_reduction",
+          "part_stat_03_damage",
+          "part_stat_04_radius",
+          "part_stat_05_elemental_power",
+          "part_stat_07_nuke",
+          "part_stat_08_force",
+          "part_stat_09_transfusion"
+        ]
+      }
+    },
+    {
+      "rootKey": "classmod",
+      "inv": "ClassMod",
+      "baseType": "",
+      "typeId": null,
+      "parttypes": [
+        "class_mod_body",
+        "action_skill_mod",
+        "passive_points",
+        "special_passive",
+        "stat_group1",
+        "stat_group2",
+        "stat_group3",
+        "firmware"
+      ],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "classmod_corpohacker",
+      "inv": "classmod_corpohacker",
+      "baseType": "inv'ClassMod'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "class_mod_body": [
+          "leg_body_01",
+          "leg_body_02",
+          "leg_body_03",
+          "leg_body_04",
+          "leg_body_05",
+          "leg_body_06",
+          "leg_body_dlc1",
+          "leg_body_dlc2",
+          "leg_body_raid1",
+          "leg_body_raid2",
+          "leg_body_tuba"
+        ],
+        "stat_group1": [
+          "stat_skill_cooldown_rate",
+          "stat_splash_damage",
+          "stat_sniper_damage",
+          "stat_melee_damage",
+          "stat_speed",
+          "statspecial_function_damage",
+          "stat_damage_reduction",
+          "statspecial_executable_damage",
+          "stat_ordnance_damage",
+          "stat_statuseffect_chance",
+          "stat_skill_duration"
+        ]
+      }
+    },
+    {
+      "rootKey": "classmod_dark_siren",
+      "inv": "classmod_dark_siren",
+      "baseType": "inv'ClassMod'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "class_mod_body": [
+          "leg_body_cowbell",
+          "leg_body_harmonica",
+          "leg_body_raid2",
+          "leg_body_tuba",
+          "leg_body_raid1",
+          "leg_body_01",
+          "leg_body_02",
+          "leg_body_03",
+          "leg_body_04",
+          "leg_body_05",
+          "leg_body_06"
+        ],
+        "stat_group1": [
+          "stat_skill_cooldown_rate",
+          "stat_actionskill_damage",
+          "stat_skill_duration",
+          "stat_speed",
+          "stat_criticalhitchance_skill",
+          "stat_ordnance_damage",
+          "statspecial_attunement_duration",
+          "stat_sniper_damage",
+          "statspecial_commandskill_cooldown",
+          "statspecial_phaseclone_healthloss",
+          "statspecial_lifesteal"
+        ]
+      }
+    },
+    {
+      "rootKey": "classmod_exo_soldier",
+      "inv": "classmod_exo_soldier",
+      "baseType": "inv'ClassMod'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "class_mod_body": [
+          "leg_body_cowbell",
+          "leg_body_harmonica",
+          "leg_body_raid2",
+          "leg_body_tuba",
+          "leg_body_raid1",
+          "leg_body_01",
+          "leg_body_02",
+          "leg_body_03",
+          "leg_body_04",
+          "leg_body_05",
+          "leg_body_06"
+        ],
+        "stat_group1": [
+          "stat_melee_damage",
+          "stat_all_damage",
+          "statspecial_gliding_damage",
+          "stat_ordnance_damage",
+          "statspecial_movementspeed",
+          "stat_skill_cooldown_rate",
+          "stat_skill_duration",
+          "stat_skill_damage",
+          "Stat_Weapon_Damage"
+        ]
+      }
+    },
+    {
+      "rootKey": "classmod_gravitar",
+      "inv": "classmod_gravitar",
+      "baseType": "inv'ClassMod'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "class_mod_body": [
+          "leg_body_cowbell",
+          "leg_body_harmonica",
+          "leg_body_raid2",
+          "leg_body_tuba",
+          "leg_body_raid1",
+          "leg_body_01",
+          "leg_body_02",
+          "leg_body_03",
+          "leg_body_04",
+          "leg_body_05",
+          "leg_body_06"
+        ],
+        "stat_group1": [
+          "stat_statuseffect_damage",
+          "stat_skill_damage",
+          "stat_skill_cooldown_rate",
+          "stat_actionskill_damage",
+          "stat_ordnance_damage",
+          "statspecial_puddle_damage",
+          "stat_statuseffect_chance",
+          "stat_skill_duration",
+          "statspecial_lifesteal",
+          "statspecial_stasis_damage",
+          "stat_splash_damage"
+        ]
+      }
+    },
+    {
+      "rootKey": "classmod_paladin",
+      "inv": "classmod_paladin",
+      "baseType": "inv'ClassMod'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "class_mod_body": [
+          "leg_body_cowbell",
+          "leg_body_harmonica",
+          "leg_body_raid2",
+          "leg_body_tuba",
+          "leg_body_raid1",
+          "leg_body_01",
+          "leg_body_02",
+          "leg_body_03",
+          "leg_body_04",
+          "leg_body_05",
+          "leg_body_06"
+        ],
+        "stat_group1": [
+          "stat_criticalhitchance_skill",
+          "stat_shield_capacity",
+          "statspecial_ricochet_damage",
+          "stat_skill_cooldown_rate",
+          "stat_criticalhitchance_gun",
+          "statspecial_incendiary_damage",
+          "stat_skill_damage",
+          "statspecial_forgedrone_duration",
+          "statspecial_cryo_damage",
+          "statspecial_detonation_damage",
+          "statspecial_forgeskill_damage"
+        ]
+      }
+    },
+    {
+      "rootKey": "classmod_robodealer",
+      "inv": "classmod_robodealer",
+      "baseType": "inv'ClassMod'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "class_mod_body": [
+          "leg_body_01",
+          "leg_body_02",
+          "leg_body_03",
+          "leg_body_04",
+          "leg_body_05",
+          "leg_body_06",
+          "leg_body_dlc1",
+          "leg_body_harmonica",
+          "leg_body_raid1",
+          "leg_body_raid2",
+          "leg_body_tuba"
+        ],
+        "stat_group1": [
+          "stat_actionskill_damage",
+          "stat_skill_cooldown_rate",
+          "stat_crit_damage",
+          "stat_ordnance_cooldown",
+          "stat_reload_speed",
+          "stat_all_damage",
+          "stat_fire_rate",
+          "Stat_Weapon_Damage",
+          "stat_ordnance_damage",
+          "stat_criticalhitchance_gun"
+        ]
+      }
+    },
+    {
+      "rootKey": "cov_enhancement",
+      "inv": "COV_Enhancement",
+      "baseType": "inv'Enhancement'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "body": [
+          "Part_Body_01_Common",
+          "Part_Body_02_Uncommon",
+          "Part_Body_03_Rare",
+          "Part_Body_04_Epic",
+          "Part_Body_05_Legendary"
+        ]
+      }
+    },
+    {
+      "rootKey": "dad_ar",
+      "inv": "DAD_AR",
+      "baseType": "inv'Weapon_AR'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "body_bolt",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "body_mag",
+        "secondary_ele",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "dad_enhancement",
+      "inv": "DAD_Enhancement",
+      "baseType": "inv'Enhancement'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "body": [
+          "Part_Body_01_Common",
+          "Part_Body_02_Uncommon",
+          "Part_Body_03_Rare",
+          "Part_Body_04_Epic",
+          "Part_Body_05_Legendary"
+        ]
+      }
+    },
+    {
+      "rootKey": "dad_grenade_gadget",
+      "inv": "dad_grenade_gadget",
+      "baseType": "inv'grenade_gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "payload": [
+          "part_payload_Axe",
+          "part_payload_fuse",
+          "part_payload_pressurecooker"
+        ],
+        "stat_augment": [
+          "part_stat_01_extra_charge",
+          "part_stat_02_cooldown_reduction",
+          "part_stat_03_damage",
+          "part_stat_06_crit_chance",
+          "part_stat_08_force",
+          "part_stat_04_jak_crit_damage",
+          "part_stat_05_jak_oversized"
+        ],
+        "element": [
+          "part_normal"
+        ],
+        "payload_augment": [
+          "part_04_artillery_02_ricochet",
+          "part_04_artillery_04_maglock",
+          "part_04_artillery_05_mortar_strike"
+        ]
+      }
+    },
+    {
+      "rootKey": "dad_ps",
+      "inv": "DAD_PS",
+      "baseType": "inv'Weapon_PS'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "body_mag",
+        "secondary_ele",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "dad_repair_kit",
+      "inv": "dad_repair_kit",
+      "baseType": "inv'repair_kit'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "primary_augment": [
+          "part_augment_unique_healthraiser",
+          "part_augment_unique_pacemaker"
+        ]
+      }
+    },
+    {
+      "rootKey": "dad_sg",
+      "inv": "DAD_SG",
+      "baseType": "inv'Weapon_SG'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "body_bolt",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "body_mag",
+        "secondary_ele",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "dad_shield",
+      "inv": "dad_shield",
+      "baseType": "inv'energy_shield'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "body": [
+          "part_body_angel",
+          "part_unique_SuperSoldier",
+          "part_body_honeybadger"
+        ],
+        "primary_augment": [
+          "part_eng_vagabond_primary",
+          "part_eng_shield_booster_primary",
+          "part_eng_berserker_primary",
+          "part_eng_siphon_primary",
+          "part_eng_trigger_happy_primary",
+          "part_eng_nova_primary",
+          "part_eng_fleeting_primary",
+          "part_eng_brimming_primary",
+          "part_eng_recharge_rate_primary",
+          "part_eng_recharge_delay_primary",
+          "part_unv_utility_primary",
+          "part_unv_sturdy_primary",
+          "part_unv_spike_primary",
+          "part_unv_resistant_primary",
+          "part_unv_reflect_primary",
+          "part_unv_power_booster_primary",
+          "part_unv_pinpoint_primary",
+          "part_unv_overshield_booster_primary",
+          "part_unv_mag_refresh_booster_primary",
+          "part_unv_health_booster_primary",
+          "part_unv_healthy_primary",
+          "part_unv_evasive_primary",
+          "part_unv_capacity_primary",
+          "part_unv_adaptive_primary",
+          "part_unv_absorb_primary"
+        ],
+        "secondary_augment": [
+          "part_eng_vagabond_secondary",
+          "part_eng_shield_booster_secondary",
+          "part_eng_berserker_secondary",
+          "part_eng_siphon_secondary",
+          "part_eng_trigger_happy_secondary",
+          "part_eng_nova_secondary",
+          "part_eng_fleeting_secondary",
+          "part_eng_brimming_secondary",
+          "part_eng_recharge_rate_secondary",
+          "part_eng_recharge_delay_secondary",
+          "part_unv_utility_secondary",
+          "part_unv_sturdy_secondary",
+          "part_unv_spike_secondary",
+          "part_unv_resistant_secondary",
+          "part_unv_reflect_secondary",
+          "part_unv_power_booster_secondary",
+          "part_unv_pinpoint_secondary",
+          "part_unv_overshield_booster_secondary",
+          "part_unv_mag_refresh_booster_secondary",
+          "part_unv_health_booster_secondary",
+          "part_unv_healthy_secondary",
+          "part_unv_evasive_secondary",
+          "part_unv_capacity_secondary",
+          "part_unv_adaptive_secondary",
+          "part_unv_absorb_secondary"
+        ]
+      }
+    },
+    {
+      "rootKey": "dad_sm",
+      "inv": "DAD_SM",
+      "baseType": "inv'Weapon_SM'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "body_bolt",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "body_mag",
+        "secondary_ele",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "dad_terminal_combat",
+      "inv": "DAD_TERMINAL_COMBAT",
+      "baseType": "inv'terminal_gadget_combat'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "active_augment": [
+          "part_hot_off_the_press"
+        ]
+      }
+    },
+    {
+      "rootKey": "dad_turret_gadget",
+      "inv": "dad_turret_gadget",
+      "baseType": "inv'turret_gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "default_repair_kit",
+      "inv": "default_repair_kit",
+      "baseType": "inv'repair_kit'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "body": [
+          "default_repkit_body"
+        ],
+        "payload": [
+          "part_payload_small"
+        ]
+      }
+    },
+    {
+      "rootKey": "energy_shield",
+      "inv": "energy_shield",
+      "baseType": "inv'Shield'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "enhancement",
+      "inv": "Enhancement",
+      "baseType": "",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "core_augment",
+        "stat_group1",
+        "stat_group2",
+        "stat_group3",
+        "firmware"
+      ],
+      "slotAllowlist": {
+        "body": [
+          "Part_Body_01_Common",
+          "Part_Body_02_Uncommon",
+          "Part_Body_03_Rare",
+          "Part_Body_04_Epic",
+          "Part_Body_05_Legendary"
+        ]
+      }
+    },
+    {
+      "rootKey": "gadget",
+      "inv": "Gadget",
+      "baseType": "",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "grenade_gadget",
+      "inv": "grenade_gadget",
+      "baseType": "inv'Gadget'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "element",
+        "payload",
+        "payload_augment",
+        "stat_augment",
+        "firmware",
+        "endgame",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "heavy_weapon_gadget",
+      "inv": "heavy_weapon_gadget",
+      "baseType": "inv'Weapon'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "hyp_enhancement",
+      "inv": "HYP_Enhancement",
+      "baseType": "inv'Enhancement'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "body": [
+          "Part_Body_01_Common",
+          "Part_Body_02_Uncommon",
+          "Part_Body_03_Rare",
+          "Part_Body_04_Epic",
+          "Part_Body_05_Legendary"
+        ]
+      }
+    },
+    {
+      "rootKey": "inv_contractitem_scavgrenade",
+      "inv": "Inv_ContractItem_ScavGrenade",
+      "baseType": "inv'mission_pickup'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "invdef_pickup_firstrepkit_intro",
+      "inv": "InvDef_Pickup_FirstRepkit_Intro",
+      "baseType": "inv'mission_pickup'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "jak_ar",
+      "inv": "JAK_AR",
+      "baseType": "inv'Weapon_AR'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "secondary_ammo",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "jak_enhancement",
+      "inv": "JAK_Enhancement",
+      "baseType": "inv'Enhancement'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "body": [
+          "Part_Body_01_Common",
+          "Part_Body_02_Uncommon",
+          "Part_Body_03_Rare",
+          "Part_Body_04_Epic",
+          "Part_Body_05_Legendary"
+        ]
+      }
+    },
+    {
+      "rootKey": "jak_grenade_gadget",
+      "inv": "jak_grenade_gadget",
+      "baseType": "inv'grenade_gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "payload": [
+          "part_ShoKunai",
+          "part_Bismuth_Corrosive",
+          "part_Bismuth_Cryo",
+          "part_Bismuth_Fire",
+          "part_Bismuth_Radiation",
+          "part_Bismuth_Shock",
+          "part_spinning_blade"
+        ],
+        "element": [
+          "part_normal",
+          "part_corrosive",
+          "part_cryo",
+          "part_fire",
+          "part_radiation",
+          "part_shock"
+        ],
+        "stat_augment": [
+          "part_stat_02_cooldown_reduction",
+          "part_stat_03_damage",
+          "part_stat_06_crit_chance",
+          "part_stat_08_force",
+          "part_stat_04_jak_crit_damage",
+          "part_stat_05_jak_oversized"
+        ],
+        "body": [
+          "part_jak_Bismuth"
+        ],
+        "payload_augment": [
+          "part_07_damage_amp_02_suppressor"
+        ]
+      }
+    },
+    {
+      "rootKey": "jak_ps",
+      "inv": "JAK_PS",
+      "baseType": "inv'Weapon_PS'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "secondary_ammo",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "jak_repair_kit",
+      "inv": "jak_repair_kit",
+      "baseType": "inv'repair_kit'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "primary_augment": [
+          "part_augment_unique_Defibrillator",
+          "part_augment_unique_Vitae"
+        ],
+        "payload": [
+          "part_payload_small",
+          "part_payload_medium",
+          "part_payload_large"
+        ]
+      }
+    },
+    {
+      "rootKey": "jak_sg",
+      "inv": "JAK_SG",
+      "baseType": "inv'Weapon_SG'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "body_bolt",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "body_mag",
+        "secondary_ammo",
+        "secondary_ele",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "jak_shield",
+      "inv": "jak_shield",
+      "baseType": "inv'Armor_Shield'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "body": [
+          "part_body_barrelAged",
+          "part_body_armor_OnionLayeredGuard",
+          "part_body_armor_Exfoliatrix"
+        ],
+        "primary_augment": [
+          "part_unv_reflect_primary",
+          "part_unv_absorb_primary",
+          "part_unv_adaptive_primary",
+          "part_unv_capacity_primary",
+          "part_unv_utility_primary",
+          "part_unv_turtle_primary",
+          "part_unv_sturdy_primary",
+          "part_unv_resistant_primary",
+          "part_unv_evasive_primary",
+          "part_unv_spike_primary",
+          "part_unv_pinpoint_primary",
+          "part_ra_nova_segment_primary",
+          "part_ra_missile_swarm_primary",
+          "part_ra_spunky_primary",
+          "part_ra_knockback_primary",
+          "part_ra_heavy_plating_primary",
+          "part_ra_flanking_primary"
+        ],
+        "secondary_augment": [
+          "part_unv_utility_secondary",
+          "part_unv_turtle_secondary",
+          "part_unv_sturdy_secondary",
+          "part_unv_spike_secondary",
+          "part_unv_resistant_secondary",
+          "part_unv_reflect_secondary",
+          "part_unv_pinpoint_secondary",
+          "part_unv_evasive_secondary",
+          "part_unv_capacity_secondary",
+          "part_unv_adaptive_secondary",
+          "part_unv_absorb_secondary",
+          "part_ra_nova_segment_secondary",
+          "part_ra_missile_swarm_secondary",
+          "part_ra_spunky_secondary",
+          "part_ra_knockback_secondary",
+          "part_ra_heavy_plating_secondary",
+          "part_ra_flanking_secondary"
+        ]
+      }
+    },
+    {
+      "rootKey": "jak_sr",
+      "inv": "JAK_SR",
+      "baseType": "inv'Weapon_SR'",
+      "typeId": null,
+      "parttypes": [
+        "Body",
+        "body_acc",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "secondary_ammo",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "jak_terminal_combat",
+      "inv": "JAK_TERMINAL_COMBAT",
+      "baseType": "inv'terminal_gadget_combat'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "active_augment": [
+          "part_me_layhem"
+        ]
+      }
+    },
+    {
+      "rootKey": "jak_turret_gadget",
+      "inv": "jak_turret_gadget",
+      "baseType": "inv'turret_gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "mal_enhancement",
+      "inv": "MAL_Enhancement",
+      "baseType": "inv'Enhancement'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "body": [
+          "Part_Body_01_Common",
+          "Part_Body_02_Uncommon",
+          "Part_Body_03_Rare",
+          "Part_Body_04_Epic",
+          "Part_Body_05_Legendary"
+        ]
+      }
+    },
+    {
+      "rootKey": "mal_grenade_gadget",
+      "inv": "mal_grenade_gadget",
+      "baseType": "inv'grenade_gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "payload": [
+          "part_disco_disc",
+          "part_recursive",
+          "part_Brudder"
+        ]
+      }
+    },
+    {
+      "rootKey": "mal_hw",
+      "inv": "MAL_HW",
+      "baseType": "inv'heavy_weapon_gadget'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "secondary_ele",
+        "firmware",
+        "endgame",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": {
+        "barrel": [
+          "part_barrel_02_BottledLightning",
+          "part_barrel_02_GammaVoid",
+          "part_barrel_02_Barrel",
+          "part_barrel_01_Ichor"
+        ],
+        "body_ele": [
+          "part_shock",
+          "part_radiation",
+          "part_fire"
+        ],
+        "body_acc": [
+          "part_body_b",
+          "part_body_c",
+          "part_body_d"
+        ]
+      }
+    },
+    {
+      "rootKey": "mal_repair_kit",
+      "inv": "mal_repair_kit",
+      "baseType": "inv'repair_kit'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "primary_augment": [
+          "part_aug_d_AoE_Heal",
+          "part_aug_D_Elemental_Resist",
+          "part_aug_d_Overshield",
+          "part_aug_D_Elemental_Immunity",
+          "part_aug_d_HealthBurst",
+          "part_aug_D_ShieldCharge",
+          "part_aug_d_Lifesteal",
+          "part_aug_D_Dmg_Reduction_On_Use",
+          "part_aug_u_rep_kit_duration",
+          "part_aug_u_AllDmg_on_use",
+          "part_aug_u_askill_cooldown_on_use",
+          "part_aug_o_elemental_dmg_on_use",
+          "part_aug_o_SplashDmg_on_use",
+          "part_aug_o_reload_speed_on_use",
+          "part_aug_o_nova_blast_on_use",
+          "part_aug_u_move_speed_on_use",
+          "part_aug_u_gadget_cooldown_on_use",
+          "part_aug_o_melee_boost_on_use",
+          "part_aug_d_increased_healing",
+          "part_aug_o_fire_rate_on_use",
+          "part_aug_o_elemental_ground_splat",
+          "part_aug_o_amp_next_shot",
+          "part_aug_u_rep_kit_cd_reduction",
+          "part_augment_unique_BloodAnalyzer"
+        ],
+        "secondary_augment": [
+          "part_aug_unique_GeigerRoid_Corrosive_sec",
+          "part_aug_unique_GeigerRoid_Cryo_sec",
+          "part_aug_unique_GeigerRoid_Fire_sec",
+          "part_aug_unique_GeigerRoid_Radiation_sec",
+          "part_aug_unique_GeigerRoid_Shock_sec"
+        ]
+      }
+    },
+    {
+      "rootKey": "mal_sg",
+      "inv": "MAL_SG",
+      "baseType": "inv'Weapon_SG'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "body_bolt",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "body_mag",
+        "secondary_ammo",
+        "secondary_ele",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "mal_shield",
+      "inv": "mal_shield",
+      "baseType": "inv'energy_shield'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "unique": [
+          "part_unique_momento",
+          "part_unique_elpisstar",
+          "part_unique_supernova"
+        ],
+        "primary_augment": [
+          "part_eng_berserker_primary",
+          "part_eng_vagabond_primary",
+          "part_eng_siphon_primary",
+          "part_eng_fleeting_primary",
+          "part_eng_brimming_primary",
+          "part_eng_amp_primary",
+          "part_eng_recharge_rate_primary",
+          "part_eng_recharge_delay_primary",
+          "part_eng_trigger_happy_primary"
+        ]
+      }
+    },
+    {
+      "rootKey": "mal_sm",
+      "inv": "MAL_SM",
+      "baseType": "inv'Weapon_SM'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "body_bolt",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "body_mag",
+        "secondary_ammo",
+        "secondary_ele",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "mal_sr",
+      "inv": "MAL_SR",
+      "baseType": "inv'Weapon_SR'",
+      "typeId": null,
+      "parttypes": [
+        "Body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "body_bolt",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "body_mag",
+        "secondary_ammo",
+        "secondary_ele",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "mal_terminal_healing",
+      "inv": "MAL_TERMINAL_HEALING",
+      "baseType": "inv'terminal_gadget_healing'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "active_augment": [
+          "part_active_shield_stabilizer"
+        ]
+      }
+    },
+    {
+      "rootKey": "mal_turret_gadget",
+      "inv": "mal_turret_gadget",
+      "baseType": "inv'turret_gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "ord_ar",
+      "inv": "ORD_AR",
+      "baseType": "inv'Weapon_AR'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "secondary_ele",
+        "secondary_ammo",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "ord_enhancement",
+      "inv": "ORD_Enhancement",
+      "baseType": "inv'Enhancement'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "body": [
+          "Part_Body_01_Common",
+          "Part_Body_02_Uncommon",
+          "Part_Body_03_Rare",
+          "Part_Body_04_Epic",
+          "Part_Body_05_Legendary"
+        ]
+      }
+    },
+    {
+      "rootKey": "ord_grenade_gadget",
+      "inv": "ord_grenade_gadget",
+      "baseType": "inv'grenade_gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "payload": [
+          "part_aggrovator",
+          "part_01_mirv",
+          "part_alignment",
+          "part_skully"
+        ],
+        "stat_augment": [
+          "part_stat_02_cooldown_reduction",
+          "part_stat_03_damage",
+          "part_stat_04_radius",
+          "part_stat_05_elemental_power_alignment",
+          "part_stat_01_extra_charge"
+        ],
+        "payload_augment": [
+          "part_01_mirv_05_swarm"
+        ],
+        "body": [
+          "part_ord_alignment"
+        ],
+        "element": [
+          "part_corrosive",
+          "part_cryo",
+          "part_fire",
+          "part_radiation",
+          "part_shock"
+        ]
+      }
+    },
+    {
+      "rootKey": "ord_ps",
+      "inv": "ORD_PS",
+      "baseType": "inv'Weapon_PS'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "secondary_ele",
+        "secondary_ammo",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "ord_repair_kit",
+      "inv": "ord_repair_kit",
+      "baseType": "inv'repair_kit'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "primary_augment": [
+          "part_augment_unique_TripleBypass",
+          "part_augment_unique_paleblood"
+        ],
+        "secondary_augment": [
+          "part_aug_D_Elemental_Resist_sec",
+          "part_aug_D_Elemental_Immunity_sec",
+          "part_aug_D_ShieldCharge_sec",
+          "part_aug_d_Lifesteal_sec",
+          "part_aug_D_Dmg_Reduction_On_Use_sec",
+          "part_aug_u_AllDmg_on_use_sec",
+          "part_aug_u_askill_cooldown_on_use_sec",
+          "part_aug_o_elemental_dmg_on_use_sec",
+          "part_aug_o_SplashDmg_on_use_sec",
+          "part_aug_o_reload_speed_on_use_sec",
+          "part_aug_o_nova_blast_on_use_sec",
+          "part_aug_u_move_speed_on_use_sec",
+          "part_aug_u_gadget_cooldown_on_use_sec",
+          "part_aug_o_melee_boost_on_use_sec",
+          "part_aug_o_fire_rate_on_use_sec",
+          "part_aug_o_elemental_ground_splat_sec",
+          "part_aug_o_amp_next_shot_sec",
+          "part_aug_u_rep_kit_cd_reduction_sec"
+        ]
+      }
+    },
+    {
+      "rootKey": "ord_shield",
+      "inv": "ord_shield",
+      "baseType": "inv'energy_shield'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "body": [
+          "part_body_energy_ProteanCell",
+          "part_body_energy_collector"
+        ],
+        "element": [
+          "part_shock"
+        ],
+        "primary_augment": [
+          "part_eng_nova_primary",
+          "part_eng_amp_primary",
+          "part_eng_shield_booster_primary",
+          "part_eng_recharge_delay_primary",
+          "part_eng_recharge_rate_primary",
+          "part_eng_fleeting_primary",
+          "part_eng_berserker_primary",
+          "part_eng_vagabond_primary",
+          "part_unv_utility_primary",
+          "part_unv_sturdy_primary",
+          "part_unv_spike_primary",
+          "part_unv_resistant_primary",
+          "part_unv_reflect_primary",
+          "part_unv_healthy_primary",
+          "part_unv_evasive_primary",
+          "part_eng_trigger_happy_primary",
+          "part_eng_brimming_primary",
+          "part_unv_pinpoint_primary",
+          "part_unv_absorb_primary",
+          "part_unv_adaptive_primary",
+          "part_unv_capacity_primary"
+        ],
+        "secondary_augment": [
+          "part_eng_berserker_secondary",
+          "part_unv_capacity_secondary",
+          "part_unv_adaptive_secondary",
+          "part_unv_absorb_secondary",
+          "part_unv_turtle_secondary",
+          "part_unv_resistant_secondary",
+          "part_unv_spike_secondary",
+          "part_eng_vagabond_secondary",
+          "part_eng_trigger_happy_secondary",
+          "part_eng_fleeting_secondary",
+          "part_eng_brimming_secondary",
+          "part_eng_amp_secondary",
+          "part_unv_utility_secondary",
+          "part_unv_pinpoint_secondary",
+          "part_unv_reflect_secondary"
+        ],
+        "unique": [
+          "part_unique_cindershelly"
+        ]
+      }
+    },
+    {
+      "rootKey": "ord_sr",
+      "inv": "ORD_SR",
+      "baseType": "inv'Weapon_SR'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "secondary_ele",
+        "secondary_ammo",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "ord_terminal_healing",
+      "inv": "ORD_TERMINAL_HEALING",
+      "baseType": "inv'terminal_gadget_healing'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "active_augment": [
+          "part_active_bogo",
+          "part_active_healer_on_the_go"
+        ]
+      }
+    },
+    {
+      "rootKey": "ord_turret_gadget",
+      "inv": "ord_turret_gadget",
+      "baseType": "inv'turret_gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "turret_weapon": [
+          "part_unique_beam_anchor"
+        ]
+      }
+    },
+    {
+      "rootKey": "overshield_booster_pickup",
+      "inv": "overshield_booster_pickup",
+      "baseType": "",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "pickup_cos_shieldbooster",
+      "inv": "Pickup_CoS_ShieldBooster",
+      "baseType": "",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "repair_kit",
+      "inv": "repair_kit",
+      "baseType": "",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "payload",
+        "element",
+        "primary_augment",
+        "secondary_augment",
+        "augment_element_resist",
+        "augment_element_immunity",
+        "augment_element_nova",
+        "augment_element_splat",
+        "firmware",
+        "endgame"
+      ],
+      "slotAllowlist": {
+        "vile": [
+          "part_vile"
+        ]
+      }
+    },
+    {
+      "rootKey": "shield",
+      "inv": "Shield",
+      "baseType": "",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "element",
+        "primary_augment",
+        "secondary_augment",
+        "firmware",
+        "endgame",
+        "unique",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "shield_armor_pickup",
+      "inv": "shield_armor_pickup",
+      "baseType": "",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "shield_booster_pickup",
+      "inv": "shield_booster_pickup",
+      "baseType": "",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "ted_ar",
+      "inv": "TED_AR",
+      "baseType": "inv'Weapon_AR'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "tediore_acc",
+        "tediore_secondary_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "secondary_ele",
+        "secondary_ammo",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "ted_enhancement",
+      "inv": "TED_Enhancement",
+      "baseType": "inv'Enhancement'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "body": [
+          "Part_Body_01_Common",
+          "Part_Body_02_Uncommon",
+          "Part_Body_03_Rare",
+          "Part_Body_04_Epic",
+          "Part_Body_05_Legendary"
+        ]
+      }
+    },
+    {
+      "rootKey": "ted_grenade_gadget",
+      "inv": "ted_grenade_gadget",
+      "baseType": "inv'grenade_gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "payload": [
+          "part_FaultyDetonator",
+          "part_PredatorDrone",
+          "part_Ordinance",
+          "part_urchin"
+        ],
+        "stat_augment": [
+          "part_stat_02_cooldown_reduction",
+          "part_stat_03_damage",
+          "part_stat_04_radius",
+          "part_stat_05_elemental_power",
+          "part_stat_06_crit_chance",
+          "part_stat_07_nuke",
+          "part_stat_08_force",
+          "part_stat_09_transfusion",
+          "part_stat_01_extra_charge"
+        ]
+      }
+    },
+    {
+      "rootKey": "ted_ps",
+      "inv": "TED_PS",
+      "baseType": "inv'Weapon_PS'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "tediore_acc",
+        "tediore_secondary_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "secondary_ele",
+        "secondary_ammo",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "ted_repair_kit",
+      "inv": "ted_repair_kit",
+      "baseType": "inv'repair_kit'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "primary_augment": [
+          "part_augment_unique_font",
+          "part_augment_unique_KillSpring"
+        ],
+        "payload": [
+          "part_payload_medium"
+        ],
+        "secondary_augment": [
+          "part_aug_D_Elemental_Resist_sec",
+          "part_aug_d_Lifesteal_sec",
+          "part_aug_u_AllDmg_on_use_sec",
+          "part_aug_D_Dmg_Reduction_On_Use_sec",
+          "part_aug_u_askill_cooldown_on_use_sec",
+          "part_aug_o_elemental_dmg_on_use_sec",
+          "part_aug_o_SplashDmg_on_use_sec",
+          "part_aug_o_reload_speed_on_use_sec",
+          "part_aug_u_move_speed_on_use_sec",
+          "part_aug_u_gadget_cooldown_on_use_sec",
+          "part_aug_o_melee_boost_on_use_sec",
+          "part_aug_o_fire_rate_on_use_sec"
+        ]
+      }
+    },
+    {
+      "rootKey": "ted_sg",
+      "inv": "TED_SG",
+      "baseType": "inv'Weapon_SG'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "tediore_acc",
+        "tediore_secondary_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "secondary_ele",
+        "secondary_ammo",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "ted_shield",
+      "inv": "ted_shield",
+      "baseType": "inv'Armor_Shield'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "element",
+        "primary_augment",
+        "secondary_augment",
+        "body_acc",
+        "firmware",
+        "endgame",
+        "unique"
+      ],
+      "slotAllowlist": {
+        "body": [
+          "part_body_ShieldBoi",
+          "part_body_timekeeper",
+          "part_body_Hopscotch",
+          "part_body_PocketBuddies"
+        ],
+        "element": [
+          "part_corrosive",
+          "part_normal"
+        ]
+      }
+    },
+    {
+      "rootKey": "ted_terminal_barrier",
+      "inv": "TED_TERMINAL_BARRIER",
+      "baseType": "inv'terminal_gadget_barrier'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "active_augment": [
+          "part_active_sit_rep"
+        ]
+      }
+    },
+    {
+      "rootKey": "ted_turret_gadget",
+      "inv": "ted_turret_gadget",
+      "baseType": "inv'turret_gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "terminal_gadget",
+      "inv": "Terminal_Gadget",
+      "baseType": "inv'Gadget'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "primary_augment",
+        "secondary_augment",
+        "enemy_augment",
+        "active_augment",
+        "firmware",
+        "endgame"
+      ],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "terminal_gadget_barrier",
+      "inv": "terminal_gadget_barrier",
+      "baseType": "inv'Terminal_Gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "terminal_gadget_combat",
+      "inv": "terminal_gadget_combat",
+      "baseType": "inv'Terminal_Gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "terminal_gadget_healing",
+      "inv": "terminal_gadget_healing",
+      "baseType": "inv'Terminal_Gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "tor_ar",
+      "inv": "TOR_AR",
+      "baseType": "inv'Weapon_AR'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "body_mag",
+        "secondary_ammo",
+        "secondary_ele",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "tor_enhancement",
+      "inv": "TOR_Enhancement",
+      "baseType": "inv'Enhancement'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "body": [
+          "Part_Body_01_Common",
+          "Part_Body_02_Uncommon",
+          "Part_Body_03_Rare",
+          "Part_Body_04_Epic",
+          "Part_Body_05_Legendary"
+        ]
+      }
+    },
+    {
+      "rootKey": "tor_grenade_gadget",
+      "inv": "tor_grenade_gadget",
+      "baseType": "inv'grenade_gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "element": [
+          "part_fire",
+          "part_normal"
+        ],
+        "payload": [
+          "payload_firepot"
+        ],
+        "body": [
+          "part_tor_slippy",
+          "body_flare"
+        ]
+      }
+    },
+    {
+      "rootKey": "tor_hw",
+      "inv": "TOR_HW",
+      "baseType": "inv'heavy_weapon_gadget'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "firmware",
+        "endgame",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": {
+        "barrel": [
+          "part_barrel_01_TED_SG_HeavyTurret",
+          "part_barrel_Javelin",
+          "part_barrel_DahlFather",
+          "part_barrel_Loiter",
+          "part_unique_barrel_02_ravenfire",
+          "part_unique_barrel_01_sidewinder"
+        ],
+        "barrel_acc": [
+          "part_barrel_02_b",
+          "part_barrel_02_c"
+        ],
+        "body_acc": [
+          "part_body_a",
+          "part_body_b",
+          "part_body_c"
+        ],
+        "firmware": [
+          "part_firmware_god_killer"
+        ]
+      }
+    },
+    {
+      "rootKey": "tor_ps",
+      "inv": "TOR_PS",
+      "baseType": "inv'Weapon_PS'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "body_mag",
+        "secondary_ammo",
+        "secondary_ele",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "tor_repair_kit",
+      "inv": "tor_repair_kit",
+      "baseType": "inv'repair_kit'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "primary_augment": [
+          "part_augment_unique_Outburst",
+          "part_augment_unique_ShinyWarPaint"
+        ],
+        "secondary_augment": [
+          "part_aug_D_Elemental_Resist_sec",
+          "part_aug_D_Elemental_Immunity_sec",
+          "part_aug_d_Lifesteal_sec",
+          "part_aug_D_Dmg_Reduction_On_Use_sec",
+          "part_aug_u_rep_kit_duration_sec",
+          "part_aug_u_AllDmg_on_use_sec",
+          "part_aug_u_askill_cooldown_on_use_sec",
+          "part_aug_o_elemental_dmg_on_use_sec",
+          "part_aug_o_SplashDmg_on_use_sec",
+          "part_aug_o_reload_speed_on_use_sec",
+          "part_aug_o_nova_blast_on_use_sec",
+          "part_aug_u_move_speed_on_use_sec",
+          "part_aug_u_gadget_cooldown_on_use_sec",
+          "part_aug_o_melee_boost_on_use_sec",
+          "part_aug_o_fire_rate_on_use_sec",
+          "part_aug_o_elemental_ground_splat_sec",
+          "part_aug_o_amp_next_shot_sec",
+          "part_aug_u_rep_kit_cd_reduction_sec"
+        ]
+      }
+    },
+    {
+      "rootKey": "tor_sg",
+      "inv": "TOR_SG",
+      "baseType": "inv'Weapon_SG'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "scope",
+        "scope_acc",
+        "grip",
+        "foregrip",
+        "body_mag",
+        "secondary_ammo",
+        "secondary_ele",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "tor_shield",
+      "inv": "tor_shield",
+      "baseType": "inv'Armor_Shield'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "body": [
+          "part_body_armor_compleat"
+        ],
+        "unique": [
+          "part_unique_firewerks",
+          "part_unique_hydrowerks"
+        ],
+        "primary_augment": [
+          "part_ra_missile_swarm_primary",
+          "part_ra_armor_strength_primary",
+          "part_ra_armor_segment_primary",
+          "part_ra_nova_segment_primary",
+          "part_ra_knockback_primary",
+          "part_ra_spunky_primary",
+          "part_ra_positive_reinforcement_primary",
+          "part_ra_heavy_plating_primary",
+          "part_ra_flanking_primary",
+          "part_unv_utility_primary",
+          "part_unv_turtle_primary",
+          "part_unv_sturdy_primary",
+          "part_unv_spike_primary",
+          "part_unv_resistant_primary",
+          "part_unv_reflect_primary",
+          "part_unv_healthy_primary",
+          "part_unv_evasive_primary",
+          "part_unv_capacity_primary",
+          "part_unv_adaptive_primary",
+          "part_unv_absorb_primary"
+        ]
+      }
+    },
+    {
+      "rootKey": "tor_terminal_combat",
+      "inv": "TOR_TERMINAL_COMBAT",
+      "baseType": "inv'terminal_gadget_combat'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "active_augment": [
+          "part_nova_bomb_active"
+        ]
+      }
+    },
+    {
+      "rootKey": "tor_turret_gadget",
+      "inv": "tor_turret_gadget",
+      "baseType": "inv'turret_gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "turret_gadget",
+      "inv": "turret_gadget",
+      "baseType": "inv'Gadget'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "element",
+        "turret_weapon",
+        "primary_augment",
+        "secondary_augment",
+        "firmware",
+        "endgame"
+      ],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "turret_weapon_basic",
+      "inv": "turret_weapon_basic",
+      "baseType": "inv'weapon_gadget_turret'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "secondary_augment",
+        "body_ele",
+        "underbarrel"
+      ],
+      "slotAllowlist": {
+        "secondary_augment": [
+          "turret_weapon_augment_basic_pierce"
+        ]
+      }
+    },
+    {
+      "rootKey": "turret_weapon_beam",
+      "inv": "turret_weapon_beam",
+      "baseType": "inv'weapon_gadget_turret'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "secondary_augment",
+        "body_ele",
+        "underbarrel"
+      ],
+      "slotAllowlist": {
+        "secondary_augment": [
+          "Part_TurretWeapon_Beam_Pierce"
+        ],
+        "underbarrel": [
+          "Part_TurretWeapon_Beam_Underbarrel"
+        ]
+      }
+    },
+    {
+      "rootKey": "turret_weapon_chaingun",
+      "inv": "turret_weapon_chaingun",
+      "baseType": "inv'weapon_gadget_turret'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "secondary_augment",
+        "body_ele",
+        "underbarrel"
+      ],
+      "slotAllowlist": {
+        "secondary_augment": [
+          "Part_TurretWeapon_Chaingun_Pierce"
+        ],
+        "underbarrel": [
+          "Part_TurretWeapon_Chaingun_Underbarrel"
+        ],
+        "body": [
+          "part_body"
+        ],
+        "body_ele": [
+          "part_normal"
+        ]
+      }
+    },
+    {
+      "rootKey": "turret_weapon_longrifle",
+      "inv": "turret_weapon_longrifle",
+      "baseType": "inv'weapon_gadget_turret'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "secondary_augment",
+        "body_ele",
+        "underbarrel"
+      ],
+      "slotAllowlist": {
+        "secondary_augment": [
+          "Part_TurretWeapon_LongRifle_Pierce"
+        ],
+        "underbarrel": [
+          "Part_TurretWeapon_Longrifle_Underbarrel"
+        ]
+      }
+    },
+    {
+      "rootKey": "turret_weapon_rocketlauncher",
+      "inv": "turret_weapon_rocketlauncher",
+      "baseType": "inv'weapon_gadget_turret'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "secondary_augment",
+        "body_ele",
+        "underbarrel"
+      ],
+      "slotAllowlist": {
+        "secondary_augment": [
+          "Part_TurretWeapon_RL_Pierce"
+        ],
+        "underbarrel": [
+          "Part_TurretWeapon_RL_Underbarrel"
+        ],
+        "body": [
+          "part_body"
+        ],
+        "body_ele": [
+          "part_normal"
+        ]
+      }
+    },
+    {
+      "rootKey": "turret_weapon_shotgun",
+      "inv": "turret_weapon_shotgun",
+      "baseType": "inv'weapon_gadget_turret'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "secondary_augment",
+        "body_ele",
+        "underbarrel"
+      ],
+      "slotAllowlist": {
+        "secondary_augment": [
+          "Part_TurretWeapon_Shotgun_Pierce"
+        ],
+        "underbarrel": [
+          "Part_TurretWeapon_SG_Underbarrel"
+        ],
+        "body": [
+          "part_body"
+        ],
+        "body_ele": [
+          "part_normal"
+        ]
+      }
+    },
+    {
+      "rootKey": "vla_ar",
+      "inv": "VLA_AR",
+      "baseType": "inv'Weapon_AR'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "body_bolt",
+        "scope",
+        "scope_acc",
+        "grip",
+        "underbarrel",
+        "underbarrel_acc",
+        "underbarrel_acc_vis",
+        "foregrip",
+        "secondary_ammo",
+        "secondary_ele",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "vla_enhancement",
+      "inv": "VLA_Enhancement",
+      "baseType": "inv'Enhancement'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "body": [
+          "Part_Body_01_Common",
+          "Part_Body_02_Uncommon",
+          "Part_Body_04_Epic",
+          "Part_Body_05_Legendary"
+        ]
+      }
+    },
+    {
+      "rootKey": "vla_grenade_gadget",
+      "inv": "vla_grenade_gadget",
+      "baseType": "inv'grenade_gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "payload": [
+          "part_Blockbuster",
+          "part_Barb"
+        ],
+        "body": [
+          "part_vla_Waterfall"
+        ]
+      }
+    },
+    {
+      "rootKey": "vla_hw",
+      "inv": "VLA_HW",
+      "baseType": "inv'heavy_weapon_gadget'",
+      "typeId": null,
+      "parttypes": [
+        "Body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "barrel_licensed",
+        "firmware",
+        "endgame",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": {
+        "barrel": [
+          "part_barrel_02_Splatoon",
+          "part_barrel_02_Flak",
+          "part_barrel_02_Quattro",
+          "part_unique_barrel_01_atlinggun"
+        ],
+        "body_acc": [
+          "part_body_d"
+        ],
+        "barrel_acc": [
+          "part_barrel_02_b"
+        ],
+        "pearl_stat": [
+          "Pearl_damage",
+          "Pearl_firerate",
+          "Pearl_handling"
+        ]
+      }
+    },
+    {
+      "rootKey": "vla_repair_kit",
+      "inv": "vla_repair_kit",
+      "baseType": "inv'repair_kit'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "primary_augment": [
+          "part_augment_unique_BloodIron",
+          "part_augment_unique_AdrenalinePump"
+        ]
+      }
+    },
+    {
+      "rootKey": "vla_shield",
+      "inv": "vla_shield",
+      "baseType": "inv'Armor_Shield'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {
+        "body": [
+          "part_body_armor_HeavyWeight",
+          "part_body_armor_Hoarder",
+          "part_body_armor_undershield"
+        ],
+        "primary_augment": [
+          "part_ra_spunky_primary",
+          "part_ra_missile_swarm_primary",
+          "part_ra_nova_segment_primary",
+          "part_ra_knockback_primary",
+          "part_ra_flanking_primary",
+          "part_ra_scavenger_primary"
+        ],
+        "secondary_augment": [
+          "part_ra_spunky_secondary",
+          "part_ra_missile_swarm_secondary",
+          "part_ra_nova_segment_secondary",
+          "part_ra_knockback_secondary",
+          "part_ra_flanking_secondary",
+          "part_unv_absorb_secondary"
+        ]
+      }
+    },
+    {
+      "rootKey": "vla_sm",
+      "inv": "VLA_SM",
+      "baseType": "inv'Weapon_SM'",
+      "typeId": null,
+      "parttypes": [
+        "Body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "body_bolt",
+        "scope",
+        "scope_acc",
+        "grip",
+        "underbarrel",
+        "underbarrel_acc",
+        "foregrip",
+        "secondary_ammo",
+        "secondary_ele",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "vla_sr",
+      "inv": "VLA_SR",
+      "baseType": "inv'Weapon_SR'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_acc",
+        "body_ele",
+        "barrel",
+        "barrel_acc",
+        "hyperion_secondary_acc",
+        "magazine",
+        "magazine_acc",
+        "magazine_ted_thrown",
+        "body_bolt",
+        "scope",
+        "scope_acc",
+        "grip",
+        "underbarrel",
+        "underbarrel_acc",
+        "foregrip",
+        "secondary_ammo",
+        "secondary_ele",
+        "pearl_elem",
+        "pearl_stat"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "vla_terminal_barrier",
+      "inv": "VLA_TERMINAL_BARRIER",
+      "baseType": "inv'terminal_gadget_barrier'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "vla_turret_gadget",
+      "inv": "vla_turret_gadget",
+      "baseType": "inv'turret_gadget'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "weapon",
+      "inv": "Weapon",
+      "baseType": "",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_ai_custombase",
+      "inv": "Weapon_AI_CustomBase",
+      "baseType": "inv'Weapon'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_ar",
+      "inv": "Weapon_AR",
+      "baseType": "inv'Weapon'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_brute_facelaser",
+      "inv": "Weapon_Brute_FaceLaser",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_dahlgrunt_crashflamer",
+      "inv": "Weapon_DahlGrunt_CrashFlamer",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_dahlgrunt_laserrifle",
+      "inv": "Weapon_DahlGrunt_LaserRifle",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_dahlgrunt_shoulderlaserrifle",
+      "inv": "Weapon_DahlGrunt_ShoulderLaserRifle",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_dahlgrunt_sprayer",
+      "inv": "Weapon_DahlGrunt_Sprayer",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_dahlmech_chaingun",
+      "inv": "Weapon_DahlMech_Chaingun",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_dahlmech_emp",
+      "inv": "Weapon_DahlMech_EMP",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_dahlmech_energygun",
+      "inv": "Weapon_DahlMech_EnergyGun",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "Body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_dahlmech_flamespitter",
+      "inv": "Weapon_DahlMech_FlameSpitter",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_dahlmech_flamespitterunderbarrel",
+      "inv": "Weapon_DahlMech_FlameSpitterUnderbarrel",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_dahlmech_grenadelauncher",
+      "inv": "Weapon_DahlMech_GrenadeLauncher",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "weapon_gadget_turret",
+      "inv": "weapon_gadget_turret",
+      "baseType": "inv'weapon'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": {}
+    },
+    {
+      "rootKey": "weapon_gunship_maingun",
+      "inv": "Weapon_GunShip_MainGun",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_meathead_chaingun",
+      "inv": "Weapon_Meathead_Chaingun",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_meathead_flamethrower",
+      "inv": "Weapon_Meathead_Flamethrower",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_meathead_rocket",
+      "inv": "Weapon_Meathead_Rocket",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_missionturret_chaingun",
+      "inv": "Weapon_MissionTurret_Chaingun",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_orderdrone",
+      "inv": "Weapon_OrderDrone",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_ps",
+      "inv": "Weapon_PS",
+      "baseType": "inv'Weapon'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_ripperturret_flamethrower",
+      "inv": "Weapon_RipperTurret_Flamethrower",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_ripperturret_rocket",
+      "inv": "Weapon_Ripperturret_Rocket",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_sg",
+      "inv": "Weapon_SG",
+      "baseType": "inv'Weapon'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_sm",
+      "inv": "Weapon_SM",
+      "baseType": "inv'Weapon'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_soldier_sprayer",
+      "inv": "Weapon_Soldier_Sprayer",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_splicearm_launcher",
+      "inv": "Weapon_SpliceArm_Launcher",
+      "baseType": "inv'heavy_weapon_gadget'",
+      "typeId": null,
+      "parttypes": [
+        "Body",
+        "body_ele"
+      ],
+      "slotAllowlist": {
+        "body": [
+          "part_body"
+        ],
+        "body_ele": [
+          "part_corrosive",
+          "part_cryo",
+          "part_fire",
+          "part_radiation",
+          "part_shock"
+        ]
+      }
+    },
+    {
+      "rootKey": "weapon_splicespiderjumbo_rocketgun",
+      "inv": "Weapon_SpliceSpiderJumbo_RocketGun",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_sr",
+      "inv": "Weapon_SR",
+      "baseType": "inv'Weapon'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_tediorearmy_framesprayerl",
+      "inv": "Weapon_TedioreArmy_FrameSprayerL",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_tediorearmy_framesprayerr",
+      "inv": "Weapon_TedioreArmy_FrameSprayerR",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_tediorearmy_sprayer",
+      "inv": "Weapon_TedioreArmy_Sprayer",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_tedioredigishotgun",
+      "inv": "Weapon_TedioreDigiShotgun",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_tedioreglider_flamethrower",
+      "inv": "Weapon_TedioreGlider_Flamethrower",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_tedioreglider_rapidlaser",
+      "inv": "Weapon_TedioreGlider_RapidLaser",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_tedioregliderarm_rocketlauncher",
+      "inv": "Weapon_TedioreGliderArm_RocketLauncher",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_tedioreglidercore_rocketlauncher",
+      "inv": "Weapon_TedioreGliderCore_RocketLauncher",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_tedioreturret_gatemission4",
+      "inv": "Weapon_TedioreTurret_GateMission4",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_tedioreturret_mg",
+      "inv": "Weapon_TedioreTurret_MG",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_tedioreturret_microplasticsmg",
+      "inv": "Weapon_TedioreTurret_MicroplasticsMG",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_tedioreturret_rapidlaser",
+      "inv": "Weapon_TedioreTurret_RapidLaser",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_tedioreturret_rocketlauncher",
+      "inv": "Weapon_TedioreTurret_RocketLauncher",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_turret_chaingun",
+      "inv": "Weapon_Turret_Chaingun",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_turret_dahlchaingun",
+      "inv": "Weapon_Turret_DahlChaingun",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_uberhead",
+      "inv": "Weapon_UberHead",
+      "baseType": "inv'Weapon_AI_CustomBase'",
+      "typeId": null,
+      "parttypes": [
+        "body",
+        "body_ele"
+      ],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_vehicle_mg",
+      "inv": "Weapon_Vehicle_MG",
+      "baseType": "inv'Weapon'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": null
+    },
+    {
+      "rootKey": "weapon_vehicle_rl",
+      "inv": "Weapon_Vehicle_RL",
+      "baseType": "inv'Weapon'",
+      "typeId": null,
+      "parttypes": [],
+      "slotAllowlist": null
+    }
+  ]
+}

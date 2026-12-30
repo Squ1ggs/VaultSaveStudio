@@ -1,0 +1,788 @@
+{
+  "format": "vault-save-studio-starter-library",
+  "version": 1,
+  "packId": "studio-tps",
+  "gameId": "tps",
+  "sourceKind": "studio",
+  "label": "Elpis armory",
+  "source": "Vault Save Studio",
+  "entries": [
+    {
+      "id": "studio-tps-0-48234",
+      "name": "Ack Ack",
+      "itemType": "Oz kit",
+      "manufacturer": "Vladof",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(CgAAAABRegAiFtR4QTAeTwDH/////////////wmHBcf/////GMc=)"
+    },
+    {
+      "id": "studio-tps-0-48233",
+      "name": "Astrotech",
+      "itemType": "Oz kit",
+      "manufacturer": "Hyperion",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(CgAAAADgBwAhFtJ4ITAeTwDH////////////PwqHBcf///+/GMc=)"
+    },
+    {
+      "id": "studio-tps-0-124939",
+      "name": "Blowfly",
+      "itemType": "Pistol",
+      "manufacturer": "Dahl",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game",
+        "Corrosive"
+      ],
+      "serial": "BLOZ(igAAAACA3gDAawE9AOPxtGFKwvSAZQTT//8VTDOYBPBAYJnFpIHl)"
+    },
+    {
+      "id": "studio-tps-0-125955",
+      "name": "Boganella",
+      "itemType": "Shotgun",
+      "manufacturer": "Scav",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(igAAAAAnsAABbIA9CuPxoMAKgOUApgLWAiwNWCKwDPCowLqD9QHm)"
+    },
+    {
+      "id": "studio-tps-0-125960",
+      "name": "Boomacorn",
+      "itemType": "Shotgun",
+      "manufacturer": "Jakobs",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(igAAAADrhQAADIE9EOPxAIAJACMAJgHWABgNWP//DfAQgNkAowHm)"
+    },
+    {
+      "id": "studio-tps-2-527364",
+      "name": "Boxxy",
+      "itemType": "SMG",
+      "manufacturer": "Tediore",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "DLC set 2",
+        "Shock"
+      ],
+      "serial": "BLOZ(igAAAACzFQJEkIABB+PxROEiwFUB0AJXAy4OXCG4APBYAATERQHw)"
+    },
+    {
+      "id": "studio-tps-0-125967",
+      "name": "Bullpup",
+      "itemType": "Shotgun",
+      "manufacturer": "Hyperion Old",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(igAAAABP+AAC7IE9EuPxtMBiAeMCJgOWAiwNWCKwDPDwwOKD9QLm)"
+    },
+    {
+      "id": "studio-tps-6-525317",
+      "name": "Celestial Baroness",
+      "itemType": "Class mod",
+      "manufacturer": "Hyperion",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "DLC set 6"
+      ],
+      "serial": "BLOZ(CgAAAAD2ogYCAAsIMDAezxPAEUAQwP///////////z8SAAFgAMA=)"
+    },
+    {
+      "id": "studio-tps-3-526337",
+      "name": "Celestial Doppelganger",
+      "itemType": "Class mod",
+      "manufacturer": "Hyperion",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "DLC set 3"
+      ],
+      "serial": "BLOZ(CgAAAACmCgMLAAMQMDAezxOAEAAPwP///////////z8SAApgAMA=)"
+    },
+    {
+      "id": "studio-tps-0-114723",
+      "name": "Celestial Enforcer",
+      "itemType": "Class mod",
+      "manufacturer": "Hyperion",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(CgAAAAC/sgAWD0aAIzAezxPAEUAQwP///////////z8SgBRBAMA=)"
+    },
+    {
+      "id": "studio-tps-0-114713",
+      "name": "Celestial Fragtrap",
+      "itemType": "Class mod",
+      "manufacturer": "Maliwan",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(CgAAAACtQAAKEDKA4zAezxPAEUAQwP///////////z8SAApCAMA=)"
+    },
+    {
+      "id": "studio-tps-0-114718",
+      "name": "Celestial Gladiator",
+      "itemType": "Class mod",
+      "manufacturer": "Vladof",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(CgAAAAD0ugAUDzyAQzAezxPAEUAQwP///////////z8SABRBAMA=)"
+    },
+    {
+      "id": "studio-tps-0-114708",
+      "name": "Celestial Lawbringer",
+      "itemType": "Class mod",
+      "manufacturer": "Jakobs",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(CgAAAACSYwAKDiiAAzEezxPAEUAQwP///////////z8SABRAAMA=)"
+    },
+    {
+      "id": "studio-tps-0-125965",
+      "name": "Conference Call",
+      "itemType": "Shotgun",
+      "manufacturer": "Hyperion",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game",
+        "Corrosive"
+      ],
+      "serial": "BLOZ(igAAAAAqIQACrIE9AuPxEMEqgHUBJgOWAiwOWCKwDPBIwcKDVQLm)"
+    },
+    {
+      "id": "studio-tps-0-123907",
+      "name": "Cryophobia",
+      "itemType": "Launcher",
+      "manufacturer": "Maliwan",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game",
+        "Cryo"
+      ],
+      "serial": "BLOZ(igAAAABKUgCBa4A8DuPxTEASgVQABQISCyQNSAiQDPAYQJGD5ADl)"
+    },
+    {
+      "id": "studio-tps-5-535608",
+      "name": "Cutie Killer",
+      "itemType": "SMG",
+      "manufacturer": "Scav",
+      "rarity": "Glitch",
+      "level": 30,
+      "tags": [
+        "DLC set 5",
+        "Fire"
+      ],
+      "serial": "BLOZ(igAAAACJZAVADIcFC+PxoOAqwFWB6wKXAy4BXCK41gA+AoQE6Ajw)"
+    },
+    {
+      "id": "studio-tps-0-124935",
+      "name": "Cyber Colt",
+      "itemType": "Pistol",
+      "manufacturer": "Jakobs",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "Base game",
+        "Shock"
+      ],
+      "serial": "BLOZ(igAAAAB88QDG6wA9EOPxIGBJwKKAZQHL/38VTP////8zYMHAcoHl)"
+    },
+    {
+      "id": "studio-tps-5-526337",
+      "name": "Data Scrubber",
+      "itemType": "Grenade mod",
+      "manufacturer": "Maliwan",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "DLC set 5"
+      ],
+      "serial": "BLOZ(CgAAAAC6xAUBAAMQ8DAez/+/AKEBBgXGE8YGxv+/BwYB4f//AOE=)"
+    },
+    {
+      "id": "studio-tps-6-525318",
+      "name": "Eridian Vanquisher · Baroness",
+      "itemType": "Class mod",
+      "manufacturer": "Hyperion",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "DLC set 6"
+      ],
+      "serial": "BLOZ(CgAAAACV3wYBAA0IMDAezxPAEUAQwP///////////z8SgBNAAMA=)"
+    },
+    {
+      "id": "studio-tps-0-122916",
+      "name": "Excalibastard",
+      "itemType": "Laser",
+      "manufacturer": "Hyperion Old",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game",
+        "Cryo"
+      ],
+      "serial": "BLOZ(igAAAACoEQCBigQ8EuPxJCGBQKKNpAAJBpIEJCNIDPBcI7FGwo3k)"
+    },
+    {
+      "id": "studio-tps-0-115753",
+      "name": "Fabled Tortoise",
+      "itemType": "Shield",
+      "manufacturer": "Pangolin",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(CgAAAAAEpQAPF1KIQzEejwgIBogDCCTI/////////z8oyP9/RMg=)"
+    },
+    {
+      "id": "studio-tps-5-536578",
+      "name": "Fast Talker",
+      "itemType": "SMG",
+      "manufacturer": "Scav",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "DLC set 5",
+        "Corrosive"
+      ],
+      "serial": "BLOZ(igAAAAAQHAVATAAGC+PxmOAqwHWA8AKXA64AXCG4/v8rIOTDlYDw)"
+    },
+    {
+      "id": "studio-tps-0-47130",
+      "name": "Fire Bee",
+      "itemType": "Grenade mod",
+      "manufacturer": "Vladof",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(CgAAAAC0dgADFDRwQTAezxhGAYYBhgNGBsYGxv//BwYZBh4GJsY=)"
+    },
+    {
+      "id": "studio-tps-0-125963",
+      "name": "Flakker",
+      "itemType": "Shotgun",
+      "manufacturer": "Torgue",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(igAAAAAGfwADbIE9DOPxPMEagJUB5gIWA6z//yawDPBQwZqEdQLm)"
+    },
+    {
+      "id": "studio-tps-5-535609",
+      "name": "Flayer",
+      "itemType": "Shotgun",
+      "manufacturer": "Jakobs",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "DLC set 5"
+      ],
+      "serial": "BLOZ(igAAAAB8/AUALIcFEePx1MAigDUJEAOWA6z//yaw/v9LAoyERQnw)"
+    },
+    {
+      "id": "studio-tps-0-47136",
+      "name": "Four Seasons",
+      "itemType": "Grenade mod",
+      "manufacturer": "Vladof",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(CgAAAAAIggAHFEBwQTAeTxmGAIYBxv9/BsYGxv//BwYZBh/GJsY=)"
+    },
+    {
+      "id": "studio-tps-0-48172",
+      "name": "Freedom",
+      "itemType": "Oz kit",
+      "manufacturer": "Hyperion",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(CgAAAAAecwAcFlh4ITAeTwDH////////////vwrHA8f///+/E8c=)"
+    },
+    {
+      "id": "studio-tps-0-133136",
+      "name": "Fridgia",
+      "itemType": "SMG",
+      "manufacturer": "Dahl",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "Base game",
+        "Cryo"
+      ],
+      "serial": "BLOZ(igAAAAB+fQBCDAJBAOPxzOAywHWFCwPXA64OXCK4DPBg4SLEZYnr)"
+    },
+    {
+      "id": "studio-tps-5-535585",
+      "name": "Glitch shotgun",
+      "itemType": "Shotgun",
+      "manufacturer": "Jakobs",
+      "rarity": "Glitch",
+      "level": 30,
+      "tags": [
+        "DLC set 5"
+      ],
+      "serial": "BLOZ(igAAAAD+SgUALIQFEePx1MAigIUACwOWA6z//yaw+gBGAYyEJQbr)"
+    },
+    {
+      "id": "studio-tps-5-535554",
+      "name": "Glitch sniper",
+      "itemType": "Sniper rifle",
+      "manufacturer": "Jakobs",
+      "rarity": "Glitch",
+      "level": 30,
+      "tags": [
+        "DLC set 5"
+      ],
+      "serial": "BLOZ(igAAAACH4gWBTIAFEePx1ABbAAYBjAIYBrD//ybA8AAqAfQDpgjs)"
+    },
+    {
+      "id": "studio-tps-5-535607",
+      "name": "Heartful Splodger",
+      "itemType": "Laser",
+      "manufacturer": "Dahl",
+      "rarity": "Glitch",
+      "level": 30,
+      "tags": [
+        "DLC set 5",
+        "Corrosive"
+      ],
+      "serial": "BLOZ(igAAAABEuQWA6oYFAePxLCCJQFKBhABJBpIDJP///QA2AowEyAjw)"
+    },
+    {
+      "id": "studio-tps-0-126985",
+      "name": "HellFire",
+      "itemType": "SMG",
+      "manufacturer": "Maliwan",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game",
+        "Fire"
+      ],
+      "serial": "BLOZ(igAAAADf8QBDLAE+DuPxBOE6wDWBJgMXBC4BXCG4DPCQ4frD1YHm)"
+    },
+    {
+      "id": "studio-tps-0-126984",
+      "name": "IVF",
+      "itemType": "SMG",
+      "manufacturer": "Tediore",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(igAAAABBbQBBDAE+BuPxTOEiwEWBxgJXA64NXCG4DPCU4QLE5YHm)"
+    },
+    {
+      "id": "studio-tps-0-121856",
+      "name": "Ice Scream",
+      "itemType": "Assault rifle",
+      "manufacturer": "Vladof",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "Base game",
+        "Cryo"
+      ],
+      "serial": "BLOZ(igAAAAAYcgDECoA7BOPxxAASAmQA5P//ESAJQBiADPAcANkEJAHk)"
+    },
+    {
+      "id": "studio-tps-0-125961",
+      "name": "Jack-o'-Cannon",
+      "itemType": "Shotgun",
+      "manufacturer": "Torgue",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(igAAAAAh/wADLIE9DOPxNMEagCUB5v+/Aqz//yaw/v9PgJmENQLm)"
+    },
+    {
+      "id": "studio-tps-5-535569",
+      "name": "Kaneda's Laser",
+      "itemType": "Launcher",
+      "manufacturer": "Tediore",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "DLC set 5"
+      ],
+      "serial": "BLOZ(igAAAAAdIgWCK4IFB+Px3EACgdQCMAJSCyQLSAiQ/v8bAnwB6ALw)"
+    },
+    {
+      "id": "studio-tps-5-535564",
+      "name": "Laser Disker",
+      "itemType": "Laser",
+      "manufacturer": "Tediore",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "DLC set 5",
+        "Explosive"
+      ],
+      "serial": "BLOZ(igAAAADbvQWDioEFB+PxOCGRQEICcADJBpIegP////8PAfQBOALw)"
+    },
+    {
+      "id": "studio-tps-0-47131",
+      "name": "Leech",
+      "itemType": "Grenade mod",
+      "manufacturer": "Maliwan",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(CgAAAABXFwAEFDZw4TAezxkGAYYBxgVGBoYGBhbGBwYaBiDGJ8Y=)"
+    },
+    {
+      "id": "studio-tps-0-131107",
+      "name": "Logan's Gun",
+      "itemType": "Pistol",
+      "manufacturer": "Hyperion",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(igAAAAAwEgDHawRAAuPxwGFqwpSH6QTT/////y+YCvDoYWLEhJDp)"
+    },
+    {
+      "id": "studio-tps-0-124941",
+      "name": "Maggie",
+      "itemType": "Pistol",
+      "manufacturer": "Jakobs",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(igAAAAAD1wDGqwE9EOPxrGFiwhSBxQTT/////zCYDPDgYbrEtIHl)"
+    },
+    {
+      "id": "studio-tps-0-121863",
+      "name": "Major Tom",
+      "itemType": "Assault rifle",
+      "manufacturer": "Dahl",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(igAAAACmKwDC6oA7AOPx1AD6AYQARAEQESAHQBaADPAkAGEENAHk)"
+    },
+    {
+      "id": "studio-tps-5-527363",
+      "name": "Naught",
+      "itemType": "Shield",
+      "manufacturer": "Tediore",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "DLC set 5"
+      ],
+      "serial": "BLOZ(CgAAAADSOAUDAQcYcDAeTwgIBkgDiALi/////////z8D4v//AuI=)"
+    },
+    {
+      "id": "studio-tps-0-123908",
+      "name": "Nukem",
+      "itemType": "Launcher",
+      "manufacturer": "Torgue",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(igAAAADWXACDi4A8DOPxBEEagXQAJQJSCyQLSAWQDPBEQSqD9ADl)"
+    },
+    {
+      "id": "studio-tps-0-125957",
+      "name": "Octo",
+      "itemType": "Shotgun",
+      "manufacturer": "Tediore",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(igAAAAARSgAErIA9BuPx/MASgKUAxgJWAywNWCaw/v8vgJGE5QHm)"
+    },
+    {
+      "id": "studio-tps-0-122904",
+      "name": "Ol' Rosie",
+      "itemType": "Laser",
+      "manufacturer": "Maliwan",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "Base game",
+        "Cryo"
+      ],
+      "serial": "BLOZ(igAAAAC3aACCCgM8DuPxQCGJQiKFZAoJFZIEJFVIDPBYISlGgozk)"
+    },
+    {
+      "id": "studio-tps-0-47132",
+      "name": "Pandemic",
+      "itemType": "Grenade mod",
+      "manufacturer": "Vladof",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(CgAAAAAfSwADFDhwQTAezxgGAYYBRgRGBsYGxv//BwYZBiDGJcY=)"
+    },
+    {
+      "id": "studio-tps-2-527360",
+      "name": "Party Line",
+      "itemType": "Shotgun",
+      "manufacturer": "Tediore",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "DLC set 2",
+        "Fire"
+      ],
+      "serial": "BLOZ(igAAAADbsAJBEIABB+Px/MASgCUA0AJWA6wNWCaw/v8HAJSEBQDw)"
+    },
+    {
+      "id": "studio-tps-5-535576",
+      "name": "Party Popper",
+      "itemType": "Pistol",
+      "manufacturer": "Scav",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "DLC set 5"
+      ],
+      "serial": "BLOZ(igAAAABzggXBC4MFC+PxSGA6wkQEEATT/38UTDOY/v8nAiwCaATw)"
+    },
+    {
+      "id": "studio-tps-0-44033",
+      "name": "Quasar",
+      "itemType": "Grenade mod",
+      "manufacturer": "Hyperion",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(CgAAAADehgACEQJYITAeTwADAYYBBgVGBsYMxv//B0YbBiAGAcM=)"
+    },
+    {
+      "id": "studio-tps-0-123904",
+      "name": "Rocketeer",
+      "itemType": "Launcher",
+      "manufacturer": "Tediore",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "Base game",
+        "Shock"
+      ],
+      "serial": "BLOZ(igAAAACcygCCC4A8BuPxcEACgQQAxQGSCqQMSAiQDPAEQJmDxADl)"
+    },
+    {
+      "id": "studio-tps-0-122890",
+      "name": "Savory Side Saber",
+      "itemType": "Laser",
+      "manufacturer": "Maliwan",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "Base game",
+        "Shock"
+      ],
+      "serial": "BLOZ(igAAAABj7wCCSgE8DuPxzCChQVKD5P+/DRIEJP//DfDcIAFG8ovk)"
+    },
+    {
+      "id": "studio-tps-0-115751",
+      "name": "Shooting Star",
+      "itemType": "Shield",
+      "manufacturer": "Scav",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(CgAAAAA0ngANF06IozAezwdIBUgDiCXI/////////390yP+/Pcg=)"
+    },
+    {
+      "id": "studio-tps-0-128008",
+      "name": "Skullmasher",
+      "itemType": "Sniper rifle",
+      "manufacturer": "Jakobs",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(igAAAABSwACBDIE+EOPx1ABbAOYAhwIYBrD//yTADPBUAZMDhgHn)"
+    },
+    {
+      "id": "studio-tps-0-47134",
+      "name": "Storm Front",
+      "itemType": "Grenade mod",
+      "manufacturer": "Vladof",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(CgAAAAAsHAADFDxwQTAezxiGAIYBBgVGBsYGxv//BwYZBh9GJsY=)"
+    },
+    {
+      "id": "studio-tps-0-125964",
+      "name": "Striker",
+      "itemType": "Shotgun",
+      "manufacturer": "Jakobs",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(igAAAAA7KQAAjIE9EOPx1MAigIUBBgOWA6z//ySwDPBMwSqEZQLm)"
+    },
+    {
+      "id": "studio-tps-0-128005",
+      "name": "The Machine",
+      "itemType": "Sniper rifle",
+      "manufacturer": "Vladof",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(igAAAAA4AQCErIA+BOPxJAFLgKMARwDYADAOYCTADPAswKmAQwHn)"
+    },
+    {
+      "id": "studio-tps-0-115756",
+      "name": "The Sham",
+      "itemType": "Shield",
+      "manufacturer": "Vladof",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(CgAAAAAlmwASF1iIQzAezwdIBUgDyCHI/////////z8nyP9/Mcg=)"
+    },
+    {
+      "id": "studio-tps-5-535565",
+      "name": "Thunderfire",
+      "itemType": "Laser",
+      "manufacturer": "Maliwan",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "DLC set 5",
+        "Shock"
+      ],
+      "serial": "BLOZ(igAAAABMqgWCqoEFD+PxMCGZQFICUACJBhIEJP////8LAkQBeALw)"
+    },
+    {
+      "id": "studio-tps-0-125959",
+      "name": "Too Scoops",
+      "itemType": "Shotgun",
+      "manufacturer": "Jakobs",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "Base game",
+        "Cryo"
+      ],
+      "serial": "BLOZ(igAAAADOsQAA7IA9EOPxFIAxAHMAJgEWAhgPWP//DfAkgOkAwwHm)"
+    },
+    {
+      "id": "studio-tps-0-126978",
+      "name": "Torrent",
+      "itemType": "SMG",
+      "manufacturer": "Dahl",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(igAAAAB4ywBCTAA+AOPxEKAxwFWA5v//A64NXCK4DPAYoCHEZYHm)"
+    },
+    {
+      "id": "studio-tps-0-122889",
+      "name": "Vibra-Pulse",
+      "itemType": "Laser",
+      "manufacturer": "Maliwan",
+      "rarity": "",
+      "level": 30,
+      "tags": [
+        "Base game",
+        "Shock"
+      ],
+      "serial": "BLOZ(igAAAAAe8gCCKgE8DuPxwCCZQBKDRACJBhIEJP//DfDIIPFF0ovk)"
+    },
+    {
+      "id": "studio-tps-0-115758",
+      "name": "Chimera · Anshin adaptive shield",
+      "itemType": "Shield",
+      "manufacturer": "Anshin",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game"
+      ],
+      "serial": "BLOZ(CgAAAAC7kgAUF1yIYzEezwdIBUgDSCPI/////////38uyP+/Q8g=)"
+    },
+    {
+      "id": "studio-tps-0-122907",
+      "name": "ZX-1",
+      "itemType": "Laser",
+      "manufacturer": "Dahl",
+      "rarity": "Legendary",
+      "level": 30,
+      "tags": [
+        "Base game",
+        "Fire"
+      ],
+      "serial": "BLOZ(igAAAADx4wCAagM8AOPxoCFJQ6KGZA0JGxIDJP////+3IWlGwozk)"
+    }
+  ]
+}

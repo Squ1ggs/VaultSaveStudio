@@ -1,0 +1,194 @@
+{
+  "gd_gladiator": {
+    "name": "Athena",
+    "branches": [
+      ["Main", [
+        [0, [[1, "GD_Gladiator_Skills.ActionSkill.Skill_Gladiator", "Kinetic Aspis", 1]]]
+      ]],
+      ["Phalanx", [
+        [0, [[0, "GD_Gladiator_Skills.Phalanx.Invictus", "Invictus", 5], [2, "GD_Gladiator_Skills.Phalanx.Ephodos", "Ephodos", 5]]],
+        [5, [[0, "GD_Gladiator_Skills.Phalanx.Vanguard", "Vanguard", 5], [2, "GD_Gladiator_Skills.Phalanx.HoldTheLine", "Hold the Line", 5]]],
+        [10, [[1, "GD_Gladiator_Skills.Phalanx.PrismaticAegis", "Prismatic Aegis", 1]]],
+        [11, [[0, "GD_Gladiator_Skills.Phalanx.UnitedFront", "United Front", 5], [1, "GD_Gladiator_Skills.Phalanx.Clear", "Clear!", 1], [2, "GD_Gladiator_Skills.Phalanx.Stalwart", "Stalwart", 5]]],
+        [16, [[0, "GD_Gladiator_Skills.Phalanx.ReturningFire", "Return Fire", 5], [2, "GD_Gladiator_Skills.Phalanx.PrepareForGlory", "Prepare for Glory", 5]]],
+        [21, [[1, "GD_Gladiator_Skills.Phalanx.User", "Wrath of the Goddess", 1]]]
+      ]],
+      ["Xiphos", [
+        [0, [[0, "GD_Gladiator_Skills.Xiphos.Gun-kata", "Gun Kata", 5], [2, "GD_Gladiator_Skills.Xiphos.ClarityOfPurpose", "Clarity of Purpose", 5]]],
+        [5, [[0, "GD_Gladiator_Skills.Xiphos.Mercurial", "Mercurial", 5], [2, "GD_Gladiator_Skills.Xiphos.FinalVictory", "Omega-Senshu", 5]]],
+        [10, [[1, "GD_Gladiator_Skills.Xiphos.Rend", "Rend", 1]]],
+        [11, [[0, "GD_Gladiator_Skills.Xiphos.Bloodlust", "Bloodlust", 5], [1, "GD_Gladiator_Skills.Xiphos.Epicenter", "Epicenter", 1], [2, "GD_Gladiator_Skills.Xiphos.Tear", "Tear", 5]]],
+        [16, [[0, "GD_Gladiator_Skills.Xiphos.YouveGotRedonYou", "You've Got Red on You", 5], [2, "GD_Gladiator_Skills.Xiphos.FuryOfTheArena", "Fury of the Arena", 5]]],
+        [21, [[1, "GD_Gladiator_Skills.Xiphos.BladeSurge", "Blood Rush", 1]]]
+      ]],
+      ["Ceraunic Storm", [
+        [0, [[0, "GD_Gladiator_Skills.CeraunicStorm.StormWeaving", "Storm Weaving", 4], [2, "GD_Gladiator_Skills.CeraunicStorm.Maelstrom", "Maelstrom", 1]]],
+        [5, [[0, "GD_Gladiator_Skills.CeraunicStorm.GatheringTempest", "Gathering Tempest", 5], [2, "GD_Gladiator_Skills.CeraunicStorm.Conduit_V2", "Conduit", 5]]],
+        [10, [[1, "GD_Gladiator_Skills.CeraunicStorm.Smite_V2", "Smite", 1], [2, "GD_Gladiator_Skills.CeraunicStorm.Unrelenting", "Unrelenting", 5]]],
+        [11, [[0, "GD_Gladiator_Skills.CeraunicStorm.Superconductor", "Superconductor", 5], [1, "GD_Gladiator_Skills.CeraunicStorm.ZeusRage", "Zeus' Rage", 1], [2, "GD_Gladiator_Skills.CeraunicStorm.ElementalBarrage", "Elemental Barrage", 5]]],
+        [16, [[0, "GD_Gladiator_Skills.CeraunicStorm.Overload", "Overload", 5], [2, "GD_Gladiator_Skills.CeraunicStorm.FlashFreeze", "Flash Freeze", 5]]],
+        [21, [[1, "GD_Gladiator_Skills.CeraunicStorm.HadesShackles", "Hades' Shackles", 1]]]
+      ]]
+    ]
+  },
+  "gd_enforcer": {
+    "name": "Wilhelm",
+    "branches": [
+      ["Action Skill", [
+        [0, [[1, "GD_Enforcer_Skills.ActionSkill.Skill_AirPower", "Wolf and Saint", 1]]]
+      ]],
+      ["Hunter-Killer", [
+        [0, [[0, "GD_Enforcer_Skills.HunterKiller.Afterburner", "Afterburner", 5], [2, "GD_Enforcer_Skills.HunterKiller.FireSupport", "Fire Support", 5]]],
+        [5, [[0, "GD_Enforcer_Skills.HunterKiller.VenomBolts", "Venom Bolts", 5], [2, "GD_Enforcer_Skills.HunterKiller.Suppression", "Suppression", 5]]],
+        [10, [[1, "GD_Enforcer_Skills.HunterKiller.LaserGuided", "Laser Guided", 1]]],
+        [11, [[0, "GD_Enforcer_Skills.HunterKiller.RollingThunder", "Rolling Thunder", 5], [1, "GD_Enforcer_Skills.HunterKiller.KillSwitch", "Kill Switch", 1], [2, "GD_Enforcer_Skills.HunterKiller.Scramble", "Scramble", 5]]],
+        [16, [[0, "GD_Enforcer_Skills.HunterKiller.ColdWar", "Cold War", 5], [2, "GD_Enforcer_Skills.HunterKiller.Escalation", "Escalation", 5]]],
+        [21, [[1, "GD_Enforcer_Skills.HunterKiller.OmegaStrike", "Omega Strike", 1]]]
+      ]],
+      ["Cyber Commando", [
+        [0, [[0, "GD_Enforcer_Skills.CyberCommando.LezerFighter", "Laser Focus", 5], [2, "GD_Enforcer_Skills.CyberCommando.ManandMachine", "Man and Machine", 5]]],
+        [5, [[0, "GD_Enforcer_Skills.CyberCommando.FirsttoFight", "First to Fight", 5], [2, "GD_Enforcer_Skills.CyberCommando.HyZ33TargetingScope", "Targeting Scope", 5]]],
+        [10, [[1, "GD_Enforcer_Skills.CyberCommando.PowerFist", "Power Fist", 1]]],
+        [11, [[0, "GD_Enforcer_Skills.CyberCommando.EmergencyResponse", "Emergency Response", 5], [1, "GD_Enforcer_Skills.CyberCommando.ShockAbsorbers", "Shock Absorbers", 1], [2, "GD_Enforcer_Skills.CyberCommando.DivertPower", "Divert Power", 5]]],
+        [16, [[0, "GD_Enforcer_Skills.CyberCommando.DeathFromAbove", "Meteor Slam", 5], [2, "GD_Enforcer_Skills.CyberCommando.WelcomeToTheGunShow", "Welcome to the Gun Show", 5]]],
+        [21, [[1, "GD_Enforcer_Skills.CyberCommando.VengeanceCannon", "Vengeance Cannon", 1]]]
+      ]],
+      ["Dreadnought", [
+        [0, [[0, "GD_Enforcer_Skills.Dreadnought.AuxillaryTanks", "Auxiliary Tanks", 5], [2, "GD_Enforcer_Skills.Dreadnought.Fortify", "Fortify", 5]]],
+        [5, [[0, "GD_Enforcer_Skills.Dreadnought.Energize", "Energize", 5], [2, "GD_Enforcer_Skills.Dreadnought.Heatsinks", "Heatsinks", 5]]],
+        [10, [[1, "GD_Enforcer_Skills.Dreadnought.TerminationProtocols", "Termination Protocols", 1]]],
+        [11, [[0, "GD_Enforcer_Skills.Dreadnought.RapidReinforcement", "Rapid Reinforcement", 5], [1, "GD_Enforcer_Skills.Dreadnought.ZeroHour", "Zero Hour", 1], [2, "GD_Enforcer_Skills.Dreadnought.HazmatContainmentSystems", "Hazmat Containment System", 5]]],
+        [16, [[0, "GD_Enforcer_Skills.Dreadnought.KineticArmor", "Kinetic Armor", 5], [2, "GD_Enforcer_Skills.Dreadnought.HardToKill", "Hard to Kill", 5]]],
+        [21, [[1, "GD_Enforcer_Skills.Dreadnought.Overcharge", "Overcharge", 1]]]
+      ]]
+    ]
+  },
+  "gd_lawbringer": {
+    "name": "Nisha",
+    "branches": [
+      ["Action Skill", [
+        [0, [[1, "GD_Lawbringer_Skills.ActionSkill.Skill_Showdown", "Showdown", 1]]]
+      ]],
+      ["Law & Order", [
+        [0, [[0, "GD_Lawbringer_Skills.Order.LAW", "Law", 4], [2, "GD_Lawbringer_Skills.Order.Order", "Order", 1]]],
+        [5, [[0, "GD_Lawbringer_Skills.Order.TheThirdDegree", "The Third Degree", 5], [1, "GD_Lawbringer_Skills.Order.RoughRider", "Rough Rider", 1], [2, "GD_Lawbringer_Skills.Order.Wanted", "Wanted", 5]]],
+        [10, [[1, "GD_Lawbringer_Skills.Order.Discipline", "Discipline", 1]]],
+        [11, [[0, "GD_Lawbringer_Skills.Order.DueProcess", "Due Process", 5], [1, "GD_Lawbringer_Skills.Order.BloodOfTheGuilty", "Blood of the Guilty", 1], [2, "GD_Lawbringer_Skills.Order.Jurisdiction", "Jurisdiction", 5]]],
+        [16, [[0, "GD_Lawbringer_Skills.Order.NoPainNoGain", "No Pain, No Gain", 5], [2, "GD_Lawbringer_Skills.Order.RarinToGo", "Rarin' to Go", 5]]],
+        [21, [[1, "GD_Lawbringer_Skills.Order.ThunderCrackdown", "Thunder Crackdown", 1]]]
+      ]],
+      ["Fan the Hammer", [
+        [0, [[0, "GD_Lawbringer_Skills.FanTheHammer.SaddleUp", "Saddle Up", 5], [2, "GD_Lawbringer_Skills.FanTheHammer.Ruthless", "Ruthless", 5]]],
+        [5, [[0, "GD_Lawbringer_Skills.FanTheHammer.MagnificentSix", "Magnificent Six", 5], [2, "GD_Lawbringer_Skills.FanTheHammer.BottledCourage", "Bottled Courage", 5]]],
+        [10, [[1, "GD_Lawbringer_Skills.FanTheHammer.ShortFused", "Short Fused", 1]]],
+        [11, [[0, "GD_Lawbringer_Skills.FanTheHammer.FasterNYou", "Faster 'n You", 5], [1, "GD_Lawbringer_Skills.FanTheHammer.Pickpocket", "Pickpocket", 1], [2, "GD_Lawbringer_Skills.FanTheHammer.Gunslinger", "Gunslinger", 5]]],
+        [16, [[0, "GD_Lawbringer_Skills.FanTheHammer.HellsCominWithMe", "Hell's Comin' with Me!", 5], [2, "GD_Lawbringer_Skills.FanTheHammer.HighNoon", "High Noon", 5]]],
+        [21, [[1, "GD_Lawbringer_Skills.FanTheHammer.OneForEachOfYa", "One for Each of Ya", 1]]]
+      ]],
+      ["The Riflewoman", [
+        [0, [[0, "GD_Lawbringer_Skills.Riflewoman.SnapShot", "Snap Shot", 5], [2, "GD_Lawbringer_Skills.Riflewoman.BonaFideGrit", "Bona Fide Grit", 5]]],
+        [5, [[0, "GD_Lawbringer_Skills.Riflewoman.QuickShot", "Quick Shot", 5], [2, "GD_Lawbringer_Skills.Riflewoman.Unchained", "Unchained", 5]]],
+        [10, [[1, "GD_Lawbringer_Skills.Riflewoman.FistfulOfBullets", "Fistful of Bullets", 1]]],
+        [11, [[0, "GD_Lawbringer_Skills.Riflewoman.CrackShot", "Crack Shot", 5], [1, "GD_Lawbringer_Skills.Riflewoman.Impatience", "Impatience", 1], [2, "GD_Lawbringer_Skills.Riflewoman.HotLead", "Hot Lead", 5]]],
+        [16, [[0, "GD_Lawbringer_Skills.Riflewoman.TrickShot", "Trick Shot", 5], [2, "GD_Lawbringer_Skills.Riflewoman.Tombstone", "Tombstone", 5]]],
+        [21, [[1, "GD_Lawbringer_Skills.Riflewoman.TheUnforgiven", "The Unforgiven", 1]]]
+      ]]
+    ]
+  },
+  "gd_prototype": {
+    "name": "Claptrap",
+    "branches": [
+      ["Main", [
+        [0, [[1, "GD_Prototype_Skills_GBX.ActionSkill.Skill_VaultHunterEXE", "VaultHunter.EXE", 1]]]
+      ]],
+      ["Boomtrap", [
+        [0, [[0, "GD_Prototype_Skills.Boomtrap.DropTheHammer", "Drop the Hammer", 5], [2, "GD_Prototype_Skills.Boomtrap.KillBot", "Killbot", 5]]],
+        [5, [[0, "GD_Prototype_Skills.Boomtrap.CoincidentalCombustion", "Coincidental Combustion", 5], [2, "GD_Prototype_Skills.Boomtrap.Repulsive", "Repulsive", 5]]],
+        [10, [[1, "GD_Prototype_Skills.Boomtrap.SecondWindByTediore", "Second Wind (by Tediore)", 1]]],
+        [11, [[0, "GD_Prototype_Skills.Boomtrap.LoadNSplode", "Load 'n' Splode", 5], [1, "GD_Prototype_Skills.Boomtrap.IAmRubberYouAreGlue", "I Am Rubber, You Are Glue", 1], [2, "GD_Prototype_Skills.Boomtrap.StartWithABang", "Start with a Bang", 5]]],
+        [16, [[0, "GD_Prototype_Skills.Boomtrap.HyperionPunch", "Hyperion Punch", 5], [2, "GD_Prototype_Skills.Boomtrap.OneLastThing", "One Last Thing", 5]]],
+        [21, [[1, "GD_Prototype_Skills.Boomtrap.LivinNearTheEdge", "Livin' Near the Edge", 1]]]
+      ]],
+      ["I Love You Guys!", [
+        [0, [[0, "GD_Prototype_Skills.ILoveYouGuys.BestBuds4Life", "Best Buds 4 Life", 5], [2, "GD_Prototype_Skills.ILoveYouGuys.ManiacalLaughter", "Maniacal Laughter", 5]]],
+        [5, [[0, "GD_Prototype_Skills.ILoveYouGuys.ThroughThickAndThin", "Through Thick and Thin", 5], [1, "GD_Prototype_Skills.ILoveYouGuys.KickHimWhileHesDown", "Kick Him While He's Down", 1], [2, "GD_Prototype_Skills.ILoveYouGuys.AllTheThingsAreAwesome", "All the Things are Awesome!", 5]]],
+        [10, [[1, "GD_Prototype_Skills.ILoveYouGuys.YoureGOINGTOLOVEME", "You're... GOING TO LOVE ME!!", 1]]],
+        [11, [[0, "GD_Prototype_Skills.ILoveYouGuys.WaxOffWaxOn", "Wax Off, Wax On", 5], [1, "GD_Prototype_Skills.ILoveYouGuys.ItsATrapCard", "It's a Trap... Card", 1], [2, "GD_Prototype_Skills.ILoveYouGuys.PainSimulatorIsPainful", "Pain Simulator is Painful", 5]]],
+        [16, [[0, "GD_Prototype_Skills.ILoveYouGuys.KickHimWhileHesUp", "Kick Him While He's Up", 5], [2, "GD_Prototype_Skills.ILoveYouGuys.OrganizedGunsAreHappyGuns", "Organized Guns are Happy Guns", 5]]],
+        [21, [[1, "GD_Prototype_Skills.ILoveYouGuys.HighFivesGuys", "HIGH FIVES GUYS", 1]]]
+      ]],
+      ["Fragmented Fragtrap", [
+        [0, [[0, "GD_Prototype_Skills.Fragmented.AllTheGuns", "All the Guns", 1], [1, "GD_Prototype_Skills.Fragmented.FuzzyLogic", "Fuzzy Logic", 3], [2, "GD_Prototype_Skills.Fragmented.SafetyFirst", "Safety First", 1]]],
+        [5, [[0, "GD_Prototype_Skills.Fragmented.SurprisedStabalize", "Surprised? Stabilize!", 5], [1, "GD_Prototype_Skills.Fragmented.RopeADerp", "Rope-a-Derp", 1], [2, "GD_Prototype_Skills.Fragmented.BlueShell", "Blue Shell", 5]]],
+        [10, [[1, "GD_Prototype_Skills.Fragmented.Tripleclocked", "Tripleclocked", 1]]],
+        [11, [[0, "GD_Prototype_Skills.Fragmented.GrenadeVent", "Grenade Vent", 5], [1, "GD_Prototype_Skills.Fragmented.ElementOfSurprise", "Element of Surprise", 1], [2, "GD_Prototype_Skills.Fragmented.DeathMachine", "Death Machine", 5]]],
+        [16, [[0, "GD_Prototype_Skills.Fragmented.CryogenicExhaustManifold", "Cryogenic Exhaust Manifold", 5], [2, "GD_Prototype_Skills.Fragmented.FloatLikeABee", "Float like a Bee", 5]]],
+        [21, [[1, "GD_Prototype_Skills.Fragmented.RainbowCoolant", "Rainbow Coolant", 1]]]
+      ]]
+    ]
+  },
+  "quince_doppel": {
+    "name": "Jack",
+    "branches": [
+      ["Action Skill", [
+        [0, [[1, "Quince_Doppel_Skills.ActionSkill.Skill_SummonDigiJack", "Expendable Assets", 1]]]
+      ]],
+      ["The Hero Of This Story", [
+        [0, [[0, "Quince_Doppel_Hero.Skills.BestFootForward", "Best Foot Forward", 5], [2, "Quince_Doppel_Hero.Skills.Bolster", "Bolster", 5]]],
+        [5, [[0, "Quince_Doppel_Hero.Skills.JustCompensation", "Just Compensation", 5], [1, "Quince_Doppel_Hero.Skills.YouHaveMyShield", "You Have My Shield", 1], [2, "Quince_Doppel_Hero.Skills.TakeTheirFreedom", "Take Their Freedom", 5]]],
+        [10, [[1, "Quince_Doppel_Hero.Skills.JacksCache", "Jack's Cache", 1], [2, "Quince_Doppel_Hero.Skills.Inspire", "Inspire", 1]]],
+        [11, [[0, "Quince_Doppel_Hero.Skills.HeroPose", "Hero Pose", 5], [1, "Quince_Doppel_Hero.Skills.OnMyMark", "On My Mark", 1], [2, "Quince_Doppel_Hero.Skills.LeanOnMe", "Lean on Me", 5]]],
+        [16, [[0, "Quince_Doppel_Hero.Skills.Persistence", "Persistence", 5], [2, "Quince_Doppel_Hero.Skills.Resolute", "Resolute", 5]]],
+        [21, [[1, "Quince_Doppel_Hero.Skills.PromotetheRanks", "Promote the Ranks", 1]]]
+      ]],
+      ["Greater Good", [
+        [0, [[0, "Quince_Doppel_GreaterGood.Skills.Integrity", "Integrity", 5], [2, "Quince_Doppel_GreaterGood.Skills.Collaborate", "Collaborate", 5]]],
+        [5, [[0, "Quince_Doppel_GreaterGood.Skills.Synergy", "Synergy", 5], [1, "Quince_Doppel_GreaterGood.Skills.Diversify", "Diversify", 1], [2, "Quince_Doppel_GreaterGood.Skills.Teamwork", "Teamwork", 5]]],
+        [10, [[1, "Quince_Doppel_GreaterGood.Skills.Commitment", "Commitment", 1]]],
+        [11, [[0, "Quince_Doppel_GreaterGood.Skills.Winning", "Winning", 5], [1, "Quince_Doppel_GreaterGood.Skills.Accountability", "Accountability", 1], [2, "Quince_Doppel_GreaterGood.Skills.Optimism", "Optimism", 5]]],
+        [16, [[0, "Quince_Doppel_GreaterGood.Skills.Believe", "Believe", 5], [1, "Quince_Doppel_GreaterGood.Skills.Potential", "Potential", 1], [2, "Quince_Doppel_GreaterGood.Skills.Delegation", "Delegation", 5]]],
+        [21, [[1, "Quince_Doppel_GreaterGood.Skills.Leadership", "Leadership", 1]]]
+      ]],
+      ["Free Enterprise", [
+        [0, [[0, "Quince_Doppel_FreeEnterprise.Skills.HighFrequencyTrading", "High-Frequency Trading", 5], [2, "Quince_Doppel_FreeEnterprise.Skills.Incentives", "Incentives", 5]]],
+        [5, [[0, "Quince_Doppel_FreeEnterprise.Skills.CompoundInterest", "Compound Interest", 5], [2, "Quince_Doppel_FreeEnterprise.Skills.MarginalBenefit", "Marginal Benefit", 5]]],
+        [10, [[1, "Quince_Doppel_FreeEnterprise.Skills.MoneyIsPower", "Money is Power", 1]]],
+        [11, [[0, "Quince_Doppel_FreeEnterprise.Skills.CompanyMan", "Company Man", 5], [1, "Quince_Doppel_FreeEnterprise.Skills.Merger", "Merger", 1], [2, "Quince_Doppel_FreeEnterprise.Skills.TaxationofTradeRoutes", "Taxation of Trade Routes", 5]]],
+        [16, [[0, "Quince_Doppel_FreeEnterprise.Skills.AbsoluteAdvantage", "Absolute Advantage", 5], [1, "Quince_Doppel_FreeEnterprise.Skills.LaserSurplus", "Laser Surplus", 1], [2, "Quince_Doppel_FreeEnterprise.Skills.SupplyAndDemand", "Supply and Demand", 5]]],
+        [21, [[1, "Quince_Doppel_FreeEnterprise.Skills.SponsoredBy", "Sponsored By...", 1]]]
+      ]]
+    ]
+  },
+  "crocus_baroness": {
+    "name": "Aurelia",
+    "branches": [
+      ["Action Skill", [
+        [0, [[1, "Crocus_Baroness_ActionSkill.ActionSkill.Skill_ColdAsIce", "Cold as Ice", 1]]]
+      ]],
+      ["The Huntress", [
+        [0, [[0, "Crocus_Baroness_Huntress.Skills.Markswoman", "Markswoman", 5], [2, "Crocus_Baroness_Huntress.Skills.OnlyTheBest", "Only the Best", 5]]],
+        [5, [[0, "Crocus_Baroness_Huntress.Skills.CullingTheHerd", "Culling the Herd", 5], [1, "Crocus_Baroness_Huntress.Skills.LongRangeKiller", "Long Range Killer", 1], [2, "Crocus_Baroness_Huntress.Skills.WarningShot", "Warning Shot", 5]]],
+        [10, [[1, "Crocus_Baroness_Huntress.Skills.SilverLining", "Silver Lining", 1]]],
+        [11, [[0, "Crocus_Baroness_Huntress.Skills.INeverMiss", "I Never Miss", 5], [1, "Crocus_Baroness_Huntress.Skills.MagicBullet", "Magic Bullet", 1], [2, "Crocus_Baroness_Huntress.Skills.WaitForIt", "Wait for It...", 5]]],
+        [16, [[0, "Crocus_Baroness_Huntress.Skills.LargeCalibur", "Large Caliber", 5], [2, "Crocus_Baroness_Huntress.Skills.PrudentPrudence", "Prudent Prudence", 5]]],
+        [21, [[1, "Crocus_Baroness_Huntress.Skills.CustomLoads", "Custom Loads", 1]]]
+      ]],
+      ["Cold Money", [
+        [0, [[0, "Crocus_Baroness_ColdMoney.Skills.Avalanche", "Avalanche", 5], [2, "Crocus_Baroness_ColdMoney.Skills.BitterRiposte", "Bitter Riposte", 5]]],
+        [5, [[0, "Crocus_Baroness_ColdMoney.Skills.ShortSummer", "Short Summer", 5], [1, "Crocus_Baroness_ColdMoney.Skills.WintersFury", "Winter's Fury", 1], [2, "Crocus_Baroness_ColdMoney.Skills.FrigidTouch", "Frigid Touch", 5]]],
+        [10, [[1, "Crocus_Baroness_ColdMoney.Skills.FragmentRain", "Fragment Rain", 1]]],
+        [11, [[0, "Crocus_Baroness_ColdMoney.Skills.Frostbite", "Frostbite", 5], [1, "Crocus_Baroness_ColdMoney.Skills.PolarVortex", "Polar Vortex", 1], [2, "Crocus_Baroness_ColdMoney.Skills.ColdAdvance", "Cold Advance", 5]]],
+        [16, [[0, "Crocus_Baroness_ColdMoney.Skills.Whiteout", "Whiteout", 5], [2, "Crocus_Baroness_ColdMoney.Skills.WintersVeil", "Winter's Veil", 5]]],
+        [21, [[1, "Crocus_Baroness_ColdMoney.Skills.Wintertide", "Wintertide", 1]]]
+      ]],
+      ["Contractual Aristocracy", [
+        [0, [[0, "Crocus_Baroness_Servant.Skills.Duchess", "Duchess", 2], [1, "Crocus_Baroness_Servant.Skills.ContractualObligations", "Contractual Obligations", 1], [2, "Crocus_Baroness_Servant.Skills.Valet", "Valet", 2]]],
+        [5, [[0, "Crocus_Baroness_Servant.Skills.ProtectYourAssets", "Protect Your Assets", 5], [1, "Crocus_Baroness_Servant.Skills.YouFirst", "You First", 1], [2, "Crocus_Baroness_Servant.Skills.QualityNotQuantity", "Quality Not Quantity", 5]]],
+        [10, [[1, "Crocus_Baroness_Servant.Skills.ExcellentShotMadam", "Excellent Shot, Madam", 1]]],
+        [11, [[0, "Crocus_Baroness_Servant.Skills.NextToCleanliness", "Next to Cleanliness", 5], [1, "Crocus_Baroness_Servant.Skills.AllGloryToTheMaster", "All Glory to the Master", 1], [2, "Crocus_Baroness_Servant.Skills.KeepYourChinUp", "Keep Your Chin Up", 5]]],
+        [16, [[0, "Crocus_Baroness_Servant.Skills.Podsnappery", "Podsnappery", 5], [2, "Crocus_Baroness_Servant.Skills.SaveTheQueen", "Save the Queen", 5]]],
+        [21, [[1, "Crocus_Baroness_Servant.Skills.ABackhandToRemember", "A Backhand to Remember", 1]]]
+      ]]
+    ]
+  }
+}

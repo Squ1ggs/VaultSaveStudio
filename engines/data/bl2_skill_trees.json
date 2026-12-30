@@ -1,0 +1,194 @@
+{
+  "gd_soldier": {
+    "name": "Axton",
+    "branches": [
+      ["Action Skill", [
+        [0, [[1, "GD_Soldier_Skills.Scorpio.Skill_Scorpio", "Sabre Turret", 1]]]
+      ]],
+      ["Guerrilla", [
+        [0, [[0, "GD_Soldier_Skills.Guerrilla.Sentry", "Sentry", 5], [2, "GD_Soldier_Skills.Guerrilla.Ready", "Ready", 5]]],
+        [5, [[0, "GD_Soldier_Skills.Guerrilla.LaserSight", "Laser Sight", 5], [2, "GD_Soldier_Skills.Guerrilla.Willing", "Willing", 5]]],
+        [10, [[0, "GD_Soldier_Skills.Guerrilla.Onslaught", "Onslaught", 5], [1, "GD_Soldier_Skills.Guerrilla.ScorchedEarth", "Scorched Earth", 1], [2, "GD_Soldier_Skills.Guerrilla.Able", "Able", 5]]],
+        [15, [[1, "GD_Soldier_Skills.Guerrilla.Grenadier", "Grenadier", 5]]],
+        [20, [[1, "GD_Soldier_Skills.Guerrilla.CrisisManagement", "Crisis Management", 5]]],
+        [25, [[1, "GD_Soldier_Skills.Guerrilla.DoubleUp", "Double Up", 1]]]
+      ]],
+      ["Gunpowder", [
+        [0, [[0, "GD_Soldier_Skills.Gunpowder.Impact", "Impact", 5], [2, "GD_Soldier_Skills.Gunpowder.Expertise", "Expertise", 5]]],
+        [5, [[0, "GD_Soldier_Skills.Gunpowder.Overload", "Overload", 5], [2, "GD_Soldier_Skills.Gunpowder.MetalStorm", "Metal Storm", 5]]],
+        [10, [[0, "GD_Soldier_Skills.Gunpowder.Steady", "Steady", 5], [1, "GD_Soldier_Skills.Gunpowder.LongBowTurret", "Longbow Turret", 1], [2, "GD_Soldier_Skills.Gunpowder.Battlefront", "Battlefront", 5]]],
+        [15, [[0, "GD_Soldier_Skills.Gunpowder.DutyCalls", "Duty Calls", 5], [1, "GD_Soldier_Skills.Gunpowder.DoOrDie", "Do or Die", 1]]],
+        [20, [[1, "GD_Soldier_Skills.Gunpowder.Ranger", "Ranger", 5]]],
+        [25, [[1, "GD_Soldier_Skills.Gunpowder.Nuke", "Nuke", 1]]]
+      ]],
+      ["Survival", [
+        [0, [[0, "GD_Soldier_Skills.Survival.HealthY", "Healthy", 5], [2, "GD_Soldier_Skills.Survival.Preparation", "Preparation", 5]]],
+        [5, [[0, "GD_Soldier_Skills.Survival.LastDitchEffort", "Last Ditch Effort", 5], [2, "GD_Soldier_Skills.Survival.Pressure", "Pressure", 5]]],
+        [10, [[0, "GD_Soldier_Skills.Survival.Forbearance", "Forbearance", 5], [1, "GD_Soldier_Skills.Survival.PhalanxShield", "Phalanx Shield", 1], [2, "GD_Soldier_Skills.Survival.QuickCharge", "Quick Charge", 5]]],
+        [15, [[0, "GD_Soldier_Skills.Survival.Resourceful", "Resourceful", 5], [1, "GD_Soldier_Skills.Survival.Mag-Lock", "Mag-Lock", 1]]],
+        [20, [[1, "GD_Soldier_Skills.Survival.Grit", "Grit", 5]]],
+        [25, [[1, "GD_Soldier_Skills.Survival.Gemini", "Gemini", 1]]]
+      ]]
+    ]
+  },
+  "gd_siren": {
+    "name": "Maya",
+    "branches": [
+      ["Action Skill", [
+        [0, [[1, "GD_Siren_Skills.Phaselock.Skill_Phaselock", "Phaselock", 1]]]
+      ]],
+      ["Motion", [
+        [0, [[0, "GD_Siren_Skills.Motion.Ward", "Ward", 5], [2, "GD_Siren_Skills.Motion.Accelerate", "Accelerate", 5]]],
+        [5, [[0, "GD_Siren_Skills.Motion.Suspension", "Suspension", 5], [2, "GD_Siren_Skills.Motion.KineticReflection", "Kinetic Reflection", 5]]],
+        [10, [[0, "GD_Siren_Skills.Motion.Fleet", "Fleet", 5], [1, "GD_Siren_Skills.Motion.Converge", "Converge", 1], [2, "GD_Siren_Skills.Motion.Inertia", "Inertia", 5]]],
+        [15, [[1, "GD_Siren_Skills.Motion.Quicken", "Quicken", 5]]],
+        [20, [[1, "GD_Siren_Skills.Motion.SubSequence", "Sub-Sequence", 5]]],
+        [25, [[1, "GD_Siren_Skills.Motion.ThoughtLock", "Thoughtlock", 1]]]
+      ]],
+      ["Harmony", [
+        [0, [[0, "GD_Siren_Skills.Harmony.MindsEye", "Mind's Eye", 5], [2, "GD_Siren_Skills.Harmony.SweetRelease", "Sweet Release", 5]]],
+        [5, [[0, "GD_Siren_Skills.Harmony.Restoration", "Restoration", 5], [2, "GD_Siren_Skills.Harmony.Wreck", "Wreck", 5]]],
+        [10, [[0, "GD_Siren_Skills.Harmony.Elated", "Elated", 5], [1, "GD_Siren_Skills.Harmony.Res", "Res", 1], [2, "GD_Siren_Skills.Harmony.Recompense", "Recompense", 5]]],
+        [15, [[1, "GD_Siren_Skills.Harmony.Sustenance", "Sustenance", 5]]],
+        [20, [[1, "GD_Siren_Skills.Harmony.LifeTap", "Life Tap", 5]]],
+        [25, [[1, "GD_Siren_Skills.Harmony.Scorn", "Scorn", 1]]]
+      ]],
+      ["Cataclysm", [
+        [0, [[0, "GD_Siren_Skills.Cataclysm.Flicker", "Flicker", 5], [2, "GD_Siren_Skills.Cataclysm.Foresight", "Foresight", 5]]],
+        [5, [[0, "GD_Siren_Skills.Cataclysm.Immolate", "Immolate", 5], [2, "GD_Siren_Skills.Cataclysm.Helios", "Helios", 5]]],
+        [10, [[0, "GD_Siren_Skills.Cataclysm.ChainReaction", "Chain Reaction", 5], [1, "GD_Siren_Skills.Cataclysm.CloudKill", "Cloud Kill", 1], [2, "GD_Siren_Skills.Cataclysm.Backdraft", "Backdraft", 5]]],
+        [15, [[1, "GD_Siren_Skills.Cataclysm.Reaper", "Reaper", 5]]],
+        [20, [[1, "GD_Siren_Skills.Cataclysm.BlightPhoenix", "Blight Phoenix", 5]]],
+        [25, [[1, "GD_Siren_Skills.Cataclysm.Ruin", "Ruin", 1]]]
+      ]]
+    ]
+  },
+  "gd_mercenary": {
+    "name": "Salvador",
+    "branches": [
+      ["Action Skill", [
+        [0, [[1, "GD_Mercenary_Skills.ActionSkill.Skill_Gunzerking", "Gunzerking", 1]]]
+      ]],
+      ["Gun Lust", [
+        [0, [[0, "GD_Mercenary_Skills.Gun_Lust.LockedandLoaded", "Locked and Loaded", 5], [2, "GD_Mercenary_Skills.Gun_Lust.QuickDraw", "Quick Draw", 5]]],
+        [5, [[0, "GD_Mercenary_Skills.Gun_Lust.ImYourHuckleberry", "I'm Your Huckleberry", 5], [2, "GD_Mercenary_Skills.Gun_Lust.AllIneedIsOne", "All I Need is One", 5]]],
+        [10, [[0, "GD_Mercenary_Skills.Gun_Lust.DivergentLikness", "Divergent Likeness", 5], [1, "GD_Mercenary_Skills.Gun_Lust.AutoLoader", "Auto-Loader", 1], [2, "GD_Mercenary_Skills.Gun_Lust.MoneyShot", "Money Shot", 5]]],
+        [15, [[0, "GD_Mercenary_Skills.Gun_Lust.LayWaste", "Lay Waste", 5], [1, "GD_Mercenary_Skills.Gun_Lust.DownNotOut", "Down Not Out", 1]]],
+        [20, [[1, "GD_Mercenary_Skills.Gun_Lust.KeepItPipingHot", "Keep It Piping Hot", 5]]],
+        [25, [[1, "GD_Mercenary_Skills.Gun_Lust.NoKillLikeOverkill", "No Kill Like Overkill", 1]]]
+      ]],
+      ["Rampage", [
+        [0, [[0, "GD_Mercenary_Skills.Rampage.Inconceivable", "Inconceivable", 5], [2, "GD_Mercenary_Skills.Rampage.FilledtotheBrim", "Filled to the Brim", 5]]],
+        [5, [[0, "GD_Mercenary_Skills.Rampage.AllInTheReflexes", "All in the Reflexes", 5], [2, "GD_Mercenary_Skills.Rampage.LastLonger", "Last Longer", 5]]],
+        [10, [[0, "GD_Mercenary_Skills.Rampage.ImReadyAlready", "I'm Ready Already", 5], [1, "GD_Mercenary_Skills.Rampage.SteadyAsSheGoes", "Steady as She Goes", 1], [2, "GD_Mercenary_Skills.Rampage.5Shotsor6", "5 Shots or 6", 5]]],
+        [15, [[0, "GD_Mercenary_Skills.Rampage.YippeeKiYay", "Yippee Ki Yay", 5], [1, "GD_Mercenary_Skills.Rampage.DoubleYourFun", "Double Your Fun", 1]]],
+        [20, [[1, "GD_Mercenary_Skills.Rampage.GetSome", "Get Some", 5]]],
+        [25, [[1, "GD_Mercenary_Skills.Rampage.KeepFiring", "Keep Firing...", 1]]]
+      ]],
+      ["Brawn", [
+        [0, [[0, "GD_Mercenary_Skills.Brawn.Diehard", "Hard to Kill", 5], [2, "GD_Mercenary_Skills.Brawn.Incite", "Incite", 5]]],
+        [5, [[0, "GD_Mercenary_Skills.Brawn.Asbestos", "Asbestos", 5], [2, "GD_Mercenary_Skills.Brawn.ImTheJuggernaut", "I'm the Juggernaut", 5]]],
+        [10, [[0, "GD_Mercenary_Skills.Brawn.AintGotTimeToBleed", "Ain't Got Time to Bleed", 5], [1, "GD_Mercenary_Skills.Brawn.FistfulOfHurt", "Fistful of Hurt", 1], [2, "GD_Mercenary_Skills.Brawn.OutOfBubblegum", "Out of Bubblegum", 5]]],
+        [15, [[0, "GD_Mercenary_Skills.Brawn.BusThatCantSlowDown", "Bus That Can't Slow Down", 5], [1, "GD_Mercenary_Skills.Brawn.JustGotReal", "Just Got Real", 5]]],
+        [20, [[1, "GD_Mercenary_Skills.Brawn.SexualTyrannosaurus", "Sexual Tyrannosaurus", 5]]],
+        [25, [[1, "GD_Mercenary_Skills.Brawn.ComeAtMeBro", "Come At Me Bro", 1]]]
+      ]]
+    ]
+  },
+  "gd_assassin": {
+    "name": "Zer0",
+    "branches": [
+      ["Action Skill", [
+        [0, [[1, "GD_Assassin_Skills.ActionSkill.Skill_Deception", "Decepti0n", 1]]]
+      ]],
+      ["Sniping", [
+        [0, [[0, "GD_Assassin_Skills.Sniping.HeadShot", "Headsh0t", 5], [2, "GD_Assassin_Skills.Sniping.Optics", "0ptics", 5]]],
+        [5, [[0, "GD_Assassin_Skills.Sniping.Killer", "Killer", 5], [2, "GD_Assassin_Skills.Sniping.Precision", "Precisi0n", 5]]],
+        [10, [[0, "GD_Assassin_Skills.Sniping.OneShotOneKill", "0ne Sh0t 0ne Kill", 5], [1, "GD_Assassin_Skills.Sniping.Bore", "B0re", 1], [2, "GD_Assassin_Skills.Sniping.Velocity", "Vel0city", 5]]],
+        [15, [[1, "GD_Assassin_Skills.Sniping.KillConfirmed", "Kill C0nfirmed", 5]]],
+        [20, [[1, "GD_Assassin_Skills.Sniping.AtOneWithTheGun", "At 0ne with the Gun", 5]]],
+        [25, [[1, "GD_Assassin_Skills.Sniping.CriticalAscention", "Critical Ascensi0n", 1]]]
+      ]],
+      ["Cunning", [
+        [0, [[0, "GD_Assassin_Skills.Cunning.FastHands", "Fast Hands", 5], [2, "GD_Assassin_Skills.Cunning.CounterStrike", "C0unter Strike", 5]]],
+        [5, [[0, "GD_Assassin_Skills.Cunning.Fearless", "Fearless", 5], [2, "GD_Assassin_Skills.Cunning.Ambush", "Ambush", 5]]],
+        [10, [[0, "GD_Assassin_Skills.Cunning.RisingShot", "Rising Sh0t", 5], [1, "GD_Assassin_Skills.Cunning.DeathMark", "Death Mark", 1], [2, "GD_Assassin_Skills.Cunning.Unforseen", "Unf0reseen", 5]]],
+        [15, [[1, "GD_Assassin_Skills.Cunning.Innervate", "Innervate", 5]]],
+        [20, [[1, "GD_Assassin_Skills.Cunning.TwoFang", "Tw0 Fang", 5]]],
+        [25, [[1, "GD_Assassin_Skills.Cunning.DeathBlossom", "Death Bl0ss0m", 1]]]
+      ]],
+      ["Bloodshed", [
+        [0, [[0, "GD_Assassin_Skills.Bloodshed.KillingBlow", "Killing Bl0w", 5], [2, "GD_Assassin_Skills.Bloodshed.IronHand", "Ir0n Hand", 5]]],
+        [5, [[0, "GD_Assassin_Skills.Bloodshed.Grim", "Grim", 5], [2, "GD_Assassin_Skills.Bloodshed.BeLikeWater", "Be Like Water", 5]]],
+        [10, [[0, "GD_Assassin_Skills.Bloodshed.Followthrough", "F0ll0wthr0ugh", 5], [1, "GD_Assassin_Skills.Bloodshed.Execute", "Execute", 1], [2, "GD_Assassin_Skills.Bloodshed.Backstab", "Backstab", 5]]],
+        [15, [[1, "GD_Assassin_Skills.Bloodshed.Resurgence", "Resurgence", 5]]],
+        [20, [[1, "GD_Assassin_Skills.Bloodshed.LikeTheWind", "Like the Wind", 5]]],
+        [25, [[1, "GD_Assassin_Skills.Bloodshed.ManyMustFall", "Many Must Fall", 1]]]
+      ]]
+    ]
+  },
+  "gd_tulip_mechromancer": {
+    "name": "Gaige",
+    "branches": [
+      ["Action Skill", [
+        [0, [[1, "GD_Tulip_Mechromancer_Skills.Action.Skill_DeathTrap", "Summon Deathtrap", 1]]]
+      ]],
+      ["Best Friends Forever", [
+        [0, [[0, "GD_Tulip_Mechromancer_Skills.BestFriendsForever.CloseEnough", "Close Enough", 5], [2, "GD_Tulip_Mechromancer_Skills.BestFriendsForever.CookingUpTrouble", "Cooking Up Trouble", 5]]],
+        [5, [[0, "GD_Tulip_Mechromancer_Skills.BestFriendsForever.FancyMathematics", "Fancy Mathematics", 5], [1, "GD_Tulip_Mechromancer_Skills.BestFriendsForever.BuckUp", "Buck Up", 1], [2, "GD_Tulip_Mechromancer_Skills.BestFriendsForever.TheBetterHalf", "The Better Half", 5]]],
+        [10, [[0, "GD_Tulip_Mechromancer_Skills.BestFriendsForever.PotentAsAPony", "Potent as a Pony", 5], [1, "GD_Tulip_Mechromancer_Skills.BestFriendsForever.UpshotRobot", "Upshot Robot", 1], [2, "GD_Tulip_Mechromancer_Skills.BestFriendsForever.UnstoppableForce", "Unstoppable Force", 5]]],
+        [15, [[0, "GD_Tulip_Mechromancer_Skills.BestFriendsForever.ExplosiveClap", "Explosive Clap", 1], [1, "GD_Tulip_Mechromancer_Skills.BestFriendsForever.MadeOfSternerStuff", "Made of Sterner Stuff", 5]]],
+        [20, [[1, "GD_Tulip_Mechromancer_Skills.BestFriendsForever.20PercentCooler", "20% Cooler", 5]]],
+        [25, [[1, "GD_Tulip_Mechromancer_Skills.BestFriendsForever.SharingIsCaring", "Sharing is Caring", 1]]]
+      ]],
+      ["Little Big Trouble", [
+        [0, [[0, "GD_Tulip_Mechromancer_Skills.LittleBigTrouble.MorePep", "More Pep", 5], [2, "GD_Tulip_Mechromancer_Skills.LittleBigTrouble.Myelin", "Myelin", 5]]],
+        [5, [[0, "GD_Tulip_Mechromancer_Skills.LittleBigTrouble.ShockStorm", "Shock Storm", 5], [1, "GD_Tulip_Mechromancer_Skills.LittleBigTrouble.TheStare", "The Stare", 1], [2, "GD_Tulip_Mechromancer_Skills.LittleBigTrouble.StrengthOfFiveGorillas", "Strength of Five Gorillas", 5]]],
+        [10, [[0, "GD_Tulip_Mechromancer_Skills.LittleBigTrouble.ElectricalBurn", "Electrical Burn", 5], [1, "GD_Tulip_Mechromancer_Skills.LittleBigTrouble.ShockAndAAAGGGHHH", "Shock and \"AAAGGGGHHH!\"", 1], [2, "GD_Tulip_Mechromancer_Skills.LittleBigTrouble.EvilEnchantress", "Evil Enchantress", 5]]],
+        [15, [[0, "GD_Tulip_Mechromancer_Skills.LittleBigTrouble.OneTwoBoom", "One Two Boom", 1], [1, "GD_Tulip_Mechromancer_Skills.LittleBigTrouble.WiresDontTalk", "Wires Don't Talk", 5]]],
+        [20, [[1, "GD_Tulip_Mechromancer_Skills.LittleBigTrouble.InterspersedOutburst", "Interspersed Outburst", 5]]],
+        [25, [[1, "GD_Tulip_Mechromancer_Skills.LittleBigTrouble.MakeItSparkle", "Make It Sparkle", 1]]]
+      ]],
+      ["Ordered Chaos", [
+        [0, [[0, "GD_Tulip_Mechromancer_Skills.EmbraceChaos.SmallerLighterFaster", "Smaller, Lighter, Faster", 4], [2, "GD_Tulip_Mechromancer_Skills.EmbraceChaos.Anarchy", "Anarchy", 1]]],
+        [5, [[0, "GD_Tulip_Mechromancer_Skills.EmbraceChaos.PreshrunkCyberpunk", "Preshrunk Cyberpunk", 5], [1, "GD_Tulip_Mechromancer_Skills.EmbraceChaos.RobotRampage", "Robot Rampage", 1], [2, "GD_Tulip_Mechromancer_Skills.EmbraceChaos.BloodSoakedShields", "Blood Soaked Shields", 5]]],
+        [10, [[0, "GD_Tulip_Mechromancer_Skills.EmbraceChaos.AnnoyedAndroid", "Annoyed Android", 5], [1, "GD_Tulip_Mechromancer_Skills.EmbraceChaos.Discord", "Discord", 1], [2, "GD_Tulip_Mechromancer_Skills.EmbraceChaos.TypecastIconoclast", "Typecast Iconoclast", 5]]],
+        [15, [[0, "GD_Tulip_Mechromancer_Skills.EmbraceChaos.RationalAnarchist", "Rational Anarchist", 1], [1, "GD_Tulip_Mechromancer_Skills.EmbraceChaos.DeathFromAbove", "Death from Above", 5]]],
+        [20, [[1, "GD_Tulip_Mechromancer_Skills.EmbraceChaos.TheNthDegree", "The Nth Degree", 5]]],
+        [25, [[1, "GD_Tulip_Mechromancer_Skills.EmbraceChaos.WithClaws", "With Claws", 1]]]
+      ]]
+    ]
+  },
+  "gd_lilac_playerclass": {
+    "name": "Krieg",
+    "branches": [
+      ["Action Skill", [
+        [0, [[1, "GD_Lilac_SkillsBase.ActionSkill.Skill_Psycho", "Buzz Axe Rampage", 1]]]
+      ]],
+      ["Bloodlust", [
+        [0, [[0, "GD_Lilac_Skills_Bloodlust.Skills.BloodfilledGuns", "Blood-filled Guns", 5], [2, "GD_Lilac_Skills_Bloodlust.Skills.BloodyTwitch", "Blood Twitch", 5]]],
+        [5, [[0, "GD_Lilac_Skills_Bloodlust.Skills.TasteOfBlood", "Taste of Blood", 5], [1, "GD_Lilac_Skills_Bloodlust.Skills.BloodyRevival", "Bloody Revival", 5], [2, "GD_Lilac_Skills_Bloodlust.Skills.BloodOverdrive", "Blood Overdrive", 5]]],
+        [10, [[0, "GD_Lilac_Skills_Bloodlust.Skills.BloodBath", "Blood Bath", 5], [1, "GD_Lilac_Skills_Bloodlust.Skills.BuzzAxeBombadier", "Buzz Axe Bombardier", 1], [2, "GD_Lilac_Skills_Bloodlust.Skills.FuelTheBlood", "Fuel the Blood", 5]]],
+        [15, [[0, "GD_Lilac_Skills_Bloodlust.Skills.BloodTrance", "Blood Trance", 5], [2, "GD_Lilac_Skills_Bloodlust.Skills.BoilingBlood", "Boiling Blood", 5]]],
+        [20, [[1, "GD_Lilac_Skills_Bloodlust.Skills.NervousBlood", "Nervous Blood", 5]]],
+        [25, [[1, "GD_Lilac_Skills_Bloodlust.Skills.Bloodsplosion", "Bloodsplosion", 1]]]
+      ]],
+      ["Mania", [
+        [0, [[0, "GD_Lilac_Skills_Mania.Skills.EmptyRage", "Empty the Rage", 5], [1, "GD_Lilac_Skills_Mania.Skills.PullThePin", "Pull the Pin", 1], [2, "GD_Lilac_Skills_Mania.Skills.FeedTheMeat", "Feed the Meat", 5]]],
+        [5, [[0, "GD_Lilac_Skills_Mania.Skills.EmbraceThePain", "Embrace the Pain", 5], [2, "GD_Lilac_Skills_Mania.Skills.FuelTheRampage", "Fuel the Rampage", 5]]],
+        [10, [[0, "GD_Lilac_Skills_Mania.Skills.ThrillOfTheKill", "Thrill of the Kill", 5], [1, "GD_Lilac_Skills_Mania.Skills.LightTheFuse", "Light the Fuse", 1], [2, "GD_Lilac_Skills_Mania.Skills.StripTheFlesh", "Strip the Flesh", 5]]],
+        [15, [[0, "GD_Lilac_Skills_Mania.Skills.RedeemTheSoul", "Redeem the Soul", 1], [1, "GD_Lilac_Skills_Mania.Skills.SaltTheWound", "Salt the Wound", 5]]],
+        [20, [[1, "GD_Lilac_Skills_Mania.Skills.SilenceTheVoices", "Silence the Voices", 5]]],
+        [25, [[1, "GD_Lilac_Skills_Mania.Skills.ReleaseTheBeast", "Release the Beast", 1]]]
+      ]],
+      ["Hellborn", [
+        [0, [[0, "GD_Lilac_Skills_Hellborn.Skills.BurnBabyBurn", "Burn, Baby, Burn", 5], [2, "GD_Lilac_Skills_Hellborn.Skills.FuelTheFire", "Fuel the Fire", 5]]],
+        [5, [[0, "GD_Lilac_Skills_Hellborn.Skills.NumbedNerves", "Numbed Nerves", 5], [2, "GD_Lilac_Skills_Hellborn.Skills.PainIsPower", "Pain is Power", 5]]],
+        [10, [[0, "GD_Lilac_Skills_Hellborn.Skills.ElementalElation", "Elemental Elation", 5], [1, "GD_Lilac_Skills_Hellborn.Skills.DelusionalDamage", "Delusional Damage", 1], [2, "GD_Lilac_Skills_Hellborn.Skills.FireFiend", "Fire Fiend", 5]]],
+        [15, [[1, "GD_Lilac_Skills_Hellborn.Skills.FlameFlare", "Flame Flare", 5], [2, "GD_Lilac_Skills_Hellborn.Skills.HellfireHalitosis", "Hellfire Halitosis", 1]]],
+        [20, [[1, "GD_Lilac_Skills_Hellborn.Skills.ElementalEmpathy", "Elemental Empathy", 5]]],
+        [25, [[1, "GD_Lilac_Skills_Hellborn.Skills.RavingRetribution", "Raving Retribution", 1]]]
+      ]]
+    ]
+  }
+}
