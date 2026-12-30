@@ -27,7 +27,26 @@ def _slot(root, manifest, requested):
     raise ValueError("No free Xbox slot available. Your existing characters are unchanged.")
 
 
-def _prepare(game, source, number, folder, preserve_id):
+def _reference(root, manifest):
+    """An existing save from this download, preferring a character over the profile."""
+    from engines.gvas_oak import GvasFile, is_profile_sg_type
+
+    profile = None
+    for blob in manifest["blobs"]:
+        if blob.get("local_new"):
+            continue
+        for atom in blob["atoms"]:
+            try:
+                save = GvasFile(root / atom["raw_relative_path"])
+            except (OSError, ValueError):
+                continue
+            if not is_profile_sg_type(save.sg_type):
+                return save
+            profile = profile or save
+    return profile
+
+
+def _prepare(game, source, number, folder, preserve_id, reference=None):
     from engines.registry import get_engine
     from engines.save_detect import identify
 
@@ -46,6 +65,14 @@ def _prepare(game, source, number, folder, preserve_id):
             result = engine.apply_simple(dest, {"set_save_game_id": number, "randomize_guid": True})
             if not result.ok:
                 raise ValueError(result.error or "Could not assign a new character ID.")
+        if reference is not None:
+            from engines.gvas_oak import GvasFile
+
+            save = GvasFile(dest)
+            save.match_character(reference)
+            save.write(dest, save.protobuf)
+            if GvasFile(dest).protobuf != save.protobuf:
+                raise ValueError("Could not convert this character for the Xbox download.")
         check = engine.inspect(dest)
         guid = check.summary.get("save_guid") if check.ok else None
         if (not guid or check.kind != "character" or check.summary.get("save_game_id") != number
@@ -68,7 +95,7 @@ def stage(root, game, source, *, library_meta=None, carry_slot=None):
     slot = str(index)
     file_name = slot + ",savedgame"
     studio_name = slot + ".sav"
-    data = _prepare(game, source, index, root, carry_slot is not None)
+    data = _prepare(game, source, index, root, carry_slot is not None, _reference(root, manifest))
     raw = Path("raw_atoms", slot, "data")
     recon = Path("reconstructed", slot, "data")
     atom = dict(atom_name="data", atom_id="", raw_relative_path=raw.as_posix(),

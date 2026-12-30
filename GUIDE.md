@@ -1,4 +1,4 @@
-# Vault Save Studio 1.30.1
+# Vault Save Studio 1.30.2
 
 **Always keep a separate backup of your saves and profiles.** Before editing, copy the whole save folder somewhere outside the game’s save folder and any cloud sync folders. Keep the originals until you’ve loaded the edited save in game and checked your progress.
 
@@ -27,11 +27,11 @@ In Borderlands 4, **Manual** lets you mix parts and keep your chosen order. **Au
 
 Choose a supported game first. Only downloads with a matching Xbox title ID appear in its cloud list. A download with missing or inconsistent title information will not open as an Xbox library. Borderlands 4 has no Xbox Cloud support.
 
-Download, edit the local copy, then choose **Install locally**. In Borderlands 2, The Pre-Sequel, Borderlands 3 and Wonderlands, choose **Add character to a free slot** in an existing Xbox download to stage a matching local character. Check the new slot before uploading. To send changes, choose **Prepare upload**, check the account and affected files, then review and confirm the upload. Keep a separate backup.
+Download, edit the local copy, then choose **Install locally**. In Borderlands 2, The Pre-Sequel, Borderlands 3 and Wonderlands, choose **Add character to a free slot** in an existing Xbox download to stage a matching local character. Check the new slot before uploading. To send changes, choose **Prepare upload**, check the account and affected files, then review and confirm the upload. Fully quit the game on your console first. If the game asks which save to use afterwards, choose the cloud save. Keep a separate backup.
 
 ## Advanced editing
 
 **Review → Advanced** contains searchable raw fields, editable collections and a read-only hex inspector. Available records depend on the save. An address such as 0x200 jumps to the row containing that byte. Raw edits can break progress even if Studio can reopen the file. Try changes on a separate character first.
 
-See FEATURE_MATRIX.md for supported workflows and RELEASE_1.30.1.md for changes and limitations.
+See FEATURE_MATRIX.md for supported workflows and RELEASE_1.30.2.md for changes and limitations.
 

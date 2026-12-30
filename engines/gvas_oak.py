@@ -40,25 +40,20 @@ PROFILE_XOR_MAGIC = bytearray(
     ]
 )
 
-# Xbox Series Oak magics recovered from this user's BL3 / Wonderlands cloud copies.
+# Xbox Series format used by BL3 and Wonderlands.
 XBOX_CHAR_PREFIX_MAGIC = bytearray.fromhex(
     "0ed0b3fbdd019e02ef97ea0effbccc8d1baa2ae3f662a46adf9fa5f21daa49b9"
 )
 XBOX_CHAR_XOR_MAGIC = bytearray.fromhex(
     "7e4ac50e26dbad535dbf124a95eb0bb058bc34720b7ff86390401f8544c61caf"
 )
-XBOX_BL3_PROFILE_PREFIX_MAGIC = bytearray.fromhex(
-    "47660e0ef41d9a32e09c0a7d3f6fb6ae86df64d9f295c0b710005fb50ed1333f"
-)
-XBOX_WL_PROFILE_PREFIX_MAGIC = bytearray.fromhex(
-    "47670e0ef91ca83aa1444a553e6fb7b686de64d9f295c0b710005fb50ed1333f"
+# BL3 and Wonderlands share one Xbox profile key. Real profiles re-save byte for byte with it.
+XBOX_PROFILE_PREFIX_MAGIC = bytearray.fromhex(
+    "47670e0ef41de53ae1940b653e67b7ae86de64d9f295c0b710005fb50ed1333f"
 )
 XBOX_PROFILE_XOR_MAGIC = bytearray.fromhex(
     "78cce3111a731c5ebf150dfefa5b22f543874d677c2f2dbb70eeb2a780bde247"
 )
-# Back-compat alias used by older recovery notes; BL3 prefix is the default Xbox profile crib.
-XBOX_PROFILE_PREFIX_MAGIC = XBOX_BL3_PROFILE_PREFIX_MAGIC
-
 # Back-compat aliases
 PREFIX_MAGIC = CHAR_PREFIX_MAGIC
 XOR_MAGIC = CHAR_XOR_MAGIC
@@ -109,8 +104,7 @@ def magic_candidates(sg_type: str) -> list[tuple[bytearray, bytearray]]:
     if is_profile_sg_type(sg_type):
         return [
             pc,
-            (XBOX_BL3_PROFILE_PREFIX_MAGIC, XBOX_PROFILE_XOR_MAGIC),
-            (XBOX_WL_PROFILE_PREFIX_MAGIC, XBOX_PROFILE_XOR_MAGIC),
+            (XBOX_PROFILE_PREFIX_MAGIC, XBOX_PROFILE_XOR_MAGIC),
         ]
     return [pc, (XBOX_CHAR_PREFIX_MAGIC, XBOX_CHAR_XOR_MAGIC)]
 
@@ -239,6 +233,7 @@ class GvasFile:
         self._trailer = raw[end:]
         payload = bytearray(buf[off[0]:end])
         chosen = None
+        fallback = None
         decrypted = b""
         profile = is_profile_sg_type(self.sg_type)
         for prefix, xor_m in magic_candidates(self.sg_type):
@@ -247,12 +242,30 @@ class GvasFile:
                 chosen = (prefix, xor_m)
                 decrypted = plain
                 break
-            if chosen is None:
-                chosen = (prefix, xor_m)
-                decrypted = plain
-        assert chosen is not None
+            # A new profile has no asset paths yet, so fall back to a readable header.
+            readable = profile and _protobuf_header_ok(plain)
+            if fallback is None or (readable and not fallback[0]):
+                fallback = (readable, (prefix, xor_m), plain)
+        if chosen is None:
+            _, chosen, decrypted = fallback
         self._prefix_magic, self._xor_magic = chosen
         self.protobuf = decrypted
+
+    @property
+    def is_xbox(self) -> bool:
+        return self._prefix_magic in (XBOX_CHAR_PREFIX_MAGIC, XBOX_PROFILE_PREFIX_MAGIC)
+
+    def match_character(self, reference: "GvasFile") -> None:
+        """Use the encryption of an existing save from the same download."""
+        if is_profile_sg_type(self.sg_type):
+            raise ValueError("Choose a character save.")
+        if is_profile_sg_type(reference.sg_type):
+            if reference.is_xbox:
+                self._prefix_magic, self._xor_magic = XBOX_CHAR_PREFIX_MAGIC, XBOX_CHAR_XOR_MAGIC
+            return
+        self._prefix_magic, self._xor_magic = reference._prefix_magic, reference._xor_magic
+        if (reference.sg_type, reference.custom_format_data) == (self.sg_type, self.custom_format_data):
+            self._header = reference._header
 
     def write(self, path: Path, protobuf: bytes) -> None:
         enc = encrypt_payload(bytearray(protobuf), prefix_magic=self._prefix_magic, xor_magic=self._xor_magic)

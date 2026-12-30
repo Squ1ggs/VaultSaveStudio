@@ -1,9 +1,9 @@
 <div align="center">
 <img src="screenshots/vault-save-studio.png" width="268" alt="Vault Save Studio · Open, Edit, Review, Install">
 <p>One Windows editor for seven Borderlands games</p>
-<p><strong>1.30.1</strong> · Windows x64 · Portable · Free for personal use</p>
+<p><strong>1.30.2</strong> · Windows x64 · Portable · Free for personal use</p>
 
-[Download for Windows · Portable ZIP](https://github.com/Squ1ggs/VaultSaveStudio/releases/download/v1.30.1/VaultSaveStudio-1.30.1-portable.zip) · [Getting started](#getting-started) · [Game and platform guide](FEATURE_MATRIX.md) · [Editing guide](GUIDE.md) · [Release notes](CHANGELOG.md)
+[Download for Windows · Portable ZIP](https://github.com/Squ1ggs/VaultSaveStudio/releases/download/v1.30.2/VaultSaveStudio-1.30.2-portable.zip) · [Getting started](#getting-started) · [Game and platform guide](FEATURE_MATRIX.md) · [Editing guide](GUIDE.md) · [Release notes](CHANGELOG.md)
 </div>
 
 **Edit your Xbox Cloud saves and upload changes straight from Studio.** In Borderlands 2 and The Pre-Sequel, you can open your Xbox profile to change **Badass Rank, unspent tokens and individual bonuses**. Open a character instead to change your level, loadout or progress.
@@ -28,7 +28,7 @@ I’d planned to wait until every feature on my list was in. As word spread abou
 
 ## Getting started
 
-1. Download [VaultSaveStudio-1.30.1-portable.zip](https://github.com/Squ1ggs/VaultSaveStudio/releases/download/v1.30.1/VaultSaveStudio-1.30.1-portable.zip). The separate source archive is for building the app yourself.
+1. Download [VaultSaveStudio-1.30.2-portable.zip](https://github.com/Squ1ggs/VaultSaveStudio/releases/download/v1.30.2/VaultSaveStudio-1.30.2-portable.zip). The separate source archive is for building the app yourself.
 2. Extract the entire ZIP to a writable folder. Keep **VaultSaveStudio.exe** and **vss-core.exe** together. Windows 10 or 11 x64 needs the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) and [Visual C++ x64 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
 3. Close the game and back up your saves. Launch **VaultSaveStudio.exe**, select your game and choose **Add save**.
 4. Choose **Open to edit**. Use **Review** to check changes and undo edits. Export to a new file for your first test.
@@ -75,7 +75,7 @@ PlayStation support has had some testing, but it could use a little more. As alw
 2. Edit the character or profile in your working copy. **Install locally** updates the downloaded files on your PC.
 3. Choose **Prepare upload**, check the account and changed files, then **Review upload** and confirm.
 
-**Adding another character?** In **BL2, The Pre-Sequel, BL3 and Wonderlands**, open a matching Xbox download and select **Add character to a free slot**. Choose a local character save, check the new slot, then prepare and confirm the upload. The new BL3 and Wonderlands workflow has been tested with simulated transfers. Live Xbox sync and in-game loading still need confirmation. See the [platform guide](FEATURE_MATRIX.md#console-files) for console file requirements.
+**Adding another character?** In **BL2, The Pre-Sequel, BL3 and Wonderlands**, open a matching Xbox download and select **Add character to a free slot**. Choose a local character save, check the new slot, then prepare and confirm the upload. This has been tested on console in BL3 and Wonderlands. Fully quit the game before you upload. See the [platform guide](FEATURE_MATRIX.md#console-files) for console file requirements.
 
 ## Support and credits
 

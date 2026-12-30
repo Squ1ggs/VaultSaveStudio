@@ -143,6 +143,8 @@ def profile_fields(engine, path: Path, user_id: str, changes=None):
             sdus = [(PSDU_TO_ENG[i].lower().replace(" ", ""), PSDU_TO_ENG[i], asset, PSDU_TO_MAX[i])
                     for i, asset in PSDU_TO_PSDUOBJ.items()]
         profile = OakProfile_pb2.Profile.FromString(gvas.protobuf)
+        if changes is not None and profile.SerializeToString() != gvas.protobuf:
+            raise ValueError("This profile can't be saved safely. Nothing was changed.")
 
         def set_key(key_hash, number):
             row = next((row for row in profile.bank_inventory_category_list
