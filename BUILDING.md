@@ -1,6 +1,6 @@
 # Building Vault Save Studio on Windows
 
-For the ready-to-run app, use the [portable download](https://github.com/Squ1ggs/VaultSaveStudio/releases/latest). These steps are for a local personal build under the [source licence](SOURCE-LICENSE.md).
+These steps are for a local personal build under the [source licence](SOURCE-LICENSE.md).
 
 ## Tools
 

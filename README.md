@@ -3,7 +3,7 @@
 <p>One Windows editor for seven Borderlands games</p>
 <p><strong>1.30.0</strong> · Windows x64 · Portable · Free for personal use</p>
 
-[Download for Windows](https://github.com/Squ1ggs/VaultSaveStudio/releases/latest) · [Getting started](#getting-started) · [Game and platform guide](FEATURE_MATRIX.md) · [Editing guide](GUIDE.md) · [Release notes](CHANGELOG.md)
+[Build for Windows](BUILDING.md) · [Getting started](#getting-started) · [Game and platform guide](FEATURE_MATRIX.md) · [Editing guide](GUIDE.md) · [Release notes](CHANGELOG.md)
 </div>
 
 **Edit your Xbox Cloud saves and upload changes straight from Studio.** In Borderlands 2 and The Pre-Sequel, you can open your Xbox profile to change **Badass Rank, unspent tokens and individual bonuses**. Open a character instead to change your level, loadout or progress.
@@ -26,7 +26,7 @@ I’d planned to wait until every feature on my list was in. As word spread abou
 
 ## Getting started
 
-1. Download [VaultSaveStudio-1.30.0-portable.zip](https://github.com/Squ1ggs/VaultSaveStudio/releases/download/v1.30.0/VaultSaveStudio-1.30.0-portable.zip). The separate source archives are for building the app yourself.
+1. Follow the [Windows build guide](BUILDING.md) to create **VaultSaveStudio-1.30.0-portable.zip**. The GitHub source archive does not include the executable.
 2. Extract the entire ZIP to a writable folder. Keep **VaultSaveStudio.exe** and **vss-core.exe** together. Windows 10 or 11 x64 needs the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) and [Visual C++ x64 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
 3. Close the game and back up your saves. Launch **VaultSaveStudio.exe**, select your game and choose **Add save**.
 4. Choose **Open to edit**. Use **Review** to check changes and undo edits. Export to a new file for your first test.
