@@ -206,6 +206,9 @@ def carry_forward_local_saves(title_dir: Path) -> list[str]:
         return []
     present = {str(blob.get("file_name") or "") for blob in current.get("blobs") or []}
     title_id = str(current.get("title_id") or "")
+    if (not current.get("xuid") or str(old.get("xuid")) != str(current["xuid"])
+            or str(old.get("title_id")) != title_id or old.get("scid") != current.get("scid")):
+        return []
     carried: list[str] = []
     for blob in old.get("blobs") or []:
         if not blob.get("local_new"):
@@ -215,6 +218,21 @@ def carry_forward_local_saves(title_dir: Path) -> list[str]:
             continue
         container = file_name[: -len(",savedgame")] if file_name.lower().endswith(",savedgame") else file_name
         slot = container.split("/")[-1]
+        if title_id in {"756981192", "1750701033"}:
+            from xsave_bridge.games.oak_slots import TITLES, stage
+            if not slot.isdecimal() or container != slot:
+                continue
+            try:
+                import tempfile
+                with tempfile.TemporaryDirectory(dir=root) as temp:
+                    saved = Path(temp) / (slot + ".sav")
+                    saved.write_bytes((previous / "reconstructed" / slot / "data").read_bytes())
+                    stage(root, TITLES[title_id], saved, carry_slot=slot)
+            except (OSError, ValueError, RuntimeError):
+                continue
+            carried.append(slot)
+            present.add(file_name)
+            continue
         source = previous / "reconstructed"
         data_path = None
         for part in container.replace("\\", "/").split("/"):
@@ -232,10 +250,6 @@ def carry_forward_local_saves(title_dir: Path) -> list[str]:
                 from xsave_bridge.games.tps.workspace import add_save
             elif title_id == "1807962365":
                 from xsave_bridge.games.aodk.workspace import add_save
-            elif title_id == "756981192":
-                from xsave_bridge.games.bl3.workspace import add_save
-            elif title_id == "1750701033":
-                from xsave_bridge.games.ttwl.workspace import add_save
             else:
                 continue
             add_save(root, sav_b64=encoded, slot=slot)

@@ -86,6 +86,8 @@ def upload_title_dir(
                 if blob.get("local_new"):
                     continue
                 raise TransportError(f"Cloud no longer has container {name!r}; download again")
+            if blob.get("local_new"):
+                raise TransportError("A new save slot is already occupied on Xbox. Download again before uploading.")
             if blob.get("etag") and remote.etag and blob["etag"] != remote.etag:
                 raise TransportError(
                     f"Cloud container {name!r} changed since download. "
@@ -120,6 +122,12 @@ def upload_title_dir(
         note("acquire_lock", {})
         storage.acquire_lock()
         try:
+            # A slot may have been filled on another device since the original download.
+            pending = {blob["file_name"].casefold() for blob in manifest["blobs"] if blob.get("local_new")}
+            if pending:
+                occupied = {b.file_name.casefold() for b in storage.list_containers()}
+                if pending & occupied:
+                    raise TransportError("A new save slot is already occupied on Xbox. Download again and choose a free slot.")
             for container_name, atoms in by_container.items():
                 blob_meta = live_by_name.get(container_name)
                 creating = blob_meta is None

@@ -14,7 +14,7 @@ Choose the matching profile for account changes. Golden Keys and Skeleton Keys r
 
 ## Console files
 
-- Xbox Cloud Saves is available for the first six games in the table. A save must match the selected game. Use a separate local profile or character when experimenting.
+- Xbox Cloud Saves is available for the first six games in the table. BL2, The Pre-Sequel, BL3 and Wonderlands can also add characters to free slots in a matching download. A save must match the selected game. Use a separate local profile or character when experimenting.
 - Xbox 360 packages are separate from Xbox Cloud Saves. Supported packages can be extracted. A rewritten CON package still needs a valid matching signature for console use. LIVE and PIRS packages are extract-only.
 - Supported PS3 packages can be opened from a folder or ZIP. Keep the package files together. Use a supported decrypted save for PS4. Sealed PS4 and encrypted Vita files cannot be opened directly.
 - For Borderlands 4, use a supported PC save or PS5 dump. Enter the correct account ID for PC when requested.

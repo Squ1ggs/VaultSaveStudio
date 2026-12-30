@@ -164,14 +164,17 @@ def add_local_character(root, game, source, meta):
     from engines.willow_wire import decode_player, read_protobuf, write_protobuf
     from xsave_bridge.games.bl2.wsg import wrap_player, unwrap_player
     from xsave_bridge.util import sha256_file
-    if game not in {"bl2", "tps"}:
-        raise ValueError("Adding a character is available for BL2 and The Pre-Sequel downloads only.")
+    if game not in {"bl2", "tps", "bl3", "ttwl"}:
+        raise ValueError("Adding a local character requires a BL2, TPS, BL3 or Wonderlands download.")
     library = root / "studio"
     for row in meta["files"]:
         path = library / row["studio_name"]
         if path.resolve().parent != library or sha256_file(path) != row["sha256"]:
             raise ValueError("Prepare existing local edits before adding another save.")
     source = Path(source).resolve(strict=True)
+    if game in {"bl3", "ttwl"}:
+        from xsave_bridge.games.oak_slots import stage
+        return stage(root, game, source, library_meta=meta)
     if source.suffix.lower() != ".sav" or identify(source).get("game") != game:
         raise ValueError("Select a confirmed character save from the same game.")
     info = get_engine(game).inspect(source)

@@ -1,3 +1,13 @@
+# Vault Save Studio 1.30.1
+
+## Add a character to an Xbox Cloud download
+
+Borderlands 3 and Tiny Tina’s Wonderlands now join Borderlands 2 and The Pre-Sequel in supporting **Add character to a free slot**. Open a matching Xbox download, choose a local character and review the new slot. For BL3 and Wonderlands the copy receives its own character ID. The source file stays unchanged.
+
+Choose **Prepare upload**, check the account and slot, then confirm. Studio checks for a newly occupied cloud slot before writing. If the slot is taken, download again and check the character list.
+
+This workflow has been tested with disposable local downloads and simulated transfers. Live Xbox sync and in-game acceptance still need confirmation. Always keep a separate backup outside your game and cloud folders.
+
 # Vault Save Studio 1.30.0
 
 ## Borderlands 4

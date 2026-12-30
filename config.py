@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 APP_NAME = "Vault Save Studio"
-APP_VERSION = "1.30.0"
+APP_VERSION = "1.30.1"
 
 ROOT = Path(sys.executable).resolve().parent if getattr(sys, "frozen", False) else Path(__file__).resolve().parent
 CONFIG_PATH = ROOT / "config.json"

@@ -121,7 +121,7 @@ window.wireXbox = function ({state, $, api, btn, el, showError, status, modalPro
       rows.replaceChildren();
       info.textContent = cards.length+" cloud save"+(cards.length===1?"":"s")+
         " ready. Pick a character or account profile. Changes stay local until you review and upload.";
-      if (["bl2","tps"].includes(state.game)) {
+      if (["bl2","tps","bl3","ttwl"].includes(state.game)) {
         const add = btn("Add character to a free slot…",()=>task(async()=>{
           if(state.dirty)throw Error("Install or undo current edits first.");
           const picked=await api("/api/dialog/open",{body:{title:"Choose a matching character",patterns:[["Character","*.sav"]]}});
@@ -132,6 +132,7 @@ window.wireXbox = function ({state, $, api, btn, el, showError, status, modalPro
           await openXbox(root);
           info.textContent="Added "+staged.slot+" to the local download. Check the character, then use Prepare upload when ready.";
         }),"cyan");
+        add.title="Copy a matching .sav character into an unused slot in this download. Review before uploading.";
         rows.append(add);
       }
       for (const card of cards) {
