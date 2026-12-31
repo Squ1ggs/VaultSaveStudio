@@ -16,7 +16,7 @@ windows_version = VSVersionInfo(
 generate()
 
 datas = [('third_party', 'third_party'), ('engines', 'engines'), ('bridge', 'bridge'), ('host', 'host'), ('web', 'web'), ('ui', 'ui'), ('assets', 'assets'), ('config.py', '.'), ('xsave_bridge/broker/scripts', 'xsave_bridge/broker/scripts')]
-datas += [(name, '.') for name in ('LICENSE.txt','XSaveBridge-LICENSE.txt', 'THIRD_PARTY_NOTICES.md')]
+datas += [(name, '.') for name in ('LICENSE.txt','XSaveBridge-LICENSE.txt')]
 binaries = []
 hiddenimports = ['Crypto', 'Crypto.Cipher', 'Crypto.Util.Padding', 'yaml', 'webview', 'google.protobuf', 'google.protobuf.descriptor', 'google.protobuf.internal', 'google.protobuf.message', 'OakSave_pb2', 'OakShared_pb2', 'OakProfile_pb2', 'engines.bl1', 'engines.bl1_wsg', 'engines.bl2', 'engines.willow_profile', 'engines.willow_items', 'lzokay', 'engines.bl3', 'engines.bl4', 'engines.bl4_inv', 'engines.bl4_serial', 'engines.oak_items', 'engines.item_io', 'engines.ttwl', 'bl3save', 'bl3save.datalib', 'ttwlsave', 'ttwlsave.datalib', 'engines.bl4_cosmetics', 'engines.oak_cosmetics', 'engines.profile_editor', 'host.app', 'host.api', 'ui.items_panel']
 hiddenimports += ['host.xbox','host.cloud_service','httpx','cryptography','anyio._backends._asyncio','work.make_bl2_hybrid_save','work.make_tps_hybrid_save','xsave_bridge.games.bl2.workspace','xsave_bridge.games.tps.workspace','tkinter.filedialog']
@@ -36,7 +36,7 @@ def release_data(dest, source):
     if dest.replace(chr(92), "/") in {"base_library.zip", "certifi/cacert.pem"}:
         return True
     path = dest.replace(chr(92), "/").lower()
-    if path.startswith(("web/toolbox/assets/mods/", "web/toolbox/assets/data/readme")) or path in {"web/toolbox/snapshot.txt","third_party/notices/cpython-3.13.13.txt","third_party/notices/libffi.txt"}: return False
+    if path.startswith(("web/toolbox/assets/mods/", "web/toolbox/assets/data/readme")) or path in {"web/toolbox/snapshot.txt","third_party/notices.txt"}: return False
     # Imported modules are already bundled in the Python archive.
     if path.endswith(".py") and (path=="config.py" or path.startswith(("host/", "engines/", "ui/", "bridge/", "work/", "xsave_bridge/"))):
         return False

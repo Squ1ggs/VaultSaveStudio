@@ -28,6 +28,15 @@ for path in [Path("host/xbox.py"),Path("host/cloud_service.py"),Path("engines/wi
     assert archive.extract(str(path))==path.read_bytes(),path
 with ZipFile(f"VaultSaveStudio-{APP_VERSION}-portable.zip") as package:
     assert package.testzip() is None
+    entries = json.loads(archive.extract(str(Path("web/credits.json"))))
+    assert entries == json.loads(Path("web/credits.json").read_bytes())
+    document = package.read("VaultSaveStudio/LICENSE.txt").decode("utf-8")
+    assert all(body and body in document for _, body in entries)
+    assert not any("/notices/" in name.lower() for name in package.namelist())
+    assert not any("third_party/notices/" in name.replace(chr(92), "/").lower() for name in archive.toc)
+    for retired in ("ttwlbase", "ttwlprofile", "ttwlsave"):
+        assert f"ttwlsave.{retired}" not in modules
+        assert str(Path("third_party/ttwlsave") / (retired + ".py")) not in archive.toc
     for file in (exe,Path("vss-core.exe")):
         assert package.read("VaultSaveStudio/"+file.name)==file.read_bytes()
 print("Verified portable archive and embedded app files",APP_VERSION,flush=True)

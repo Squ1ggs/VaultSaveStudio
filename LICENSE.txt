@@ -12,10 +12,15 @@ permission. These restrictions apply only to the extent allowed by law.
 You retain your rights in your own files. This licence does not grant rights
 in any game, platform, trademark or third-party content.
 
-Separate licences govern third-party components and separately licensed
-works, including XSave Bridge and Scooter's Toolbox. Those terms take
-precedence for their respective materials. See THIRD_PARTY_NOTICES.md
-and the accompanying licence files for details.
+Squ1ggs projects
+Vault Save Studio integrates XSave Bridge, Scooter’s Toolbox and the
+Squ1ggs Boosting Tools calculator. XSave Bridge and Scooter’s Toolbox
+retain their separate MIT terms and contributor credits.
+
+External components
+Separately licensed components retain their own terms. Open Help →
+Credits and licences for individual notices. Borderlands belongs to its
+respective owners. This application is unofficial.
 
 The application is provided as is, without warranties of any kind to the
 extent permitted by law. Keep independent backups before editing saves.

@@ -1,9 +1,9 @@
 <div align="center">
 <img src="screenshots/vault-save-studio.png" width="268" alt="Vault Save Studio · Open, Edit, Review, Install">
 <p>One Windows editor for seven Borderlands games</p>
-<p><strong>1.30.2</strong> · Windows x64 · Portable · Free for personal use</p>
+<p><strong>1.30.3</strong> · Windows x64 · Portable · Free for personal use</p>
 
-[Download for Windows · Portable ZIP](https://github.com/Squ1ggs/VaultSaveStudio/releases/download/v1.30.2/VaultSaveStudio-1.30.2-portable.zip) · [Getting started](#getting-started) · [Game and platform guide](FEATURE_MATRIX.md) · [Editing guide](GUIDE.md) · [Release notes](CHANGELOG.md)
+[Download for Windows · Portable ZIP](https://github.com/Squ1ggs/VaultSaveStudio/releases/download/v1.30.3/VaultSaveStudio-1.30.3-portable.zip) · [Getting started](#getting-started) · [Game and platform guide](FEATURE_MATRIX.md) · [Editing guide](GUIDE.md) · [Release notes](CHANGELOG.md)
 </div>
 
 **Edit your Xbox Cloud saves and upload changes straight from Studio.** In Borderlands 2 and The Pre-Sequel, you can open your Xbox profile to change **Badass Rank, unspent tokens and individual bonuses**. Open a character instead to change your level, loadout or progress.
@@ -28,7 +28,7 @@ I’d planned to wait until every feature on my list was in. As word spread abou
 
 ## Getting started
 
-1. Download [VaultSaveStudio-1.30.2-portable.zip](https://github.com/Squ1ggs/VaultSaveStudio/releases/download/v1.30.2/VaultSaveStudio-1.30.2-portable.zip). The separate source archive is for building the app yourself.
+1. Download [VaultSaveStudio-1.30.3-portable.zip](https://github.com/Squ1ggs/VaultSaveStudio/releases/download/v1.30.3/VaultSaveStudio-1.30.3-portable.zip). The separate source archive is for building the app yourself.
 2. Extract the entire ZIP to a writable folder. Keep **VaultSaveStudio.exe** and **vss-core.exe** together. Windows 10 or 11 x64 needs the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) and [Visual C++ x64 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
 3. Close the game and back up your saves. Launch **VaultSaveStudio.exe**, select your game and choose **Add save**.
 4. Choose **Open to edit**. Use **Review** to check changes and undo edits. Export to a new file for your first test.
@@ -79,7 +79,9 @@ PlayStation support has had some testing, but it could use a little more. As alw
 
 ## Support and credits
 
-[Report a problem](CONTRIBUTING.md) · [Privacy and security](SECURITY.md) · [Freeware licence](LICENSE.txt) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+Vault Save Studio, XSave Bridge, Scooter’s Toolbox and Squ1ggs Boosting Tools are projects by Squ1ggs. Studio uses the Boosting Tools calculator for Borderlands 4 item previews. Community gear packs are credited in the [gear library](engines/data/starter_library/SOURCES.md).
+
+[Report a problem](CONTRIBUTING.md) · [Privacy and security](SECURITY.md) · [Freeware licence](LICENSE.txt) · [Third-party notices](third_party/NOTICES.txt)
 
 I’ve put the source here so you can see how Studio handles your saves and [build it yourself](BUILDING.md). You’re welcome to inspect it and make personal builds. Please ask before reusing Studio code in another editor or distributing a modified build. See the [source licence](SOURCE-LICENSE.md) for the details. Separately licensed components keep their own terms.
 

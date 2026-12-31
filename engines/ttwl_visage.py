@@ -10,31 +10,76 @@ from typing import Any
 from .common import PatchResult
 
 
-def _character(path: Path):
-    from ttwlsave import OakSave_pb2
-    from ttwlsave.ttwlsave import TTWLSave
-    from .gvas_oak import GvasFile, is_profile_sg_type
+class _Appearance:
+    """Read a Wonderlands look directly from Studio's character working copy."""
 
-    class AppearanceCharacter(TTWLSave):
-        def __init__(self, filename):
-            self.container = GvasFile(Path(filename))
-            if is_profile_sg_type(self.container.sg_type):
-                raise ValueError("Open a Wonderlands character save for Visage.")
-            self.save = OakSave_pb2.Character.FromString(self.container.protobuf)
+    def __init__(self, path: Path):
+        from ttwlsave import OakSave_pb2
+        from .gvas_oak import GvasFile, is_profile_sg_type
 
-        def save_file(self, filename):
-            self.container.write(Path(filename), self.save.SerializeToString())
+        self.container = GvasFile(path)
+        if is_profile_sg_type(self.container.sg_type):
+            raise ValueError("Open a Wonderlands character save for Visage.")
+        self.save = OakSave_pb2.Character.FromString(self.container.protobuf)
 
-    return AppearanceCharacter(path)
+    def selections(self):
+        from ttwlsave import Customization, profile_customizations_to_type
+
+        slots = {category.value: None for category in Customization if category != Customization.EMOTE}
+        paths = self.save.selected_customizations
+        for path in paths:
+            category = profile_customizations_to_type.get(path)
+            if category is None:
+                return None, []
+            if category != Customization.EMOTE:
+                slots[category.value] = path
+
+        emotes = []
+        for index in self.save.equipped_emote_customizations:
+            if index == -1:
+                emotes.append(None)
+            elif 0 <= index < len(paths) and profile_customizations_to_type[paths[index]] == Customization.EMOTE:
+                emotes.append(paths[index])
+            else:
+                # Preserve unfamiliar emote references instead of silently remapping them.
+                return None, []
+        return slots, emotes
+
+    def details(self):
+        character = self.save
+        fields = {
+            "Overdrive Sliders": character.disable_customization_suppression,
+            "Voice Pack": character.player_voice.data,
+            "Voice Pitch": character.player_voice.pitch,
+            "Pronouns": character.player_pronoun_selection,
+        }
+        links = {entry.customization_name: entry.active for entry in character.customization_link_data}
+        for key, enabled in links.items():
+            fields[key.removesuffix("Link") + " Symmetry"] = "On" if enabled else "Off"
+        # A linked pair takes its value from the primary slider.
+        sliders = ("LeftEyePosX", "LeftEyePosY", "LeftEyeRot", "LeftEyeScale",
+                   "LeftEarScale", "NosePosY", "NoseScale", "MouthPosY",
+                   "MouthUpperLipScale", "BodyScale", "HeadAndNeck_Scale")
+        visible = set(sliders)
+        if not links.get("EyeLink"):
+            visible.update(name.replace("Left", "Right") for name in sliders if name.startswith("LeftEye"))
+        if not links.get("EarLink"):
+            visible.add("RightEarScale")
+        if not links.get("MouthLink"):
+            visible.add("MouthLowerLipScale")
+        for item in character.custom_float_customizations:
+            if item.name in visible:
+                fields[item.name + " Slider"] = item.value
+        return fields
 
 
 @lru_cache(maxsize=1)
 def _choices_by_slot() -> dict[str, list[dict[str, str]]]:
     """Build picker options from the vendored ttwlsave customization catalog."""
-    from ttwlsave import ttwlsave as lib
+    from ttwlsave import profile_customizations_to_type
 
     grouped: dict[str, list[dict[str, str]]] = defaultdict(list)
-    for path, cat in (lib.profile_customizations_to_type or {}).items():
+    for path, cat in profile_customizations_to_type.items():
         slot_id = str(getattr(cat, "value", cat))
         label = str(path).rsplit(".", 1)[-1]
         grouped[slot_id].append({"value": str(path), "label": label})
@@ -45,9 +90,9 @@ def _choices_by_slot() -> dict[str, list[dict[str, str]]]:
 
 
 def inspect_visage(path: Path) -> dict[str, Any]:
-    char = _character(path)
+    char = _Appearance(path)
     catalog = _choices_by_slot()
-    selected, emotes = char.get_selected_customizations(eng=True)
+    selected, emotes = char.selections()
     if selected is None:
         # Unknown customization present — still surface raw paths.
         raw = list(getattr(char.save, "selected_customizations", []) or [])
@@ -59,15 +104,11 @@ def inspect_visage(path: Path) -> dict[str, Any]:
             "summary": f"{len(raw)} option(s) selected",
             "warning": "This character has looks Studio doesn't recognise. Editing is off so they aren't lost.",
         }
-    special = {}
-    try:
-        special = char.get_special_selected_customizations() or {}
-    except Exception:
-        special = {}
+    special = char.details()
     slots = []
     for key, value in selected.items():
-        label = str(key).replace("_", " ").title() if not hasattr(key, "value") else str(getattr(key, "name", key))
-        slot_id = str(getattr(key, "value", key))
+        label = key.title()
+        slot_id = key
         choices = list(catalog.get(slot_id) or [])
         current = value or ""
         if current and not any(row["value"] == current for row in choices):
@@ -94,28 +135,26 @@ def inspect_visage(path: Path) -> dict[str, Any]:
 
 def apply_visage(path: Path, changes: dict[str, Any]) -> PatchResult:
     """Apply selected customization paths. Values are full asset paths."""
-    char = _character(path)
+    char = _Appearance(path)
     selected = changes.get("selected") or {}
     emotes = changes.get("emotes")
     if not selected and emotes is None:
         return PatchResult(False, error="No Visage changes to apply.")
 
-    # Rebuild selected_customizations list: keep unknown entries, replace known slots.
-    current, current_emotes = char.get_selected_customizations(eng=False)
+    # Only rewrite an appearance when every saved reference is understood.
+    current, current_emotes = char.selections()
     if current is None:
         return PatchResult(False, error="This character has looks Studio doesn't recognise, so they can't be edited safely.")
 
-    from ttwlsave import Customization
-
     mapping = {}
     for key, value in current.items():
-        slot = str(getattr(key, "value", key))
+        slot = key
         choice = selected.get(slot, value)
         if choice and choice != value and not any(row["value"] == choice for row in _choices_by_slot().get(slot, [])):
             return PatchResult(False, error=f"Choose a listed option for {slot}.")
         mapping[key] = choice
 
-    if set(selected) - {str(getattr(key, "value", key)) for key in current}:
+    if set(selected) - current.keys():
         return PatchResult(False, error="That appearance category isn't available.")
 
     new_paths = []
@@ -139,8 +178,8 @@ def apply_visage(path: Path, changes: dict[str, Any]) -> PatchResult:
     try:
         char.save.selected_customizations[:] = new_paths
         char.save.equipped_emote_customizations[:] = indexes
-    except (TypeError, ValueError) as exc:
+    except (TypeError, ValueError):
         return PatchResult(False, error="The new look could not be saved.")
 
-    char.save_file(str(path))
+    char.container.write(Path(path), char.save.SerializeToString())
     return PatchResult(True, ["Updated Visage"])

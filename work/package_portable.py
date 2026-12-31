@@ -1,5 +1,5 @@
 from pathlib import Path
-import zipfile,hashlib,shutil
+import json,zipfile,hashlib,shutil
 from config import APP_VERSION
 from PyInstaller.archive.readers import CArchiveReader
 exe=Path('dist/VaultSaveStudio.exe')
@@ -15,8 +15,12 @@ for f in [Path("web/index.html"),*Path("web/css").glob("*.css"),*Path('web/js').
  assert a.extract(str(f))==f.read_bytes(),f
 package=Path(f'VaultSaveStudio-{APP_VERSION}-portable.zip')
 with zipfile.ZipFile(package,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
- for f in [exe,core,Path('GUIDE.md'),Path('LICENSE.txt'),Path('CHANGELOG.md'),Path('FEATURE_MATRIX.md'),Path('THIRD_PARTY_NOTICES.md'),Path('XSaveBridge-LICENSE.txt'),Path(f'RELEASE_{APP_VERSION}.md'),*Path('third_party/notices').glob('*.txt')]:
-  if f.is_file() and f.name not in {"LIBFFI.txt","CPYTHON-3.13.13.txt"}:z.write(f,'VaultSaveStudio/'+(f.name if f==exe else f.as_posix()))
+ entries = json.loads(a.extract(str(Path("web/credits.json"))))
+ assert entries[0][1] == Path('LICENSE.txt').read_text(encoding='utf-8').strip()
+ document = "\n\n".join(title + "\n" + "=" * len(title) + "\n" + body for title, body in entries)
+ z.writestr('VaultSaveStudio/LICENSE.txt', document + "\n")
+ for f in [exe, core, Path('GUIDE.md'), Path('CHANGELOG.md'), Path('FEATURE_MATRIX.md'), Path(f'RELEASE_{APP_VERSION}.md')]:
+  z.write(f, 'VaultSaveStudio/' + f.name)
 with zipfile.ZipFile(package) as z:
  assert z.testzip() is None
  print(len(z.namelist()),'portable files',len(a.toc),'app archive entries')
