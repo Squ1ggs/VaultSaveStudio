@@ -4,7 +4,7 @@ window.StudioAPI = (() => {
   const GAMES_META = {
     bl1: { short: "BL1", name: "Borderlands", subtitle: "Classic & GOTY Enhanced", accent: "bl1" },
     bl2: { short: "BL2", name: "Borderlands 2", subtitle: "Overpower 10 · 6 Vault Hunters", accent: "bl2" },
-    aodk: { short: "AODK", name: "Assault on Dragon Keep", subtitle: "Standalone adventure · Level 35", accent: "bl2" },
+    aodk: { short: "AODK", name: "Assault on Dragon Keep", subtitle: "One-shot Adventure · Level 35", accent: "bl2" },
     tps: { short: "TPS", name: "The Pre-Sequel", subtitle: "Elpis · Oz Kits · Lasers", accent: "tps" },
     bl3: { short: "BL3", name: "Borderlands 3", subtitle: "Mayhem · Guardian Rank · Vault Cards", accent: "bl3" },
     ttwl: { short: "WL", name: "Wonderlands", subtitle: "Chaos 100 · Hero & Myth Rank", accent: "ttwl" },

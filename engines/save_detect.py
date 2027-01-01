@@ -22,7 +22,7 @@ TITLES = {
 # Folder and title text. Dragon Keep is checked before Wonderlands because the
 # Xbox title string contains both names.
 _PATH_HINTS = (
-    ("aodk", ("dragon keep", "assault on dragon", "pawpaw", "1807962365", "\\aodk\\")),
+    ("aodk", ("dragon keep", "assault on dragon", "one-shot", "one shot", "pawpaw", "1807962365", "\\aodk\\", "work-aodk-")),
     ("ttwl", ("wonderlands", "1750701033", "\\ttwl\\")),
     ("tps", ("pre-sequel", "presequel", "pre sequel", "1246613109", "\\tps\\", "tps_local")),
     ("bl3", ("borderlands 3", "756981192")),
@@ -213,11 +213,6 @@ def identify(path: str | Path) -> dict[str, Any]:
     klass = player.get(1, [[2, b""]])[0][1]
     if isinstance(klass, bytes):
         klass = klass.decode("utf-8", "replace")
-    level = player.get(2, [[0, 1]])[0][1]
-    try:
-        level = int(level)
-    except (TypeError, ValueError):
-        level = 0
     texts: set[str] = set()
     _strings(player, texts)
     maps = {text for text in texts if text.endswith("_P")}
@@ -230,14 +225,14 @@ def identify(path: str | Path) -> dict[str, Any]:
         return _result(["tps"], certain=True, reason="This character belongs to The Pre-Sequel.", path=target)
 
     raw = target.read_bytes()[:4]
-    xbox_aodk = raw[:3] == b"PSG" and klass in CLASS_PATHS["bl2"] and level <= 35
-    if maps & bl2_only or level > 35:
-        return _result(["bl2"], certain=True, reason="This character belongs to Borderlands 2.", path=target)
-    if maps & aodk_only or xbox_aodk:
+    # Dragon Keep PC saves share the BL2 wrapper. Studio can write levels above 35,
+    # including the level 99999 boosted XP copy, so level alone is not Borderlands 2.
+    xbox_aodk = raw[:3] == b"PSG" and klass in CLASS_PATHS["bl2"]
+    if maps & aodk_only or hinted == "aodk" or (xbox_aodk and hinted != "bl2" and not maps & bl2_only):
         return _result(["aodk"], certain=True, reason="This character belongs to Assault on Dragon Keep.", path=target)
-    if hinted in {"bl2", "aodk", "tps"}:
-        return _result([hinted], certain=True, reason=f"The folder belongs to {TITLES[hinted]}.", path=target)
-    if klass in CLASS_PATHS["bl2"] and level <= 35:
+    if maps & bl2_only or hinted == "bl2":
+        return _result(["bl2"], certain=True, reason="This character belongs to Borderlands 2.", path=target)
+    if klass in CLASS_PATHS["bl2"]:
         return _result(
             ["bl2", "aodk"],
             certain=False,

@@ -323,7 +323,7 @@ def set_int_setting(entries: list[dict[str, Any]], setting_id: int, value: int) 
     return False
 
 
-MAX_BL2_BONUS = 99_999.0
+MAX_BL2_BONUS = 9_975_792.3
 KEEP_BL2_FIRE_RATE = 300.0
 KEEP_BL2_RECOIL = 300.0
 

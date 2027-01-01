@@ -8,7 +8,7 @@ window.StudioWorkspaces.aodk = function createAodkWorkspace(root, ctx) {
   const frame = buildWorkspaceFrame(root, {
     gameId: "aodk",
     title: "Assault on Dragon Keep",
-    badge: "Standalone adventure · Level 35",
+    badge: "One-shot Adventure · Level 35",
     defaultTab: "character",
     tabs: [
       { id: "character", label: "Vault Hunter" },
@@ -230,7 +230,7 @@ window.StudioWorkspaces.aodk = function createAodkWorkspace(root, ctx) {
     game: "aodk",
     hasVaultShelf: true,
     onPinShelf: (item) => shelfPanel.pinCode(item).catch(ctx.showError),
-    codeColLabel: "BL2(…) Code",
+    codeColLabel: "Item code",
     note: "Add gear opens the catalog. New weapon and New item build custom gear. Import item codes adds a code you already have. Gear stays at or below level 35 unless you raise the character's level.",
     hasLibrary: true,
     libraryEndpoint: "/api/aodk_library",
@@ -313,7 +313,7 @@ window.StudioWorkspaces.aodk = function createAodkWorkspace(root, ctx) {
   const profilePanel = window.StudioUI.createProfilePanel(frame.panes.get("profile"), ctx, {
     game: "aodk",
     title: "Profile & Badass Rank",
-    lede: "Edit Badass Rank, tokens and bonuses on your Assault on Dragon Keep account profile. Token writes stop at 62,530. High bonuses work better with a low Badass Rank. Golden Keys are not changed.",
+    lede: "Edit Badass Rank, tokens and bonuses on your Assault on Dragon Keep account profile. Token writes stop at 62,530. Stats can go up to 9,975,792.3, with a warning. You can use the full max at your own caution. Golden Keys are not changed.",
     showWillowPreset: true,
   });
   const studioPanel = window.StudioUI.mountStudioWorkflows(frame.panes.get("studio"), ctx, { game: "aodk" });

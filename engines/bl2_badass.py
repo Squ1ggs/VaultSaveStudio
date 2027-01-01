@@ -3,7 +3,7 @@
 ALPHABET = "0123456789ABCDEFGHJKMNPQRSTVWXYZ"
 MASK = 0x9A3652D9
 MAX_BONUS = 9_975_792.3
-SAFE_MAX = 99_999.0
+SAFE_MAX = MAX_BONUS
 MAX_RANK = 0x7FFFFFFF
 LABELS = (
     "Maximum health", "Shield capacity", "Shield recharge delay", "Shield recharge rate",

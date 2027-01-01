@@ -78,7 +78,7 @@ window.StudioUI.createProfilePanel = function createProfilePanel(container, ctx,
     }, "cyan"));
   }
   if (options.showMaxBl2Profile || options.showWillowPreset) {
-    formActions.append(el("p", "Badass token writes stop at 62,530, which is the most the game can take. Higher token counts can cause problems in game. Very high stat bonuses fill the Badass bar quickly, so keep Badass Rank low when those bonuses are high. A maxed rank with very high stats can reroll the bonuses. Changing Skeleton Keys can reset rank and cosmetics.", "muted tiny"));
+    formActions.append(el("p", "Badass token writes stop at 62,530, which is the most the game can take. Higher token counts can cause problems in game. Studio used to stop Badass stats at 99,999. That was Studio's own limit, kept lower to avoid issues for some users. Stats can now go up to 9,975,792.3. There is still a warning: very high stats fill the Badass bar quickly, so keep Badass Rank low. A maxed rank with very high stats can reroll the bonuses. You can use the full max at your own caution. Changing Skeleton Keys can reset rank and cosmetics.", "muted tiny"));
   }
   if (options.showMaxBl2Profile) formActions.append(el("p", "Max All BAR sets rank to 429,496,729 and tokens to 62,530, plus the stat bonuses. Max stat bonuses changes only percentages. Max stats and unlock cosmetics applies the bonus preset and named cosmetic unlocks. Keys stay unchanged.", "muted tiny"));
   else if (options.showWillowPreset) formActions.append(el("p", "Max stats and unlock cosmetics applies the Badass bonus preset when this profile stores bonuses, then unlocks named heads and skins. Keys stay unchanged.", "muted tiny"));
@@ -444,7 +444,7 @@ window.StudioUI.createProfilePanel = function createProfilePanel(container, ctx,
         formCard.classList.toggle("hidden", !(data.fields || []).length);
         lede.textContent = !isProfile
           ? "These values come from your account profile. Choose Edit account profile to change rank and bonuses."
-          : options.showMaxBl2Profile ? "Rank and tokens are account-wide. Token writes stop at 62,530. Enter each stat bonus as a percentage. High bonuses work better with a low Badass Rank." :
+          : options.showMaxBl2Profile ? "Rank and tokens are account-wide. Token writes stop at 62,530. Stats can go up to 9,975,792.3. Studio used to stop them at 99,999 to avoid issues for some users. There is still a warning, and you can use the full max at your own caution." :
           options.lede || "Change shared currencies, storage upgrades and rank bonuses.";
       } catch (err) {
         lede.textContent = err.message;
