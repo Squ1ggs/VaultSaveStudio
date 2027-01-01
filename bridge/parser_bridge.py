@@ -385,6 +385,38 @@ def oak_campaign(game, path, changes=None):
     return _edit(game, path, "apply_campaign", changes, "")
 
 
+def dragon_keep_boost_destination(source):
+    """Pick the next free Save slot beside the open Dragon Keep character."""
+    from engines.willow_codec import WillowCodec
+    from engines.willow_wire import read_protobuf
+    from engines.willow_campaign import val
+
+    source_path = Path(source).resolve(strict=True)
+    marker = _read_work_marker(source_path, "aodk")
+    original = Path(marker["source"]).resolve() if marker else source_path
+    folder = original.parent
+    if (folder / "studio_manifest.json").exists():
+        folder = EXPORTS / "Dragon Keep"
+        folder.mkdir(parents=True, exist_ok=True)
+
+    used_slots = set()
+    for path in folder.glob("*.sav"):
+        match = re.fullmatch(r"Save([0-9]{4})\.sav", path.name, re.I)
+        if match:
+            used_slots.add(int(match.group(1)))
+
+    player = read_protobuf(WillowCodec.unwrap_player_data(source_path.read_bytes()))
+    used_slots.add(val(player, 20))
+    name_match = re.fullmatch(r"Save([0-9]{4})\.sav", original.name, re.I)
+    if name_match:
+        used_slots.add(int(name_match.group(1)))
+
+    for number in range(1, 10000):
+        if number not in used_slots:
+            return folder / f"Save{number:04d}.sav"
+    raise ValueError("No free Dragon Keep save slot is left.")
+
+
 def boosted_dragon_keep_copy(source, destination):
     """Publish only a verified, separate character in its original format."""
     from engines.willow_campaign import records, val, text, set_value, store

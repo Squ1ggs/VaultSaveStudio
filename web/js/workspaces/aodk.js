@@ -88,15 +88,26 @@ window.StudioWorkspaces.aodk = function createAodkWorkspace(root, ctx) {
   const boost = btn("Add boosted XP save", async () => {
     const source = ctx.state.working || ctx.state.selected?.path;
     if (!source || !ctx.state.ready || ctx.state.kind !== "character") return;
-    if (!await confirmBox("Create a boosted Dragon Keep copy?", boostInfo + "\n\nChoose an unused Save0001.sav–Save9999.sav slot. Your current character stays unchanged.")) return;
-    const picked = await api("/api/dialog/save", {body:{title:"New Dragon Keep slot, e.g. Save0002.sav",ext:".sav",patterns:[["Character","*.sav"]]}});
-    if (!picked.path || ctx.state.game !== "aodk" || source !== (ctx.state.working || ctx.state.selected?.path)) return;
-    const result = await ctx.runWrite(() => api("/api/aodk/boost",{body:{source,destination:picked.path}}));
-    if (!result?.ok) return modalPrompt("Could not add the save", result?.error || "Try an unused save slot.", "", {input:false});
+
+    const confirmed = await confirmBox(
+      "Create a boosted Dragon Keep copy?",
+      boostInfo + "\n\nStudio will add this as the next free save slot. Your current character stays unchanged."
+    );
+    if (!confirmed) return;
+    if (ctx.state.game !== "aodk" || source !== (ctx.state.working || ctx.state.selected?.path)) return;
+
+    const result = await ctx.runWrite(() => api("/api/aodk/boost", { body: { source } }));
+    if (!result?.ok) {
+      return modalPrompt("Could not add the save", result?.error || "Try again with this character open.", "", { input: false });
+    }
+
     ctx.status("Created " + result.path);
-    const open = await confirmBox("Boosted copy created", result.path + "\n\nRegions raised: " + result.regions + " · Missions raised: " + result.missions + ". Only stored stages can be changed.\n\nOpen this copy now?");
-    if (open) await ctx.openCreatedCharacter("aodk",result);
-  }, "cyan", {title:boostInfo,disabled:true});
+    const openCopy = await confirmBox(
+      "Boosted copy created",
+      result.path + "\n\nRegions raised: " + result.regions + " · Missions raised: " + result.missions + ". Only stored stages can be changed.\n\nOpen this copy now?"
+    );
+    if (openCopy) await ctx.openCreatedCharacter("aodk", result);
+  }, "cyan", { title: boostInfo, disabled: true });
   const boostRow = el("div","","ws-card-actions");
   boostRow.append(boost,el("span","New local slot · Level 99,999 · Experimental XP scaling","muted tiny"));
   charPane.append(heroStats, boostRow, charCard, presetCard, backpackCard);
@@ -302,7 +313,7 @@ window.StudioWorkspaces.aodk = function createAodkWorkspace(root, ctx) {
   const profilePanel = window.StudioUI.createProfilePanel(frame.panes.get("profile"), ctx, {
     game: "aodk",
     title: "Profile & Badass Rank",
-    lede: "Edit Badass Rank, tokens and bonuses on your Assault on Dragon Keep account profile. Golden Keys are not changed.",
+    lede: "Edit Badass Rank, tokens and bonuses on your Assault on Dragon Keep account profile. Token writes stop at 62,530. High bonuses work better with a low Badass Rank. Golden Keys are not changed.",
     showWillowPreset: true,
   });
   const studioPanel = window.StudioUI.mountStudioWorkflows(frame.panes.get("studio"), ctx, { game: "aodk" });

@@ -210,7 +210,8 @@ def dispatch(method: str, path: str, body: dict[str, Any], query: dict[str, list
             return 200,bridge.advanced_fields(body)
         if path == "/api/aodk/boost" and method == "POST":
             try:
-                return 200, bridge.boosted_dragon_keep_copy(body["source"], body["destination"])
+                destination = body.get("destination") or str(bridge.dragon_keep_boost_destination(body["source"]))
+                return 200, bridge.boosted_dragon_keep_copy(body["source"], destination)
             except (ValueError, OSError, KeyError, RuntimeError) as exc:
                 return 200, {"ok": False, "error": str(exc)}
         if path == "/api/willow/duplicate" and method == "POST":

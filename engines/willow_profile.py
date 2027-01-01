@@ -31,6 +31,7 @@ ID_BADASS_RANK_B = 137
 ID_BADASS_TOKENS_EARNED = 138
 ID_BADASS_TOKENS = 139
 ID_BADASS_BONUSES = 143
+MAX_BADASS_TOKENS = 62_530
 ID_STASH = (130, 131, 132, 133)
 ID_CUSTOMIZATION_BLOB = 300
 
@@ -346,7 +347,7 @@ def max_bl2_profile_actions(path: Path) -> dict[str, Any]:
 def apply_profile_actions(path: Path, actions: dict[str, Any], *, key_ids: tuple[int, int] | None = None) -> list[str]:
     if actions.get("max_all_bar") is True:
         actions = dict(max_bl2_profile_actions(path), badass_rank=429_496_729,
-                       badass_tokens=62_000, max_all_bar=True)
+                       badass_tokens=MAX_BADASS_TOKENS, max_all_bar=True)
     if actions.get("max_bl2_profile"):
         actions = {key: value for key, value in actions.items() if key != "max_bl2_profile"}
         actions.update(max_bl2_profile_actions(path))
@@ -356,7 +357,10 @@ def apply_profile_actions(path: Path, actions: dict[str, Any], *, key_ids: tuple
         matches = [entry for entry in entries if entry.get("id") == setting_id and entry["kind"] in {"int", "byte"}]
         if len(matches) != 1:
             raise ValueError("That setting could not be found in this profile.")
-        matches[0]["value"] = int(value)
+        number = int(value)
+        if setting_id in {ID_BADASS_TOKENS, ID_BADASS_TOKENS_EARNED}:
+            number = max(0, min(number, MAX_BADASS_TOKENS))
+        matches[0]["value"] = number
         changes.append("Updated a profile setting")
     if "available_golden_keys" in actions or "golden_keys" in actions:
         raise ValueError("Golden Keys can't be edited.")
@@ -367,15 +371,15 @@ def apply_profile_actions(path: Path, actions: dict[str, Any], *, key_ids: tuple
                 raise ValueError("This profile has conflicting Badass values. Nothing was changed.")
             if not matches:
                 entries.append({"kind":"int", "id":field, "value":0})
-        set_int_setting(entries, ID_BADASS_TOKENS_EARNED, 62_000)
-        changes.append("Set earned Badass tokens to 62,000")
+        set_int_setting(entries, ID_BADASS_TOKENS_EARNED, MAX_BADASS_TOKENS)
+        changes.append(f"Set earned Badass tokens to {MAX_BADASS_TOKENS:,}")
     if "badass_rank" in actions:
         v = max(0, int(actions["badass_rank"]))
         set_int_setting(entries, ID_BADASS_RANK, v)
         set_int_setting(entries, ID_BADASS_RANK_B, v)
         changes.append(f"Set Badass Rank → {v}")
     if "badass_tokens" in actions:
-        v = max(0, int(actions["badass_tokens"]))
+        v = max(0, min(int(actions["badass_tokens"]), MAX_BADASS_TOKENS))
         set_int_setting(entries, ID_BADASS_TOKENS, v)
         changes.append(f"Set Badass Tokens → {v}")
     if "badass_bonuses" in actions:

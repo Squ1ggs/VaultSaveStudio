@@ -19,6 +19,8 @@ def profile_fields(engine, path: Path, user_id: str, changes=None):
         fields.append(field)
         if changes is not None and key in changes:
             number = int(changes[key])
+            if key == "badass_tokens" and number > 62_530:
+                number = 62_530
             if not minimum <= number <= maximum:
                 raise ValueError(f"{label} must be between {minimum} and {maximum}")
             setter(number)
@@ -80,7 +82,8 @@ def profile_fields(engine, path: Path, user_id: str, changes=None):
         if game in {"bl2","tps"} or wp.ID_BADASS_RANK in present:
             edit("badass_rank", "Badass Rank", values["badass_rank"], lambda _: None)
         if game in {"bl2","tps"} or wp.ID_BADASS_TOKENS in present:
-            edit("badass_tokens", "Unspent Badass Tokens", values["badass_tokens"], lambda _: None)
+            edit("badass_tokens", "Unspent Badass Tokens", values["badass_tokens"], lambda _: None,
+                 maximum=max(wp.MAX_BADASS_TOKENS, int(values["badass_tokens"] or 0)))
         if values["badass_bonuses"]:
             from .bl2_badass import FIELDS, SAFE_MAX
 

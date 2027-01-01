@@ -1,4 +1,4 @@
-# Vault Save Studio 1.30.2
+# Vault Save Studio 1.30.4
 
 **Always keep a separate backup of your saves and profiles.** Before editing, copy the whole save folder somewhere outside the game’s save folder and any cloud sync folders. Keep the originals until you’ve loaded the edited save in game and checked your progress.
 
@@ -7,7 +7,7 @@
 Extract the entire portable ZIP to a writable folder. Keep VaultSaveStudio.exe and vss-core.exe together. Start VaultSaveStudio.exe, choose your game and select **Add save**. Keep a separate copy of any important save.
 
 1. Choose a local character, an account profile, a supported console file or an Xbox download.
-2. Choose **Open to edit**. Studio makes a working copy. Character level and money belong to the character. For Badass Rank, Guardian Rank or Myth Rank, open the matching account profile.
+2. Choose **Open to edit**. Studio makes a working copy. Character level and money belong to the character. For Badass Rank, Guardian Rank or Myth Rank, open the matching account profile. In Borderlands 2, The Pre-Sequel and Dragon Keep, token writes stop at 62,530, the most the game can take. Higher token counts can cause problems in game. Very high stat bonuses fill the Badass bar quickly, so keep Badass Rank low. A maxed rank with very high stats can reroll the bonuses.
 3. Apply your edits. **Review** includes undo, redo, backups and Advanced tools. For an extra copy, export to a new name.
 4. Close the game before installing. **Install** replaces a supported local save after making a backup. Character creation, export and console package output write separate files.
 
@@ -33,5 +33,5 @@ Download, edit the local copy, then choose **Install locally**. In Borderlands 2
 
 **Review → Advanced** contains searchable raw fields, editable collections and a read-only hex inspector. Available records depend on the save. An address such as 0x200 jumps to the row containing that byte. Raw edits can break progress even if Studio can reopen the file. Try changes on a separate character first.
 
-See FEATURE_MATRIX.md for supported workflows and RELEASE_1.30.2.md for changes and limitations.
+See FEATURE_MATRIX.md for supported workflows and RELEASE_1.30.4.md for changes and limitations.
 

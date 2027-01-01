@@ -57,7 +57,7 @@ window.StudioUI.createProfilePanel = function createProfilePanel(container, ctx,
     formActions.append(btn("Max All BAR", async () => {
       const path=ctx.state.working;
       if(!await window.StudioAPI.confirmBox("Max All BAR · "+game.toUpperCase(),
-        "Set rank to 429,496,729, earned and unspent tokens to 62,000, and raise all 14 bonuses? Keys stay the same. A maxed Badass Rank can reset when you earn more rank, and your bonuses can drop or disappear. Changing Skeleton Keys has also reset the rank and cosmetics. Try this on a spare profile and keep a backup."))return;
+        "Set rank to 429,496,729, earned and unspent tokens to 62,530, and raise all 14 bonuses? Keys stay the same. A maxed Badass Rank can reset when you earn more rank, and your bonuses can drop or disappear. Changing Skeleton Keys has also reset the rank and cosmetics. Try this on a spare profile and keep a backup."))return;
       if(path!==ctx.state.working || ctx.state.game!==game)return;
       const res=await ctx.applyProfile({max_all_bar:true});
       if(res?.ok)await load();
@@ -71,16 +71,16 @@ window.StudioUI.createProfilePanel = function createProfilePanel(container, ctx,
     formActions.append(btn("Max stats and unlock cosmetics", async () => {
       const path = ctx.state.working;
       if (!await window.StudioAPI.confirmBox("Max stats and unlock cosmetics · " + game.toUpperCase(),
-        "Raise the Badass stat bonuses and unlock the named heads and skins on this profile? Keys, rank and tokens stay the same. Bonuses that are too high can be wiped by the game.")) return;
+        "Raise the Badass stat bonuses and unlock the named heads and skins on this profile? Keys, rank and tokens stay the same. Very high bonuses fill the Badass bar quickly, so keep Badass Rank low. A maxed rank with very high stats can reroll the bonuses.")) return;
       if (path !== ctx.state.working || ctx.state.kind !== "profile") return;
       const res = await ctx.applyProfile({ max_stats_and_cosmetics: true });
       if (res?.ok) await load();
     }, "cyan"));
   }
   if (options.showMaxBl2Profile || options.showWillowPreset) {
-    formActions.append(el("p", "Very high Badass Rank can reset when you earn more. Very high bonuses can be wiped by the game. Changing Skeleton Keys can reset your rank and cosmetics. Studio still lets you use high values.", "muted tiny"));
+    formActions.append(el("p", "Badass token writes stop at 62,530, which is the most the game can take. Higher token counts can cause problems in game. Very high stat bonuses fill the Badass bar quickly, so keep Badass Rank low when those bonuses are high. A maxed rank with very high stats can reroll the bonuses. Changing Skeleton Keys can reset rank and cosmetics.", "muted tiny"));
   }
-  if (options.showMaxBl2Profile) formActions.append(el("p", "Max All BAR sets rank to 429,496,729 and tokens to 62,000, plus the stat bonuses. Max stat bonuses changes only percentages. Max stats and unlock cosmetics applies the bonus preset and named cosmetic unlocks. Keys stay unchanged.", "muted tiny"));
+  if (options.showMaxBl2Profile) formActions.append(el("p", "Max All BAR sets rank to 429,496,729 and tokens to 62,530, plus the stat bonuses. Max stat bonuses changes only percentages. Max stats and unlock cosmetics applies the bonus preset and named cosmetic unlocks. Keys stay unchanged.", "muted tiny"));
   else if (options.showWillowPreset) formActions.append(el("p", "Max stats and unlock cosmetics applies the Badass bonus preset when this profile stores bonuses, then unlocks named heads and skins. Keys stay unchanged.", "muted tiny"));
   form.append(mainGrid, extraHost, formActions);
   formCard.append(formTitle, lede, form);
@@ -444,7 +444,7 @@ window.StudioUI.createProfilePanel = function createProfilePanel(container, ctx,
         formCard.classList.toggle("hidden", !(data.fields || []).length);
         lede.textContent = !isProfile
           ? "These values come from your account profile. Choose Edit account profile to change rank and bonuses."
-          : options.showMaxBl2Profile ? "Rank and tokens are account-wide. Enter each stat bonus as a percentage." :
+          : options.showMaxBl2Profile ? "Rank and tokens are account-wide. Token writes stop at 62,530. Enter each stat bonus as a percentage. High bonuses work better with a low Badass Rank." :
           options.lede || "Change shared currencies, storage upgrades and rank bonuses.";
       } catch (err) {
         lede.textContent = err.message;
